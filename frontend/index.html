@@ -699,10 +699,10 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h2>Honest Generalization &amp; Overfitting Audit</h2>
-            <p class="muted">Strict leak-free 8-fold unseen CV (56 train / 8 completely unseen per fold, formula=None) contrasted with memorized in-library retrieval.</p>
+            <h2>Model Accuracy &amp; Honest Testing</h2>
+            <p class="muted">Compares known-library lookup against strict 8-fold blind testing where 8 molecules per fold are completely hidden from training and the database.</p>
           </div>
-          <button id="runBenchmarkBtn" class="btn btn-primary">Re-Run Live 8-Fold Audit</button>
+          <button id="runBenchmarkBtn" class="btn btn-primary">Re-Run Live Test</button>
         </div>
 
         <!-- Train (Memorized) vs Held-Out Unseen Comparison Visual Card -->
@@ -728,13 +728,16 @@
 
         <div class="two-col-grid" style="margin-top: 18px;">
           <div class="subpanel">
-            <h3>Held-Out Unseen: Stage 1+2 vs. Stage 1+2+3</h3>
+            <h3>Does Spectrum Simulation Improve Accuracy?</h3>
+            <p class="muted" style="font-size:0.82rem;margin-bottom:10px;">Before vs. after Stage 3 forward spectrum simulation on unseen molecules.</p>
             <div id="benchmarkBarChart" class="chart-box"></div>
-            <h3 style="margin-top: 18px;">Held-Out Subgroup Breakdown (Analog vs. Isolated)</h3>
+            <h3 style="margin-top: 18px;">Known Drug Families vs. Brand-New Scaffolds</h3>
+            <p class="muted" style="font-size:0.82rem;margin-bottom:10px;">Accuracy on close relatives (analogs) compared to completely novel core structures.</p>
             <div id="subgroupBenchmarkChart" class="chart-box"></div>
           </div>
           <div class="subpanel">
-            <h3>Literature Baselines vs. SpecElucidate Unseen CV</h3>
+            <h3>Comparison Against Published AI Models</h3>
+            <p class="muted" style="font-size:0.82rem;margin-bottom:10px;">SpecElucidate blind-test accuracy alongside published MS/MS benchmarks.</p>
             <div id="litBenchmarkChart" class="chart-box"></div>
           </div>
         </div>
@@ -742,21 +745,23 @@
         <!-- Regularization & Zero-Leakage Audit Panel -->
         <div id="regularizationAuditPanel" class="audit-grid">
           <div class="subpanel">
-            <h3>Regularization &amp; Overfitting Probe</h3>
+            <h3>Overfitting Controls (Regularization)</h3>
+            <p class="muted" style="font-size:0.82rem;margin-bottom:10px;">Weight penalties and probe checks used to keep the neural networks from memorizing noise.</p>
             <div id="regProfileBox" class="chart-box"></div>
           </div>
           <div class="subpanel">
-            <h3>Zero-Leakage &amp; Chemical Validity Checks</h3>
+            <h3>Fair-Test &amp; Chemistry Safety Checks</h3>
+            <p class="muted" style="font-size:0.82rem;margin-bottom:10px;">Automated checks verifying no test molecule leaked into training and all generated SMILES are valid.</p>
             <div id="leakageChecksBox" class="audit-check-list"></div>
           </div>
         </div>
 
         <div id="generalizationGapBox" class="gap-explain-card">
-          <h3>Why Does This Generalization Gap Occur?</h3>
-          <p id="generalizationGapText">Loading held-out generalization analysis...</p>
+          <h3>Why Is Unseen Accuracy Lower Than Known-Library Accuracy?</h3>
+          <p id="generalizationGapText">Loading benchmark summary...</p>
         </div>
 
-        <h3 style="margin-top: 22px; margin-bottom: 10px;">Per-Compound Held-Out Unseen Trace (64 Compounds Across 8 Folds)</h3>
+        <h3 style="margin-top: 22px; margin-bottom: 10px;">Per-Compound Blind Test Results (64 Molecules Across 8 Folds)</h3>
         <div class="table-wrap" style="max-height: 360px; overflow-y: auto;">
           <table class="data-table">
             <thead>

@@ -11,6 +11,7 @@ measuring Top-1, Top-5, Top-10 accuracy, Tanimoto similarity, and MCES distance.
 
 from __future__ import annotations
 
+import json
 import pickle
 import tempfile
 import time
@@ -686,7 +687,9 @@ class SpecElucidatePipeline:
         }
         return self._reg_probe_cache
 
-    def run_benchmark(self, sim_weight: float = 0.55, seed: int = 2026) -> Dict:
+    def run_benchmark(
+        self, sim_weight: float = 0.55, seed: int = 2026, force_recompute: bool = False
+    ) -> Dict:
         """
         Evaluate strict leak-free 8-fold unseen cross-validation (Stage 1+2 vs.
         Stage 1+2+3 simulation reranking) alongside memorized in-library vs. held-out
@@ -694,8 +697,17 @@ class SpecElucidatePipeline:
         """
         sim_weight = float(max(0.0, min(1.0, sim_weight)))
         w_key = round(sim_weight, 4)
-        if w_key in self.benchmark_cache:
+        if not force_recompute and w_key in self.benchmark_cache:
             return self.benchmark_cache[w_key]
+
+        precomputed_path = Path(__file__).resolve().parent.parent / "data" / "precomputed_benchmark.json"
+        if not force_recompute and w_key == 0.55 and seed == 2026 and precomputed_path.exists():
+            try:
+                cached = json.loads(precomputed_path.read_text(encoding="utf-8"))
+                self.benchmark_cache[w_key] = cached
+                return cached
+            except Exception:
+                pass
 
         cv_cache = self._build_cv_fold_cache()
         items = cv_cache["items"]

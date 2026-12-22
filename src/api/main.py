@@ -241,9 +241,12 @@ def simulate_molecule(req: SimulateRequest) -> Dict:
 
 
 @app.get("/api/benchmark")
-def get_benchmark(sim_weight: float = Query(0.55, ge=0.0, le=1.0)) -> Dict:
+def get_benchmark(
+    sim_weight: float = Query(0.55, ge=0.0, le=1.0),
+    recompute: bool = Query(False),
+) -> Dict:
     _ensure_ready()
-    return pipeline.run_benchmark(sim_weight=sim_weight)
+    return pipeline.run_benchmark(sim_weight=sim_weight, force_recompute=recompute)
 
 
 @app.get("/api/docs/word")

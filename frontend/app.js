@@ -1048,11 +1048,13 @@ async function runSimulation() {
 /* ==================== HONEST BENCHMARK & GENERALIZATION AUDIT ==================== */
 async function loadBenchmark(force = false) {
   if (state.benchmarkLoaded && !force) return;
-  $("#benchmarkKpis").innerHTML = `<div class="kpi-card"><div class="kpi-label">Running 8-Fold Unseen CV</div><div class="kpi-value">...</div><div class="kpi-sub">Evaluating 64 held-out molecules + regularization audit</div></div>`;
+  const label = force ? "Re-running live 8-fold blind test..." : "Loading benchmark results...";
+  $("#benchmarkKpis").innerHTML = `<div class="kpi-card"><div class="kpi-label">${label}</div><div class="kpi-value">...</div><div class="kpi-sub">64 unseen molecules across 8 folds</div></div>`;
 
   try {
     const sw = parseFloat($("#simWeightSlider").value);
-    const data = await apiGet(`/api/benchmark?sim_weight=${sw}`);
+    const url = force ? `/api/benchmark?sim_weight=${sw}&recompute=true` : `/api/benchmark?sim_weight=${sw}`;
+    const data = await apiGet(url);
     state.benchmarkLoaded = true;
     renderBenchmark(data);
   } catch (err) {
