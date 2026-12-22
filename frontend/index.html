@@ -10,28 +10,29 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
+    <a class="brand brand-link" href="/" data-nav-link data-tab="home">
       <div class="brand-logo" aria-hidden="true">
-        <svg viewBox="0 0 36 36" width="32" height="32">
-          <polygon points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
-          <line x1="11" y1="24" x2="11" y2="16" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="16" y1="24" x2="16" y2="11" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="21" y1="24" x2="21" y2="14" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="26" y1="24" x2="26" y2="18" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round"/>
+        <svg viewBox="0 0 36 36" width="34" height="34">
+          <polygon class="logo-hex" points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+          <line class="logo-peak p1" x1="11" y1="24" x2="11" y2="16" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p2" x1="16" y1="24" x2="16" y2="11" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p3" x1="21" y1="24" x2="21" y2="14" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p4" x1="26" y1="24" x2="26" y2="18" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round"/>
         </svg>
       </div>
       <div>
         <h1>SpecElucidate <span class="accent">AI</span></h1>
-        <p class="subtitle">AI-Driven Drug Discovery &amp; Molecular Structure Elucidation from Tandem Mass Spectrometry (MS/MS)</p>
+        <p class="subtitle">AI-Driven Drug Discovery &amp; Molecular Structure Elucidation (MS/MS)</p>
       </div>
-    </div>
+    </a>
 
-    <nav class="nav-tabs" role="tablist">
-      <button class="nav-tab active" data-tab="studio">Elucidation Studio</button>
-      <button class="nav-tab" data-tab="simulator">Forward Simulator</button>
-      <button class="nav-tab" data-tab="benchmark">Benchmark &amp; Metrics</button>
-      <button class="nav-tab" data-tab="workflow">Workflow &amp; Problem</button>
-      <button class="nav-tab" data-tab="docs">SRS &amp; References</button>
+    <nav class="nav-tabs" role="navigation" aria-label="Primary Navigation">
+      <a class="nav-tab active" href="/" data-nav-link data-tab="home"><span class="nav-dot"></span>Home</a>
+      <a class="nav-tab" href="/dashboard" data-nav-link data-tab="studio"><span class="nav-dot"></span>Dashboard</a>
+      <a class="nav-tab" href="/simulator" data-nav-link data-tab="simulator"><span class="nav-dot"></span>Simulator</a>
+      <a class="nav-tab" href="/benchmarks" data-nav-link data-tab="benchmark"><span class="nav-dot"></span>Benchmarks</a>
+      <a class="nav-tab" href="/workflow" data-nav-link data-tab="workflow"><span class="nav-dot"></span>Workflow</a>
+      <a class="nav-tab" href="/documentation" data-nav-link data-tab="docs"><span class="nav-dot"></span>SRS &amp; Papers</a>
     </nav>
 
     <div class="status-pill" id="systemStatus">
@@ -41,8 +42,292 @@
   </header>
 
   <main class="container">
-    <!-- ==================== TAB 1: ELUCIDATION STUDIO ==================== -->
-    <section id="tab-studio" class="tab-panel active">
+    <!-- ==================== PAGE 0: LANDING PAGE (/) ==================== -->
+    <section id="tab-home" class="tab-panel active">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-eyebrow">
+              <span class="eyebrow-pulse"></span>
+              <span>MassSpecGym Research Framework &bull; 3-Stage AI Drug Discovery Platform</span>
+            </div>
+            <h2 class="hero-title">
+              Decode Unknown Drug Molecules Directly from
+              <span class="gradient-text">Tandem Mass Spectrometry (MS/MS)</span>
+            </h2>
+            <p class="hero-lead">
+              When laboratories encounter an unknown pharmaceutical compound or drug metabolite, reference libraries alone fail.
+              <strong>SpecElucidate AI</strong> unites neural fingerprint retrieval, conditioned <em>de novo</em> graph synthesis,
+              and <strong>forward MS/MS spectrum simulation reranking</strong> to identify and validate small-molecule structures with visual proof.
+            </p>
+            <div class="hero-actions">
+              <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">
+                Launch Elucidation Dashboard &rarr;
+              </a>
+              <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-lg">
+                Try Forward Simulator
+              </a>
+              <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-ghost btn-lg">
+                Read SRS &amp; 19 Papers
+              </a>
+            </div>
+            <div class="hero-metrics">
+              <div class="hero-metric">
+                <div class="hero-metric-val">64</div>
+                <div class="hero-metric-lbl">Curated Drugs, Metabolites &amp; Isomers</div>
+              </div>
+              <div class="hero-metric">
+                <div class="hero-metric-val">+57.1%</div>
+                <div class="hero-metric-lbl">Relative Top-1 Gain (8-Fold Unseen CV)</div>
+              </div>
+              <div class="hero-metric">
+                <div class="hero-metric-val">100%</div>
+                <div class="hero-metric-lbl">RDKit Valid De Novo Candidates</div>
+              </div>
+              <div class="hero-metric">
+                <div class="hero-metric-val">19</div>
+                <div class="hero-metric-lbl">Authenticated Research Papers</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Live Product Visual -->
+          <div class="hero-visual-card">
+            <div class="hero-visual-header">
+              <span class="badge badge-info">Live MS/MS Pipeline Preview</span>
+              <span class="mono muted">ESI+ [M+H]+ &bull; CID</span>
+            </div>
+            <svg viewBox="0 0 460 285" class="hero-svg" role="img" aria-label="Animated MS/MS Spectrum to Molecular Structure Visualization">
+              <defs>
+                <linearGradient id="heroSpecGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#22d3ee"/>
+                  <stop offset="50%" stop-color="#34d399"/>
+                  <stop offset="100%" stop-color="#a78bfa"/>
+                </linearGradient>
+              </defs>
+              <!-- Background Grid -->
+              <line x1="24" y1="150" x2="436" y2="150" stroke="#334155" stroke-width="1.4"/>
+              <line x1="24" y1="50" x2="436" y2="50" stroke="#1e293b" stroke-dasharray="4,4"/>
+              <line x1="24" y1="100" x2="436" y2="100" stroke="#1e293b" stroke-dasharray="4,4"/>
+              <line x1="24" y1="200" x2="436" y2="200" stroke="#1e293b" stroke-dasharray="4,4"/>
+              <line x1="24" y1="248" x2="436" y2="248" stroke="#1e293b" stroke-dasharray="4,4"/>
+
+              <text x="28" y="34" fill="#22d3ee" font-size="10.5" font-weight="700">&uarr; EXPERIMENTAL MS/MS SPECTRUM</text>
+              <text x="28" y="268" fill="#f59e0b" font-size="10.5" font-weight="700">&darr; STAGE 3 FORWARD SIMULATED VALIDATION</text>
+
+              <!-- Animated Experimental Peaks (Top) -->
+              <line class="hero-peak hp1" x1="66" y1="150" x2="66" y2="112" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+              <line class="hero-peak hp2" x1="112" y1="150" x2="112" y2="86" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <line class="hero-peak hp3" x1="156" y1="150" x2="156" y2="122" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/>
+              <line class="hero-peak hp4" x1="208" y1="150" x2="208" y2="56" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+              <line class="hero-peak hp5" x1="258" y1="150" x2="258" y2="104" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/>
+              <line class="hero-peak hp6" x1="312" y1="150" x2="312" y2="72" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <line class="hero-peak hp7" x1="364" y1="150" x2="364" y2="120" stroke="#a78bfa" stroke-width="3.5" stroke-linecap="round"/>
+              <line class="hero-peak hp8" x1="406" y1="150" x2="406" y2="82" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+
+              <!-- Animated Simulated Mirror Peaks (Bottom) -->
+              <line class="hero-peak hp2" x1="112" y1="150" x2="112" y2="210" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <line class="hero-peak hp3" x1="156" y1="150" x2="156" y2="180" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+              <line class="hero-peak hp4" x1="208" y1="150" x2="208" y2="240" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+              <line class="hero-peak hp5" x1="258" y1="150" x2="258" y2="196" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+              <line class="hero-peak hp6" x1="312" y1="150" x2="312" y2="224" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <line class="hero-peak hp8" x1="406" y1="150" x2="406" y2="216" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+
+              <!-- Floating Molecule Emblem Badge -->
+              <g class="hero-mol-badge" transform="translate(330, 12)">
+                <rect x="0" y="0" width="116" height="44" rx="10" fill="#0f172a" stroke="url(#heroSpecGrad)" stroke-width="1.6"/>
+                <polygon points="22,12 31,17 31,27 22,32 13,27 13,17" fill="none" stroke="#22d3ee" stroke-width="1.6"/>
+                <text x="42" y="20" fill="#f8fafc" font-size="10" font-weight="700">C8H10N4O2</text>
+                <text x="42" y="34" fill="#34d399" font-size="9" font-weight="700">Match 98.4%</text>
+              </g>
+            </svg>
+            <div class="hero-visual-footer">
+              <span>Stage 1: MIST FP Encoder</span>
+              <span>&rarr;</span>
+              <span>Stage 2: De Novo BRICS</span>
+              <span>&rarr;</span>
+              <span class="accent">Stage 3: Sim Rerank</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Purpose of the Product -->
+      <div class="landing-section">
+        <div class="section-heading">
+          <span class="badge badge-novelty">Product Purpose</span>
+          <h2>Why SpecElucidate AI Exists</h2>
+          <p class="muted">Bridging the critical gap between raw tandem mass spectrometry peaks and trustworthy drug candidate structures.</p>
+        </div>
+
+        <div class="purpose-grid">
+          <div class="feature-card">
+            <div class="feature-icon icon-cyan">01</div>
+            <h3>The Unknown-Molecule Bottleneck</h3>
+            <p>In drug discovery and untargeted metabolomics, mass spectrometers shatter unknown molecules into fragment ions. Spectral library search works well only when a compound is already catalogued—failing on novel leads and human metabolites.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon icon-amber">02</div>
+            <h3>Solving the 2%–8% De Novo Gap</h3>
+            <p>State-of-the-art <em>de novo</em> models (MSNovelist, DiffMS) achieve only 2%–8% Top-1 exact match on MassSpecGym and often produce unverified SMILES. Our hybrid pipeline adds independent physical fragmentation verification.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon icon-emerald">03</div>
+            <h3>Closed-Loop Forward Validation</h3>
+            <p>Stage 3 simulates an MS/MS spectrum for every retrieved and <em>de novo</em> candidate via RDKit CID cleavage + neural intensity prediction, lifting strict 8-fold unseen Top-1 accuracy from <strong>10.94% &rarr; 17.19%</strong> (and <strong>39.29%</strong> on analog-supported compounds).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Steps: How to Use -->
+      <div class="landing-section">
+        <div class="section-heading">
+          <span class="badge badge-info">How It Works</span>
+          <h2>How to Use SpecElucidate AI in 5 Clear Steps</h2>
+          <p class="muted">From raw MS/MS spectrum upload to interactive mirror-plot validation and drug-likeness profiling.</p>
+        </div>
+
+        <div class="landing-steps-grid">
+          <div class="landing-step-card">
+            <div class="landing-step-num">STEP 1</div>
+            <h3>Load or Upload MS/MS Data</h3>
+            <p>Open the <strong>Dashboard</strong> and pick any of the 64 curated drugs, click a built-in <code>.mgf</code>/<code>.json</code> challenge sample, or upload your own lab MS/MS peak list.</p>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">Go to Dashboard &rarr;</a>
+          </div>
+          <div class="landing-step-card">
+            <div class="landing-step-num">STEP 2</div>
+            <h3>Tune Pipeline &amp; Unknown Mode</h3>
+            <p>Adjust Stage 3 reranking weight (<code>&alpha;</code>), set precursor mass tolerance, or enable <strong>Hide Selected Drug from DB</strong> to test true unknown <em>de novo</em> discovery.</p>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">Configure Controls &rarr;</a>
+          </div>
+          <div class="landing-step-card">
+            <div class="landing-step-num">STEP 3</div>
+            <h3>Run 3-Stage AI Elucidation</h3>
+            <p>Stage 1 predicts a 256-bit ECFP4 fingerprint, Stage 2 generates valid novel structures via BRICS + MedChem edits, and Stage 3 simulates MS/MS spectra to rerank every candidate.</p>
+            <a href="/workflow" data-nav-link data-tab="workflow" class="step-link">Inspect Architecture &rarr;</a>
+          </div>
+          <div class="landing-step-card">
+            <div class="landing-step-num">STEP 4</div>
+            <h3>Validate Mirror Plots &amp; QED</h3>
+            <p>Click any ranked candidate to inspect matched diagnostic ions on the interactive <strong>Mirror MS/MS Plot</strong>, RDKit 2D molecular structure, LogP, QED, and Lipinski Ro5 compliance.</p>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">View Mirror Plots &rarr;</a>
+          </div>
+          <div class="landing-step-card">
+            <div class="landing-step-num">STEP 5</div>
+            <h3>Simulate SMILES &amp; Benchmark</h3>
+            <p>Test custom synthetic SMILES in the <strong>Forward Simulator</strong>, run live <strong>MassSpecGym Benchmarks</strong>, or inspect the complete <strong>SRS &amp; 19 verified research papers</strong>.</p>
+            <a href="/simulator" data-nav-link data-tab="simulator" class="step-link">Open Forward Simulator &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platform Pages Directory -->
+      <div class="landing-section">
+        <div class="section-heading">
+          <span class="badge badge-denovo">Platform Workspace</span>
+          <h2>Explore Every Page of the Application</h2>
+          <p class="muted">Clean dedicated routes with seamless navigation and full end-to-end functionality.</p>
+        </div>
+
+        <div class="pages-directory-grid">
+          <a href="/dashboard" data-nav-link data-tab="studio" class="dir-card">
+            <div class="dir-card-top">
+              <span class="badge badge-db">/dashboard</span>
+              <span class="dir-arrow">&rarr;</span>
+            </div>
+            <h3>Unified Elucidation Dashboard</h3>
+            <p>Full operational command center: 3-stage pipeline runner, built-in sample loaders, mirror plots, ECFP4 heatmap, ranked RDKit candidate cards, and searchable 64-drug dataset table.</p>
+          </a>
+          <a href="/simulator" data-nav-link data-tab="simulator" class="dir-card">
+            <div class="dir-card-top">
+              <span class="badge badge-novelty">/simulator</span>
+              <span class="dir-arrow">&rarr;</span>
+            </div>
+            <h3>Forward MS/MS Simulator</h3>
+            <p>Enter any SMILES string (including custom novel analogs) and ionization adduct to predict CID fragment peaks, 2D structure, and Lipinski drug-likeness.</p>
+          </a>
+          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="dir-card">
+            <div class="dir-card-top">
+              <span class="badge badge-info">/benchmarks</span>
+              <span class="dir-arrow">&rarr;</span>
+            </div>
+            <h3>Benchmarks &amp; 2%–8% Gap Analysis</h3>
+            <p>Compare Stage 1 vs. Stage 3 reranking live using Top-1/5/10, Tanimoto, MCES, Leave-One-Out <em>de novo</em> probes, and published literature baselines.</p>
+          </a>
+          <a href="/workflow" data-nav-link data-tab="workflow" class="dir-card">
+            <div class="dir-card-top">
+              <span class="badge badge-denovo">/workflow</span>
+              <span class="dir-arrow">&rarr;</span>
+            </div>
+            <h3>Workflow, Problem &amp; Provenance</h3>
+            <p>Interactive visual SVG workflow diagram, research gap mapping, 5-step technical breakdown, and controls documentation.</p>
+          </a>
+          <a href="/documentation" data-nav-link data-tab="docs" class="dir-card">
+            <div class="dir-card-top">
+              <span class="badge badge-db">/documentation</span>
+              <span class="dir-arrow">&rarr;</span>
+            </div>
+            <h3>SRS, Architecture &amp; 19 Papers</h3>
+            <p>Read the complete IEEE 830 / ISO 29148 Software Requirements Specification, Research Report with 19 authenticated DOIs, and System Architecture.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Launch CTA -->
+      <div class="cta-banner">
+        <div>
+          <h3>Ready to Elucidate an Unknown MS/MS Spectrum?</h3>
+          <p class="muted">Jump straight into the live dashboard with pre-trained models and 5 built-in sample challenges ready to test in 3 clicks.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">Open Dashboard &rarr;</a>
+          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="btn btn-secondary btn-lg">View Benchmarks</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 1: UNIFIED DASHBOARD (/dashboard) ==================== -->
+    <section id="tab-studio" class="tab-panel">
+      <!-- Unified Dashboard Command Header -->
+      <div class="dashboard-header-bar">
+        <div>
+          <div class="dashboard-eyebrow">SPECELUCIDATE AI &bull; COMMAND CENTER</div>
+          <h2 class="dashboard-title">Interactive Elucidation &amp; Dataset Dashboard</h2>
+        </div>
+        <div class="dashboard-quick-actions">
+          <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-sm">Forward Simulator</a>
+          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="btn btn-secondary btn-sm">Live Benchmarks</a>
+          <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-secondary btn-sm">SRS &amp; Report</a>
+          <button type="button" id="jumpDatasetBtn" class="btn btn-primary btn-sm">Browse 64-Drug Dataset &darr;</button>
+        </div>
+      </div>
+
+      <div class="dashboard-kpi-strip">
+        <div class="dash-kpi">
+          <span class="dash-kpi-label">Curated Reference Library</span>
+          <span class="dash-kpi-val" id="dashLibCount">64 Drugs</span>
+          <span class="dash-kpi-sub">61 Formulas &bull; 57 Classes</span>
+        </div>
+        <div class="dash-kpi">
+          <span class="dash-kpi-label">Active AI Pipeline</span>
+          <span class="dash-kpi-val">3 Stages</span>
+          <span class="dash-kpi-sub">Retrieval + De Novo + Sim Rerank</span>
+        </div>
+        <div class="dash-kpi">
+          <span class="dash-kpi-label">Unseen 8-Fold CV Lift</span>
+          <span class="dash-kpi-val accent">+57.1%</span>
+          <span class="dash-kpi-sub">Top-1: 10.94% &rarr; 17.19% (Analog: 39.3%)</span>
+        </div>
+        <div class="dash-kpi">
+          <span class="dash-kpi-label">De Novo Validity Rate</span>
+          <span class="dash-kpi-val" style="color:var(--emerald);">100%</span>
+          <span class="dash-kpi-sub">RDKit Sanitized Molecular Graphs</span>
+        </div>
+      </div>
       <!-- System & Dataset Provenance Banner -->
       <div class="provenance-banner" id="studioProvenanceBanner" aria-label="System and Dataset Provenance">
         <div class="prov-item">
@@ -240,6 +525,37 @@
             </div>
             <div id="candidatesGrid" class="candidates-grid"></div>
           </div>
+        </div>
+      </div>
+
+      <!-- Integrated Dataset Manager inside Dashboard -->
+      <div class="panel" id="dashboardDatasetSection" style="margin-top: 20px;">
+        <div class="dataset-inspector-header" style="margin-bottom: 12px;">
+          <div>
+            <h2>Interactive Dataset Manager (<code>data/drugs_metabolites.json</code>)</h2>
+            <p class="muted">Search all 64 curated drugs, human metabolites, and constitutional isomers. Click <strong>Load in Studio</strong> to run 3-stage elucidation immediately.</p>
+          </div>
+          <div class="dataset-controls">
+            <span class="badge badge-info" id="datasetCountBadge">64 / 64 compounds</span>
+            <input type="text" id="datasetSearchInput" class="dataset-search-input" placeholder="Search by ID, Name, Formula, or Drug Class..." />
+          </div>
+        </div>
+        <div class="table-wrap" style="max-height: 380px; overflow-y: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Compound ID</th>
+                <th>Name</th>
+                <th>Formula</th>
+                <th>Precursor m/z</th>
+                <th>Drug Class</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="datasetInspectorBody">
+              <tr><td colspan="6" class="muted">Loading dataset...</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -557,33 +873,12 @@
           </div>
         </div>
 
-        <!-- Interactive Dataset Inspector -->
-        <div class="dataset-inspector-header" style="margin: 26px 0 12px;">
+        <div class="panel-header" style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border);">
           <div>
-            <h3>Interactive Dataset Inspector (<code>data/drugs_metabolites.json</code>)</h3>
-            <p class="muted">Search all 64 curated drugs, human metabolites, and constitutional isomers. Click <strong>Load in Studio</strong> to test any compound immediately.</p>
+            <h3>Ready to Test the Dataset Live?</h3>
+            <p class="muted">The searchable 64-compound Dataset Manager is integrated directly into the Unified Dashboard.</p>
           </div>
-          <div class="dataset-controls">
-            <span class="badge badge-info" id="datasetCountBadge">64 / 64 compounds</span>
-            <input type="text" id="datasetSearchInput" class="dataset-search-input" placeholder="Search by ID, Name, Formula, or Drug Class..." />
-          </div>
-        </div>
-        <div class="table-wrap" style="max-height: 400px; overflow-y: auto;">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Compound ID</th>
-                <th>Name</th>
-                <th>Formula</th>
-                <th>Precursor m/z</th>
-                <th>Drug Class</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody id="datasetInspectorBody">
-              <tr><td colspan="6" class="muted">Loading dataset...</td></tr>
-            </tbody>
-          </table>
+          <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-sm">Open Dataset in Dashboard &rarr;</a>
         </div>
       </div>
     </section>
@@ -608,8 +903,35 @@
   </main>
 
   <footer class="footer">
-    <span>SpecElucidate AI &bull; Python 3.13 + RDKit + scikit-learn + FastAPI</span>
-    <span>Built from MassSpecGym / MIST / MSNovelist / MassFormer / DiffMS Research Framework</span>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">SpecElucidate <span class="accent">AI</span></div>
+        <p class="footer-desc">
+          AI-Driven Drug Discovery &amp; Molecular Structure Elucidation from Tandem Mass Spectrometry (MS/MS),
+          combining neural fingerprint retrieval, conditioned <em>de novo</em> generation, and forward spectrum simulation reranking.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform Pages</h4>
+        <div class="footer-links">
+          <a href="/" data-nav-link data-tab="home">Landing Page</a>
+          <a href="/dashboard" data-nav-link data-tab="studio">Dashboard</a>
+          <a href="/simulator" data-nav-link data-tab="simulator">Forward Simulator</a>
+          <a href="/benchmarks" data-nav-link data-tab="benchmark">Benchmarks</a>
+          <a href="/workflow" data-nav-link data-tab="workflow">Workflow &amp; Problem</a>
+          <a href="/documentation" data-nav-link data-tab="docs">SRS &amp; 19 Papers</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Research &amp; Stack</h4>
+        <p class="footer-meta">Python + FastAPI + RDKit + scikit-learn</p>
+        <p class="footer-meta">MassSpecGym &bull; MIST &bull; MSNovelist &bull; MassFormer &bull; DiffMS</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-credit">Developed by Minahil Anjum and Alishba Iqbal</span>
+      <span class="footer-meta">SpecElucidate AI &bull; All Rights Reserved</span>
+    </div>
   </footer>
 
   <script src="/static/app.js"></script>

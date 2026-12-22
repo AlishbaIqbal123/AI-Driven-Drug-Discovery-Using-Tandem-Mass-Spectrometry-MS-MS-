@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/favicon.ico", "destination": "/api/index" },
-    { "source": "/static/(.*)", "destination": "/api/index" },
-    { "source": "/api/(.*)", "destination": "/api/index" },
-    { "source": "/(.*)", "destination": "/api/index" }
+    { "source": "/favicon.ico", "destination": "/api/index?__vpath=/favicon.ico" },
+    { "source": "/static/(.*)", "destination": "/api/index?__vpath=/static/$1" },
+    { "source": "/api/(.*)", "destination": "/api/index?__vpath=/api/$1" },
+    { "source": "/(.*)", "destination": "/api/index?__vpath=/$1" }
   ]
 }

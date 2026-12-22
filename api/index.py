@@ -1,3 +1,5 @@
+"""Vercel Python serverless ASGI entrypoint for SpecElucidate AI."""
+
 import sys
 from pathlib import Path
 

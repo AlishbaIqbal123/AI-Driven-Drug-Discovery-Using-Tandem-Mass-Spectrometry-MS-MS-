@@ -15,10 +15,11 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Dict, List, Optional
+from urllib.parse import parse_qsl, urlencode
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -56,12 +57,62 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+class VercelPathRestoreMiddleware:
+    """
+    Pure ASGI middleware that restores the original browser request path when
+    Vercel rewrites incoming URLs to `/api/index?__vpath=/...`.
+    Leaves local uvicorn and standard ASGI requests untouched.
+    """
+
+    def __init__(self, asgi_app):
+        self.asgi_app = asgi_app
+
+    async def __call__(self, scope, receive, send):
+        if scope.get("type") in ("http", "websocket"):
+            path = scope.get("path", "")
+            raw_qs = scope.get("query_string", b"").decode("latin-1")
+            pairs = parse_qsl(raw_qs, keep_blank_values=True)
+            vpath = None
+            filtered_pairs = []
+            for k, v in pairs:
+                if k == "__vpath" and vpath is None:
+                    vpath = v
+                else:
+                    filtered_pairs.append((k, v))
+
+            if vpath is not None:
+                restored = vpath if vpath.startswith("/") else f"/{vpath}"
+                while "//" in restored:
+                    restored = restored.replace("//", "/")
+                scope = dict(scope)
+                scope["path"] = restored or "/"
+                scope["raw_path"] = scope["path"].encode("utf-8")
+                scope["query_string"] = urlencode(filtered_pairs, doseq=True).encode("latin-1")
+            elif path in ("/api/index", "/api/index.py"):
+                headers = {k.lower(): v.decode("latin-1") for k, v in scope.get("headers", [])}
+                orig = (
+                    headers.get(b"x-vercel-original-path")
+                    or headers.get(b"x-forwarded-uri")
+                    or headers.get(b"x-invoke-path")
+                    or "/"
+                )
+                orig_path = orig.split("?", 1)[0]
+                if orig_path in ("/api/index", "/api/index.py", ""):
+                    orig_path = "/"
+                scope = dict(scope)
+                scope["path"] = orig_path
+                scope["raw_path"] = orig_path.encode("utf-8")
+
+        await self.asgi_app(scope, receive, send)
+
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.add_middleware(VercelPathRestoreMiddleware)
 
 
 class PeakItem(BaseModel):
@@ -195,6 +246,21 @@ def get_benchmark(sim_weight: float = 0.55) -> Dict:
     return pipeline.run_benchmark(sim_weight=sim_weight)
 
 
+@app.get("/api/docs/word")
+def download_word_report():
+    docx_path = DOCS_DIR / "SpecElucidate_AI_SRS_and_Research_Report.docx"
+    if not docx_path.exists():
+        raise HTTPException(
+            status_code=404,
+            detail="Word report (.docx) is available in the local workspace and GitHub repo at docs/SpecElucidate_AI_SRS_and_Research_Report.docx.",
+        )
+    return FileResponse(
+        docx_path,
+        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        filename=docx_path.name,
+    )
+
+
 @app.get("/api/docs/{doc_name}")
 def get_doc_markdown(doc_name: str) -> Dict:
     allowed = {
@@ -277,9 +343,64 @@ if FRONTEND_DIR.exists():
     app.mount("/static", StaticFiles(directory=str(FRONTEND_DIR)), name="static")
 
 
-@app.get("/", response_class=HTMLResponse)
-def serve_index():
+def _serve_spa_page():
     index_path = FRONTEND_DIR / "index.html"
     if not index_path.exists():
         return HTMLResponse("<h1>SpecElucidate AI</h1><p>Frontend assets missing.</p>")
     return FileResponse(index_path)
+
+
+# Primary Multi-Page Application Routes
+@app.get("/", response_class=HTMLResponse)
+def serve_landing_page():
+    return _serve_spa_page()
+
+
+@app.get("/dashboard", response_class=HTMLResponse)
+def serve_dashboard_page():
+    return _serve_spa_page()
+
+
+@app.get("/simulator", response_class=HTMLResponse)
+def serve_simulator_page():
+    return _serve_spa_page()
+
+
+@app.get("/benchmarks", response_class=HTMLResponse)
+def serve_benchmarks_page():
+    return _serve_spa_page()
+
+
+@app.get("/workflow", response_class=HTMLResponse)
+def serve_workflow_page():
+    return _serve_spa_page()
+
+
+@app.get("/documentation", response_class=HTMLResponse)
+def serve_documentation_page():
+    return _serve_spa_page()
+
+
+# Clean HTTP Redirects for Alias & Legacy Paths
+@app.get("/home", include_in_schema=False)
+def redirect_home():
+    return RedirectResponse(url="/", status_code=307)
+
+
+@app.get("/studio", include_in_schema=False)
+@app.get("/app", include_in_schema=False)
+@app.get("/elucidate", include_in_schema=False)
+def redirect_to_dashboard():
+    return RedirectResponse(url="/dashboard", status_code=307)
+
+
+@app.get("/benchmark", include_in_schema=False)
+def redirect_to_benchmarks():
+    return RedirectResponse(url="/benchmarks", status_code=307)
+
+
+@app.get("/srs", include_in_schema=False)
+@app.get("/report", include_in_schema=False)
+@app.get("/docs-viewer", include_in_schema=False)
+def redirect_to_documentation():
+    return RedirectResponse(url="/documentation", status_code=307)

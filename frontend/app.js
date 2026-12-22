@@ -31,23 +31,105 @@ async function apiPost(url, payload) {
   return res.json();
 }
 
-/* ==================== NAVIGATION ==================== */
-function switchTab(target) {
-  $$(".nav-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === target));
-  $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${target}`));
+/* ==================== MULTI-PAGE ROUTER & NAVIGATION ==================== */
+const TAB_TO_ROUTE = {
+  home: "/",
+  studio: "/dashboard",
+  simulator: "/simulator",
+  benchmark: "/benchmarks",
+  workflow: "/workflow",
+  docs: "/documentation",
+};
 
-  if (target === "benchmark" && !state.benchmarkLoaded) {
+const ROUTE_TO_TAB = {
+  "/": "home",
+  "/home": "home",
+  "/dashboard": "studio",
+  "/studio": "studio",
+  "/app": "studio",
+  "/elucidate": "studio",
+  "/simulator": "simulator",
+  "/benchmarks": "benchmark",
+  "/benchmark": "benchmark",
+  "/workflow": "workflow",
+  "/documentation": "docs",
+  "/srs": "docs",
+  "/report": "docs",
+  "/docs-viewer": "docs",
+};
+
+const TAB_TITLES = {
+  home: "SpecElucidate AI — AI-Driven Drug Discovery Using MS/MS",
+  studio: "Dashboard — SpecElucidate AI",
+  simulator: "Forward MS/MS Simulator — SpecElucidate AI",
+  benchmark: "Benchmarks & Metrics — SpecElucidate AI",
+  workflow: "Workflow & Architecture — SpecElucidate AI",
+  docs: "SRS & Research Report — SpecElucidate AI",
+};
+
+function resolveTabFromPath(pathname) {
+  const clean = (pathname || "/").replace(/\/+$/, "") || "/";
+  return ROUTE_TO_TAB[clean.toLowerCase()] || "home";
+}
+
+function switchTab(target, { pushHistory = true, scrollTop = true } = {}) {
+  const validTab = TAB_TO_ROUTE[target] ? target : "home";
+  $$(".nav-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === validTab));
+  $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${validTab}`));
+
+  const targetRoute = TAB_TO_ROUTE[validTab];
+  if (pushHistory && window.location.pathname !== targetRoute) {
+    try {
+      window.history.pushState({ tab: validTab }, "", targetRoute);
+    } catch (_err) {
+      // Fallback cleanly if history API is unavailable
+    }
+  }
+  document.title = TAB_TITLES[validTab] || TAB_TITLES.home;
+  if (scrollTop) {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  if (validTab === "benchmark" && !state.benchmarkLoaded) {
     loadBenchmark();
   }
-  if (target === "docs" && !$("#docContent").dataset.loaded) {
+  if (validTab === "docs" && $("#docContent") && !$("#docContent").dataset.loaded) {
     loadDoc("srs");
   }
 }
 
 function initTabs() {
-  $$(".nav-tab").forEach((btn) => {
-    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+  $$("[data-nav-link]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const targetTab = el.dataset.tab || resolveTabFromPath(el.getAttribute("href"));
+      switchTab(targetTab, { pushHistory: true, scrollTop: true });
+    });
   });
+
+  window.addEventListener("popstate", () => {
+    const tab = resolveTabFromPath(window.location.pathname);
+    switchTab(tab, { pushHistory: false, scrollTop: false });
+  });
+
+  if ($("#jumpDatasetBtn")) {
+    $("#jumpDatasetBtn").addEventListener("click", () => {
+      const target = $("#dashboardDatasetSection");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  const initialTab = resolveTabFromPath(window.location.pathname);
+  const canonicalRoute = TAB_TO_ROUTE[initialTab];
+  if (window.location.pathname !== canonicalRoute) {
+    try {
+      window.history.replaceState({ tab: initialTab }, "", canonicalRoute);
+    } catch (_err) {
+      // Ignore
+    }
+  }
+  switchTab(initialTab, { pushHistory: false, scrollTop: false });
 }
 
 /* ==================== PROVENANCE & SAMPLE MATCHING ==================== */
@@ -56,6 +138,9 @@ function updateProvenanceBanners(samplesCount = null) {
     const uniqueFormulas = new Set(state.library.map((r) => r.formula).filter(Boolean)).size;
     const uniqueClasses = new Set(state.library.map((r) => r.drug_class).filter(Boolean)).size;
     const summaryText = `(${state.library.length} curated drugs, metabolites & structural isomers; ${uniqueFormulas} formulas; ${uniqueClasses} classes)`;
+    if ($("#dashLibCount")) {
+      $("#dashLibCount").textContent = `${state.library.length} Drugs`;
+    }
     if ($("#studioDatasetStats")) $("#studioDatasetStats").textContent = summaryText;
     if ($("#workflowDatasetStats")) $("#workflowDatasetStats").textContent = summaryText;
   }

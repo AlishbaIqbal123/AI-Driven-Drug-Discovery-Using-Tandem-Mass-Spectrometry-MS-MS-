@@ -163,11 +163,74 @@ def test_vercel_json_rewrites_and_constraints():
 
     rewrites = vercel_cfg.get("rewrites", [])
     pairs = [(r.get("source"), r.get("destination")) for r in rewrites]
-    for src in ("/favicon.ico", "/static/(.*)", "/api/(.*)", "/(.*)"):
-        assert (src, "/api/index") in pairs
+    expected_pairs = [
+        ("/favicon.ico", "/api/index?__vpath=/favicon.ico"),
+        ("/static/(.*)", "/api/index?__vpath=/static/$1"),
+        ("/api/(.*)", "/api/index?__vpath=/api/$1"),
+        ("/(.*)", "/api/index?__vpath=/$1"),
+    ]
+    for pair in expected_pairs:
+        assert pair in pairs
     for src, dst in pairs:
         assert "{" not in (src or "") and "}" not in (src or "")
         assert "{" not in (dst or "") and "}" not in (dst or "")
+
+
+def test_vercel_asgi_path_restoration_and_multipage_routes(client: TestClient):
+    # Simulate Vercel rewritten requests hitting /api/index?__vpath=...
+    assert client.get("/api/index").status_code == 200
+    assert "SpecElucidate" in client.get("/api/index?__vpath=/").text
+    assert client.get("/api/index?__vpath=/dashboard").status_code == 200
+    assert client.get("/api/index?__vpath=/favicon.ico").status_code == 200
+    assert client.get("/api/index?__vpath=/static/styles.css").status_code == 200
+    r_health = client.get("/api/index?__vpath=/api/health")
+    assert r_health.status_code == 200 and r_health.json()["status"] == "ok"
+    r_lib = client.get("/api/index?__vpath=/api/library&search=Caffeine")
+    assert r_lib.status_code == 200 and r_lib.json()["count"] >= 1
+
+    # Direct multi-page routes
+    for page_path in ("/", "/dashboard", "/simulator", "/benchmarks", "/workflow", "/documentation"):
+        r = client.get(page_path)
+        assert r.status_code == 200, f"Expected 200 on {page_path}"
+        assert "Developed by Minahil Anjum and Alishba Iqbal" in r.text
+
+    # Alias redirects (HTTP 307)
+    for alias, target in (
+        ("/home", "/"),
+        ("/studio", "/dashboard"),
+        ("/app", "/dashboard"),
+        ("/elucidate", "/dashboard"),
+        ("/benchmark", "/benchmarks"),
+        ("/srs", "/documentation"),
+        ("/report", "/documentation"),
+    ):
+        r = client.get(alias, follow_redirects=False)
+        assert r.status_code == 307
+        assert r.headers["location"] == target
+
+
+def test_landing_page_continuous_nav_animations_and_footer():
+    html = (FRONTEND_DIR / "index.html").read_text(encoding="utf-8")
+    css = (FRONTEND_DIR / "styles.css").read_text(encoding="utf-8")
+
+    # Landing page core sections + footer attribution
+    for token in (
+        "hero-section",
+        "Why SpecElucidate AI Exists",
+        "How to Use SpecElucidate AI in 5 Clear Steps",
+        "Interactive Elucidation &amp; Dataset Dashboard",
+        "Developed by Minahil Anjum and Alishba Iqbal",
+    ):
+        assert token in html, f"Missing landing/dashboard/footer element: {token}"
+
+    # Continuous infinite animations on navbar & hero
+    for anim_token in (
+        "navBorderFlow 6s linear infinite",
+        "logoBreath 4s ease-in-out infinite",
+        "activeShimmer 4.5s linear infinite",
+        "statusRadar 2.2s ease-out infinite",
+    ):
+        assert anim_token in css, f"Missing continuous animation: {anim_token}"
 
 
 def test_vercelignore_and_requirements_files():
