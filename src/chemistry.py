@@ -147,31 +147,45 @@ def tanimoto_binary(fp_a: np.ndarray, fp_b: np.ndarray) -> float:
     return max(0.0, min(1.0, dot / denom))
 
 
-def tanimoto_smiles(smiles_a: str, smiles_b: str, n_bits: int = 1024) -> float:
-    """Compute standard 1024-bit Morgan (ECFP4) Tanimoto similarity between two SMILES."""
-    mol_a = parse_smiles(smiles_a)
-    mol_b = parse_smiles(smiles_b)
-    if mol_a is None or mol_b is None:
+@lru_cache(maxsize=4096)
+def _morgan_fp_bitvect_cached(canonical_smiles: str, n_bits: int = 1024):
+    mol = Chem.MolFromSmiles(canonical_smiles)
+    if mol is None:
+        return None
+    return AllChem.GetMorganFingerprintAsBitVect(mol, radius=2, nBits=n_bits)
+
+
+@lru_cache(maxsize=8192)
+def _tanimoto_pair_cached(smi_a: str, smi_b: str, n_bits: int = 1024) -> float:
+    if smi_a == smi_b:
+        return 1.0
+    fp_a = _morgan_fp_bitvect_cached(smi_a, n_bits)
+    fp_b = _morgan_fp_bitvect_cached(smi_b, n_bits)
+    if fp_a is None or fp_b is None:
         return 0.0
-    fp_a = AllChem.GetMorganFingerprintAsBitVect(mol_a, radius=2, nBits=n_bits)
-    fp_b = AllChem.GetMorganFingerprintAsBitVect(mol_b, radius=2, nBits=n_bits)
     return float(DataStructs.TanimotoSimilarity(fp_a, fp_b))
 
 
-def mces_distance_proxy(smiles_a: str, smiles_b: str, timeout: int = 1) -> float:
-    """
-    Compute Maximum Common Edge Subgraph (MCES) graph edit distance proxy
-    aligned with MassSpecGym's structural distance metric:
-        MCES_dist(G1, G2) = |E1| + |E2| - 2 * |E_MCS|
-    Lower is better; 0.0 indicates identical molecular graph topology.
-    """
-    mol_a = parse_smiles(smiles_a)
-    mol_b = parse_smiles(smiles_b)
+def tanimoto_smiles(smiles_a: str, smiles_b: str, n_bits: int = 1024) -> float:
+    """Compute standard 1024-bit Morgan (ECFP4) Tanimoto similarity between two SMILES."""
+    can_a = canonicalize_smiles(smiles_a)
+    can_b = canonicalize_smiles(smiles_b)
+    if can_a is None or can_b is None:
+        return 0.0
+    if can_a == can_b:
+        return 1.0
+    a, b = (can_a, can_b) if can_a <= can_b else (can_b, can_a)
+    return _tanimoto_pair_cached(a, b, n_bits)
+
+
+@lru_cache(maxsize=4096)
+def _mces_distance_cached(smi_a: str, smi_b: str, timeout: int = 1) -> float:
+    if smi_a == smi_b:
+        return 0.0
+    mol_a = Chem.MolFromSmiles(smi_a)
+    mol_b = Chem.MolFromSmiles(smi_b)
     if mol_a is None or mol_b is None:
         return 50.0
-    if Chem.MolToSmiles(mol_a, canonical=True) == Chem.MolToSmiles(mol_b, canonical=True):
-        return 0.0
-
     e1 = mol_a.GetNumBonds()
     e2 = mol_b.GetNumBonds()
     try:
@@ -186,6 +200,23 @@ def mces_distance_proxy(smiles_a: str, smiles_b: str, timeout: int = 1) -> float
     except Exception:
         e_mcs = 0
     return float(max(0, e1 + e2 - 2 * e_mcs))
+
+
+def mces_distance_proxy(smiles_a: str, smiles_b: str, timeout: int = 1) -> float:
+    """
+    Compute Maximum Common Edge Subgraph (MCES) graph edit distance proxy
+    aligned with MassSpecGym's structural distance metric:
+        MCES_dist(G1, G2) = |E1| + |E2| - 2 * |E_MCS|
+    Lower is better; 0.0 indicates identical molecular graph topology.
+    """
+    can_a = canonicalize_smiles(smiles_a)
+    can_b = canonicalize_smiles(smiles_b)
+    if can_a is None or can_b is None:
+        return 50.0
+    if can_a == can_b:
+        return 0.0
+    a, b = (can_a, can_b) if can_a <= can_b else (can_b, can_a)
+    return _mces_distance_cached(a, b, timeout)
 
 
 @lru_cache(maxsize=1024)
@@ -218,18 +249,13 @@ def render_molecule_svg(smiles: str, width: int = 280, height: int = 190) -> str
         )
 
 
-def compute_cid_fragments(smiles: str, adduct: str = "[M+H]+") -> List[Dict]:
-    """
-    Physics-informed in silico CID fragmentation using RDKit bond cleavages:
-      1. Precursor ion [M+H]+ (or specified adduct)
-      2. Chemically valid neutral losses gated by presence of matching functional groups
-      3. Single acyclic bond cleavages + BRICS retrosynthetic bond cleavages
-      4. Secondary cleavages of major sub-fragments
-    Returns a sorted list of fragment dictionaries: {mz, intensity, annotation, frag_smiles}.
-    """
-    mol = parse_smiles(smiles)
+@lru_cache(maxsize=2048)
+def _compute_cid_fragments_cached(
+    canonical_smiles: str, adduct: str = "[M+H]+"
+) -> Tuple[Tuple[float, float, str, str], ...]:
+    mol = parse_smiles(canonical_smiles)
     if mol is None:
-        return []
+        return ()
 
     exact_mass = float(Descriptors.ExactMolWt(mol))
     shift = ADDUCT_SHIFTS.get(adduct, PROTON_MASS)
@@ -369,4 +395,31 @@ def compute_cid_fragments(smiles: str, adduct: str = "[M+H]+") -> List[Dict]:
         if max_i > 0:
             for p in peaks:
                 p["intensity"] = round(p["intensity"] / max_i, 4)
-    return peaks
+    return tuple(
+        (p["mz"], p["intensity"], p["annotation"], p["frag_smiles"])
+        for p in peaks
+    )
+
+
+def compute_cid_fragments(smiles: str, adduct: str = "[M+H]+") -> List[Dict]:
+    """
+    Physics-informed in silico CID fragmentation using RDKit bond cleavages:
+      1. Precursor ion [M+H]+ (or specified adduct)
+      2. Chemically valid neutral losses gated by presence of matching functional groups
+      3. Single acyclic bond cleavages + BRICS retrosynthetic bond cleavages
+      4. Secondary cleavages of major sub-fragments
+    Returns a sorted list of fresh fragment dictionaries: {mz, intensity, annotation, frag_smiles}.
+    """
+    can = canonicalize_smiles(smiles)
+    if can is None:
+        return []
+    cached = _compute_cid_fragments_cached(can, adduct)
+    return [
+        {
+            "mz": mz,
+            "intensity": intensity,
+            "annotation": annotation,
+            "frag_smiles": frag_smiles,
+        }
+        for mz, intensity, annotation, frag_smiles in cached
+    ]

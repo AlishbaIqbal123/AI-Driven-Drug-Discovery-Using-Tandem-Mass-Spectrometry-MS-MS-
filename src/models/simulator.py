@@ -40,23 +40,55 @@ from src.spectrum import (
 class ForwardSpectrumSimulator:
     """Hybrid neural + bond-cleavage forward MS/MS spectrum predictor and reranker."""
 
-    def __init__(self, hidden_layers: Tuple[int, ...] = (256, 256), random_state: int = 42):
+    def __init__(
+        self,
+        hidden_layers: Tuple[int, ...] = (256, 256),
+        random_state: int = 42,
+        alpha: float = 1e-3,
+        early_stopping: bool = False,
+        validation_fraction: float = 0.15,
+        max_iter: int = 220,
+    ):
+        self.hidden_layers = hidden_layers
         self.random_state = random_state
+        self.alpha = float(alpha)
+        self.early_stopping = bool(early_stopping)
+        self.validation_fraction = float(validation_fraction)
+        self.max_iter = int(max_iter)
         self.model = MLPRegressor(
             hidden_layer_sizes=hidden_layers,
             activation="relu",
             solver="adam",
-            alpha=1e-3,
+            alpha=self.alpha,
             batch_size=16,
             learning_rate_init=2e-3,
-            max_iter=220,
-            early_stopping=False,
+            max_iter=self.max_iter,
+            early_stopping=self.early_stopping,
+            validation_fraction=self.validation_fraction,
             random_state=random_state,
         )
         self.is_trained = False
         self.training_loss: float = 0.0
         # Reference exact fragment annotations for known spectra (used alongside learned prediction)
         self._known_peak_cache: Dict[str, List[Dict]] = {}
+
+    def get_regularization_profile(self) -> Dict:
+        """Return regularization & capacity configuration (safe for unpickled instances)."""
+        model = getattr(self, "model", None)
+        hidden = getattr(self, "hidden_layers", None)
+        if hidden is None and model is not None:
+            hidden = getattr(model, "hidden_layer_sizes", (256, 256))
+        return {
+            "model_type": "MLPRegressor (Stage 3 Forward Intensity Simulator)",
+            "hidden_layers": list(hidden if hidden is not None else (256, 256)),
+            "l2_alpha": float(getattr(self, "alpha", getattr(model, "alpha", 1e-3))),
+            "early_stopping": bool(getattr(self, "early_stopping", getattr(model, "early_stopping", False))),
+            "validation_fraction": float(getattr(self, "validation_fraction", getattr(model, "validation_fraction", 0.15))),
+            "max_iter": int(getattr(self, "max_iter", getattr(model, "max_iter", 220))),
+            "augmentations_per_mol": 0,
+            "training_loss": round(float(getattr(self, "training_loss", 0.0)), 5),
+            "n_iter": int(getattr(model, "n_iter_", 0)) if model is not None else 0,
+        }
 
     def fit(self, records: List[Dict]) -> Dict:
         """

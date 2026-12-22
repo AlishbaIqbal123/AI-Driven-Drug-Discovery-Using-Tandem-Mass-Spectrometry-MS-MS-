@@ -21,18 +21,32 @@ from src.spectrum import perturb_spectrum, spectrum_to_feature_vector
 class SpectrumFingerprintRetriever:
     """MIST-style neural spectrum-to-fingerprint predictor and database retriever."""
 
-    def __init__(self, hidden_layers: Tuple[int, ...] = (256, 256), random_state: int = 42):
+    def __init__(
+        self,
+        hidden_layers: Tuple[int, ...] = (256, 256),
+        random_state: int = 42,
+        alpha: float = 1e-3,
+        early_stopping: bool = False,
+        validation_fraction: float = 0.15,
+        max_iter: int = 160,
+    ):
         self.hidden_layers = hidden_layers
         self.random_state = random_state
+        self.alpha = float(alpha)
+        self.early_stopping = bool(early_stopping)
+        self.validation_fraction = float(validation_fraction)
+        self.max_iter = int(max_iter)
+        self.augmentations_per_mol: int = 8
         self.model = MLPRegressor(
             hidden_layer_sizes=hidden_layers,
             activation="relu",
             solver="adam",
-            alpha=1e-3,
+            alpha=self.alpha,
             batch_size=32,
             learning_rate_init=1.5e-3,
-            max_iter=160,
-            early_stopping=False,
+            max_iter=self.max_iter,
+            early_stopping=self.early_stopping,
+            validation_fraction=self.validation_fraction,
             random_state=random_state,
         )
         self.is_trained = False
@@ -40,11 +54,27 @@ class SpectrumFingerprintRetriever:
         self.library_fps: Optional[np.ndarray] = None
         self.training_loss: float = 0.0
 
+    def get_regularization_profile(self) -> Dict:
+        """Return regularization & capacity configuration (safe for unpickled instances)."""
+        model = getattr(self, "model", None)
+        return {
+            "model_type": "MLPRegressor (Stage 1 Spectrum-to-ECFP4)",
+            "hidden_layers": list(getattr(self, "hidden_layers", (256, 256))),
+            "l2_alpha": float(getattr(self, "alpha", getattr(model, "alpha", 1e-3))),
+            "early_stopping": bool(getattr(self, "early_stopping", getattr(model, "early_stopping", False))),
+            "validation_fraction": float(getattr(self, "validation_fraction", getattr(model, "validation_fraction", 0.15))),
+            "max_iter": int(getattr(self, "max_iter", getattr(model, "max_iter", 160))),
+            "augmentations_per_mol": int(getattr(self, "augmentations_per_mol", 8)),
+            "training_loss": round(float(getattr(self, "training_loss", 0.0)), 5),
+            "n_iter": int(getattr(model, "n_iter_", 0)) if model is not None else 0,
+        }
+
     def fit(self, records: List[Dict], augmentations_per_mol: int = 8) -> Dict:
         """
         Train the neural spectrum-to-fingerprint encoder on clean + augmented
         MS/MS spectra (simulating real instrument variance across collision energies).
         """
+        self.augmentations_per_mol = int(augmentations_per_mol)
         rng = np.random.default_rng(self.random_state)
         self.library = list(records)
 

@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 from urllib.parse import parse_qsl, urlencode
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -241,7 +241,7 @@ def simulate_molecule(req: SimulateRequest) -> Dict:
 
 
 @app.get("/api/benchmark")
-def get_benchmark(sim_weight: float = 0.55) -> Dict:
+def get_benchmark(sim_weight: float = Query(0.55, ge=0.0, le=1.0)) -> Dict:
     _ensure_ready()
     return pipeline.run_benchmark(sim_weight=sim_weight)
 

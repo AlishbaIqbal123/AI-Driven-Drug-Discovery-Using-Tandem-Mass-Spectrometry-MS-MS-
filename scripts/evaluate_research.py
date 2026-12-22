@@ -554,7 +554,8 @@ def run_all_evaluations(include_pytest: bool = True) -> Dict:
     )
 
     sample_eval = evaluate_sample_queries(pipeline)
-    noisy_benchmark = pipeline.run_benchmark(sim_weight=0.55, seed=2026)
+    noisy_benchmark = pipeline.run_in_library_benchmark(sim_weight=0.55, seed=2026)
+    held_out_benchmark = pipeline.run_benchmark(sim_weight=0.55, seed=2026)
     loo_eval = evaluate_full_loo_pretrained(pipeline)
     cv_eval = evaluate_8fold_unseen_cv(pipeline.records, sim_weight=0.55)
 
@@ -566,6 +567,17 @@ def run_all_evaluations(include_pytest: bool = True) -> Dict:
     # Strip verbose per_compound from benchmark copy to keep JSON focused (keep full traces in LOO & CV)
     noisy_summary = {k: v for k, v in noisy_benchmark.items() if k != "per_compound"}
     noisy_summary["per_compound_count"] = len(noisy_benchmark.get("per_compound", []))
+    noisy_summary["caveat"] = (
+        "Memorized in-library upper bound; see unseen_8fold_cv_leak_free and "
+        "train_vs_held_out_comparison for honest generalization."
+    )
+
+    held_out_summary = {
+        k: v
+        for k, v in held_out_benchmark.items()
+        if k not in ("per_compound", "train_vs_held_out_comparison", "regularization_and_generalization_checks")
+    }
+    held_out_summary["per_compound_count"] = len(held_out_benchmark.get("per_compound", []))
 
     results = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -586,6 +598,9 @@ def run_all_evaluations(include_pytest: bool = True) -> Dict:
         "pytest_verification": pytest_info,
         "sample_queries_evaluation": sample_eval,
         "in_library_noisy_benchmark": noisy_summary,
+        "held_out_benchmark_summary": held_out_summary,
+        "train_vs_held_out_comparison": held_out_benchmark["train_vs_held_out_comparison"],
+        "regularization_and_generalization_checks": held_out_benchmark["regularization_and_generalization_checks"],
         "leave_one_out_64_pretrained": loo_eval,
         "unseen_8fold_cv_leak_free": cv_eval,
         "literature_comparison": [

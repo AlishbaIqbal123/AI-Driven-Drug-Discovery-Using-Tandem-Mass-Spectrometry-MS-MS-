@@ -131,7 +131,7 @@ SpecElucidate AI is a self-contained web application comprising a Python 3.12+ /
 ### FR-7: Quantitative Benchmark & Unseen-Molecule Evaluation
 | ID | Requirement Description | Priority | Acceptance Criteria |
 |---|---|---|---|
-| **FR-7.1** | The system shall evaluate Stage 1 vs. Stage 3 across all 64 curated compounds under noisy experimental perturbations and report **Top-1, Top-5, Top-10 Accuracy**, **Mean Top-1 Tanimoto Similarity**, and **Mean Top-1 MCES Distance**. | High | `/api/benchmark` returns all 5 metrics side-by-side (`100.0%` in-library retrieval) plus 12-compound LOO probe (`100.0%` validity, `0.5193` mean best Tanimoto). |
+| **FR-7.1** | The system shall evaluate Stage 1+2 vs. Stage 1+2+3 under **strict leak-free 8-fold unseen cross-validation** (plus explicit train/memorized-in-library vs. held-out comparison, subgroup breakdown, and regularization/leakage audits) and report **Top-1, Top-5, Top-10 Accuracy**, **Mean Top-1 Tanimoto Similarity**, and **Mean Top-1 MCES Distance**. | High | `/api/benchmark` returns honest unseen held-out CV metrics (`10.94% -> 17.19%` Top-1; `39.29%` analog-supported; `0.00%` scaffold-isolated; `100.0%` de novo validity), train-vs-held-out comparison (`100.0%` memorized vs `17.19%` unseen), and regularization/leakage checks. |
 | **FR-7.2** | An offline research evaluation script (`scripts/evaluate_research.py`) shall execute 5-sample testing, 64-compound LOO (`23.44%` Top-1), and strict leak-free 8-fold unseen CV (`10.94% -> 17.19%` Top-1) without modifying `trained_pipeline_v1.pkl`. | High | `docs/EVALUATION_RESULTS.json` is generated cleanly with preserved SHA-256 checksums for `.json` and `.pkl` artifacts. |
 
 ### FR-8: Integrated Documentation, Dataset Provenance & Workflow Transparency
@@ -195,7 +195,7 @@ SpecElucidate AI is a self-contained web application comprising a Python 3.12+ /
 | `/api/parse-spectrum-text` | `POST` | Parses raw spectrum text payload. |
 | `/api/elucidate` | `POST` | Runs the full 3-stage pipeline (`hide_compound_id` supported) and returns ranked candidates, mirror plots, SVGs, and timings. |
 | `/api/simulate` | `POST` | Runs Stage 3 forward simulator on any user-entered SMILES and adduct. |
-| `/api/benchmark` | `GET` | Executes live MassSpecGym-aligned Stage 1 vs. Stage 3 benchmark evaluation (`64` noisy spectra + `12`-compound LOO probe). |
+| `/api/benchmark` | `GET` | Executes strict leak-free 8-fold unseen CV benchmark (`sim_weight` in `[0, 1]`), returning held-out metrics, subgroup breakdown, train-vs-held-out comparison, regularization checks, and generalization gap audit. |
 | `/api/docs/{doc_name}` | `GET` | Returns project documentation (`srs`, `report`, `architecture`). |
 
 ### 5.2 Execution Sequence Diagram

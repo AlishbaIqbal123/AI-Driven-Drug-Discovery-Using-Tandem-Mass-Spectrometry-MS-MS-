@@ -276,7 +276,7 @@ def build_report_model(ev: Dict) -> DocModel:
             ["FR-4.1 – 4.3", "Stage 2 conditioned de novo generation (15 MedChem SMARTS + BRICS, 100% valid).", "Critical", f"Every DE_NOVO SMILES passes Chem.SanitizeMol ({cv_a['chemical_validity_pct']:.1f}% in 8-fold CV: {cv_a['valid_denovo_candidates']}/{cv_a['total_denovo_candidates']}; {loo_a['valid_denovo_candidates']}/{loo_a['total_denovo_candidates']} in LOO)."],
             ["FR-5.1 – 5.4", "Stage 3 forward CID+neural MS/MS simulation, Cosine/Mod-Cosine rerank & Simulator tab.", "Critical", f"S_final = (1-alpha)*S_ret + alpha*S_sim boosts unseen CV Top-1 by +{cv_gain['top1_delta_pp']:.2f} pp; /api/simulate works on any SMILES."],
             ["FR-6.1 – 6.4", "Interactive mirror plots, RDKit 2D SVGs, top-32 FP heatmap & /favicon.ico 200 OK.", "High", "Zero 404s; valid multi-res ICO served at /favicon.ico and linked in index.html."],
-            ["FR-7.1 / 7.2", "Live noisy benchmark (/api/benchmark) + offline leak-free 8-fold CV & LOO script.", "High", "Reproducible metrics saved to docs/EVALUATION_RESULTS.json without altering .pkl."],
+            ["FR-7.1 / 7.2", "Live leak-free 8-fold unseen CV (/api/benchmark), train-vs-held-out & regularization audit + offline evaluation script.", "High", "Reproducible unseen metrics (10.94% -> 17.19% Top-1) & leakage checks saved to docs/EVALUATION_RESULTS.json without altering .pkl."],
             ["FR-8.1", "Provenance banners, 3-click guide, 5-step walkthrough, Dataset Inspector & Docs viewer.", "High", "All 5 tabs & /api/docs/{srs,report,architecture} render cleanly."],
         ],
     )
@@ -308,7 +308,7 @@ def build_report_model(ev: Dict) -> DocModel:
             ["/api/parse-spectrum & -text", "POST", "Parses uploaded .mgf/.json/.csv/.txt files or raw text (HTTP 400 on invalid input)."],
             ["/api/elucidate", "POST", "Runs 3-stage pipeline (supports hide_compound_id, alpha, mass window, de novo toggle)."],
             ["/api/simulate", "POST", "Runs Stage 3 forward simulator on any SMILES + adduct."],
-            ["/api/benchmark", "GET", "Executes 64-compound noisy benchmark + 12-compound LOO probe."],
+            ["/api/benchmark", "GET", "Executes strict leak-free 8-fold unseen CV benchmark (sim_weight in [0, 1]), returning held-out metrics, subgroup breakdown, train-vs-held-out comparison, and regularization/leakage audits."],
             ["/api/docs/{doc_name}", "GET", "Returns Markdown content for srs, report, or architecture (strict allowlist)."],
         ],
     )
@@ -444,9 +444,9 @@ def build_report_model(ev: Dict) -> DocModel:
         rows=sample_rows,
     )
 
-    doc.add_h2("7.2 64-Compound Noisy In-Library Benchmark & 64-Compound LOO (Pre-Trained Model)")
+    doc.add_h2("7.2 64-Compound Memorized In-Library Upper Bound & 64-Compound LOO (Pre-Trained Model)")
     doc.add_bullet(
-        f"**Noisy In-Library Benchmark (`run_benchmark(sim_weight=0.55)`):** Across `64` harshly perturbed spectra (`mz_jitter=0.03 Da`, `intensity_noise=0.65`, `dropout_prob=0.45`, `12` noise peaks), Stage 1 and Stage 3 both achieve **{noisy['stage3_reranked']['top1_accuracy']:.1f}% Top-1 / Top-5 / Top-10**, **{noisy['stage3_reranked']['mean_tanimoto']:.4f} Mean Tanimoto**, and **{noisy['stage3_reranked']['mean_mces']:.2f} Mean MCES** (12-compound LOO probe: `{noisy['denovo_discovery_probe']['total_valid_denovo_generated']}` valid novel candidates, `{noisy['denovo_discovery_probe']['chemical_validity_pct']:.1f}%` validity, `{noisy['denovo_discovery_probe']['mean_best_tanimoto']:.4f}` mean best Tanimoto)."
+        f"**Memorized In-Library Upper Bound (`run_in_library_benchmark(sim_weight=0.55)`):** Across `64` harshly perturbed spectra (`mz_jitter=0.03 Da`, `intensity_noise=0.65`, `dropout_prob=0.45`, `12` noise peaks) with targets present in the database, Stage 1 and Stage 3 both achieve **{noisy['stage3_reranked']['top1_accuracy']:.1f}% Top-1 / Top-5 / Top-10**, **{noisy['stage3_reranked']['mean_tanimoto']:.4f} Mean Tanimoto**, and **{noisy['stage3_reranked']['mean_mces']:.2f} Mean MCES** (12-compound LOO probe: `{noisy['denovo_discovery_probe']['total_valid_denovo_generated']}` valid novel candidates, `{noisy['denovo_discovery_probe']['chemical_validity_pct']:.1f}%` validity, `{noisy['denovo_discovery_probe']['mean_best_tanimoto']:.4f}` mean best Tanimoto)."
     )
     doc.add_bullet(
         f"**64-Compound Leave-One-Out (LOO) on `trained_pipeline_v1.pkl` (`exclude_ids` fixed, `formula=None`):** Achieves **{loo_a['top1_pct']:.2f}% ({loo_a['top1_hits']}/64)** Top-1 and Top-10 exact recovery with **{loo_a['chemical_validity_pct']:.1f}% ({loo_a['valid_denovo_candidates']}/{loo_a['total_denovo_candidates']})** chemical validity (`{loo_b['valid_denovo_candidates']}/{loo_b['total_denovo_candidates']}` before Stage 3), **{loo_a['mean_top1_tanimoto']:.4f}** Mean Top-1 Tanimoto (`{loo_b['mean_top1_tanimoto']:.4f}` before Stage 3), and **{loo_a['mean_top1_mces']:.2f}** Mean Top-1 MCES (`{loo_b['mean_top1_mces']:.2f}` before Stage 3)."
@@ -511,6 +511,74 @@ def build_report_model(ev: Dict) -> DocModel:
             ],
         ],
     )
+
+    tvh = ev.get("train_vs_held_out_comparison")
+    reg = ev.get("regularization_and_generalization_checks")
+    if tvh and reg:
+        mem = tvh["train_memorized_in_library"]
+        unseen = tvh["held_out_unseen_cv"]
+        gap = tvh["generalization_gap"]
+        s1_reg = reg["stage1_regularization"]
+        s3_reg = reg["stage3_regularization"]
+        probe = reg["regularized_probe"]
+
+        doc.add_h2("7.4 Train (Memorized In-Library) vs. Held-Out Unseen Generalization Gap & Regularization Audit")
+        doc.add_p(
+            f"Evaluating a model on perturbed copies of its own training set (`run_in_library_benchmark`) yields **{mem['stage3_top1_accuracy']:.2f}% Top-1** because all 64 targets are memorized in Stage 1's 8x augmented training set, retained in the retrieval DB, and cached in Stage 3's `_known_peak_cache`. By contrast, `/api/benchmark` now enforces strict leak-free 8-fold unseen CV (`formula=None`), exposing an honest **{gap['top1_gap_pp']:.2f} percentage-point** generalization gap between memorized in-library retrieval and truly unseen molecules (`{unseen['stage1_plus_2_plus_3_top1_accuracy']:.2f}%` overall; `{unseen['analog_supported_top1_accuracy']:.2f}%` analog-supported; `{unseen['scaffold_isolated_top1_accuracy']:.2f}%` scaffold-isolated)."
+        )
+        doc.add_table(
+            headers=["Evaluation Regime", "Top-1 (%)", "Top-10 (%)", "Mean Tanimoto", "Mean MCES", "Diagnostic Interpretation"],
+            rows=[
+                [
+                    "Train / Memorized In-Library (64 perturbed)",
+                    f"{mem['stage3_top1_accuracy']:.2f}%",
+                    f"{mem['top10_accuracy']:.2f}%",
+                    f"{mem['mean_tanimoto']:.4f}",
+                    f"{mem['mean_mces']:.2f}",
+                    "Targets present in Stage 1 train, Stage 3 cache & DB",
+                ],
+                [
+                    "Held-Out Unseen 8-Fold CV (Stage 1+2+3)",
+                    f"{unseen['stage1_plus_2_plus_3_top1_accuracy']:.2f}%",
+                    f"{unseen['top10_accuracy']:.2f}%",
+                    f"{unseen['mean_tanimoto']:.4f}",
+                    f"{unseen['mean_mces']:.2f}",
+                    "Strictly unseen molecules, formula=None, zero leakage",
+                ],
+                [
+                    "Generalization Gap (Memorized vs. Unseen)",
+                    f"-{gap['top1_gap_pp']:.2f} pp",
+                    f"-{gap['top10_gap_pp']:.2f} pp",
+                    f"-{gap['tanimoto_gap']:.4f}",
+                    f"+{gap['mces_gap']:.2f}",
+                    "Driven by DB exclusion & scaffold isolation (0/36)",
+                ],
+            ],
+        )
+        doc.add_table(
+            headers=["Regularization / Audit Control", "Configuration / Fold Probe", "Measured Evidence & Outcome"],
+            rows=[
+                [
+                    "Stage 1 L2 & Augmentation",
+                    f"MLP {s1_reg['hidden_layers']}, alpha={s1_reg['l2_alpha']}, aug=8x/mol",
+                    f"early_stopping={s1_reg['early_stopping']}, max_iter={s1_reg['max_iter']}, train_loss={s1_reg['training_loss']}",
+                ],
+                [
+                    "Stage 3 L2 Regularization",
+                    f"MLP {s3_reg['hidden_layers']}, alpha={s3_reg['l2_alpha']}, aug=0",
+                    f"early_stopping={s3_reg['early_stopping']}, max_iter={s3_reg['max_iter']}, train_loss={s3_reg['training_loss']}",
+                ],
+                [
+                    "Fold 1 Higher-Reg Probe (alpha=1e-2, early_stop=True)",
+                    f"Baseline loss {probe['baseline']['stage1_train_loss']} vs Reg loss {probe['higher_regularization']['stage1_train_loss']}",
+                    f"Unseen Top-1: {probe['baseline']['unseen_top1_pct']:.1f}% vs {probe['higher_regularization']['unseen_top1_pct']:.1f}% (Tanimoto {probe['baseline']['unseen_mean_tanimoto']:.3f} vs {probe['higher_regularization']['unseen_mean_tanimoto']:.3f})",
+                ],
+            ]
+            + [
+                [chk["check"], chk["status"], chk["detail"]]
+                for chk in reg.get("leakage_and_validity_checks", [])
+            ],
+        )
 
     doc.add_page_break()
 
