@@ -1,0 +1,9 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.git/
+tests/
+scripts/
+docs/*.docx
+docs/EVALUATION_RESULTS.json

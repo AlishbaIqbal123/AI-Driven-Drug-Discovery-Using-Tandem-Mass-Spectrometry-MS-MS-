@@ -1,0 +1,72 @@
+{
+  "title": "Acetaminophen ESI+ MS/MS Query",
+  "precursor_mz": 152.0706,
+  "adduct": "[M+H]+",
+  "formula": "C8H9NO2",
+  "peaks": [
+    {
+      "mz": 45.0335,
+      "intensity": 0.4162
+    },
+    {
+      "mz": 46.0287,
+      "intensity": 0.1162
+    },
+    {
+      "mz": 60.0444,
+      "intensity": 0.4162
+    },
+    {
+      "mz": 65.0386,
+      "intensity": 0.2
+    },
+    {
+      "mz": 79.0542,
+      "intensity": 0.1894
+    },
+    {
+      "mz": 93.0335,
+      "intensity": 0.38
+    },
+    {
+      "mz": 94.0651,
+      "intensity": 0.1894
+    },
+    {
+      "mz": 95.0491,
+      "intensity": 0.4162
+    },
+    {
+      "mz": 110.06,
+      "intensity": 1.0
+    },
+    {
+      "mz": 122.06,
+      "intensity": 0.1825
+    },
+    {
+      "mz": 124.0757,
+      "intensity": 0.298
+    },
+    {
+      "mz": 134.06,
+      "intensity": 0.3121
+    },
+    {
+      "mz": 135.0441,
+      "intensity": 0.2838
+    },
+    {
+      "mz": 136.0757,
+      "intensity": 0.4162
+    },
+    {
+      "mz": 138.055,
+      "intensity": 0.2554
+    },
+    {
+      "mz": 152.0706,
+      "intensity": 0.72
+    }
+  ]
+}

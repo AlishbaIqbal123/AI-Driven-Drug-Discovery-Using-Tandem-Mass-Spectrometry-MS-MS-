@@ -1,0 +1,7981 @@
+[
+  {
+    "id": "DRUG001",
+    "name": "Caffeine",
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "drug_class": "CNS Stimulant / Methylxanthine",
+    "indication": "Adenosine receptor antagonist; central nervous system stimulant",
+    "formula": "C8H10N4O2",
+    "exact_mass": 194.08038,
+    "molecular_weight": 194.194,
+    "adduct": "[M+H]+",
+    "precursor_mz": 195.0877,
+    "logp": -1.03,
+    "tpsa": 61.82,
+    "hbd": 0,
+    "hba": 3,
+    "qed": 0.538,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 69.0447,
+        "intensity": 0.18,
+        "annotation": "[C3H4N2+H]+"
+      },
+      {
+        "mz": 83.0604,
+        "intensity": 0.24,
+        "annotation": "[C4H6N2+H]+"
+      },
+      {
+        "mz": 110.0713,
+        "intensity": 0.48,
+        "annotation": "[C5H7N3+H]+"
+      },
+      {
+        "mz": 138.0662,
+        "intensity": 1.0,
+        "annotation": "[M+H-CH3NCO]+"
+      },
+      {
+        "mz": 167.0564,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6N4O2]+"
+      },
+      {
+        "mz": 181.072,
+        "intensity": 0.42,
+        "annotation": "CID frag [C7H8N4O2]+"
+      },
+      {
+        "mz": 195.0877,
+        "intensity": 0.85,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG002",
+    "name": "Theobromine",
+    "smiles": "Cn1cnc2c1c(=O)[nH]c(=O)n2C",
+    "drug_class": "Methylxanthine / Caffeine Metabolite",
+    "indication": "Vasodilator, diuretic, and primary human metabolite of caffeine (isomer of theophylline)",
+    "formula": "C7H8N4O2",
+    "exact_mass": 180.06473,
+    "molecular_weight": 180.167,
+    "adduct": "[M+H]+",
+    "precursor_mz": 181.072,
+    "logp": -1.04,
+    "tpsa": 72.68,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.562,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 108.0556,
+        "intensity": 0.28,
+        "annotation": "[C5H5N3+H]+"
+      },
+      {
+        "mz": 110.0713,
+        "intensity": 0.42,
+        "annotation": "[C5H7N3+H]+"
+      },
+      {
+        "mz": 138.0662,
+        "intensity": 1.0,
+        "annotation": "[M+H-HNCO]+"
+      },
+      {
+        "mz": 153.0407,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C5H4N4O2]+"
+      },
+      {
+        "mz": 163.0614,
+        "intensity": 0.35,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 167.0564,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H6N4O2]+"
+      },
+      {
+        "mz": 181.072,
+        "intensity": 0.9,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG003",
+    "name": "Theophylline",
+    "smiles": "Cn1c(=O)c2nc[nH]c2n(C)c1=O",
+    "drug_class": "Bronchodilator / Methylxanthine",
+    "indication": "Asthma and COPD bronchodilator (constitutional isomer of theobromine & paraxanthine)",
+    "formula": "C7H8N4O2",
+    "exact_mass": 180.06473,
+    "molecular_weight": 180.167,
+    "adduct": "[M+H]+",
+    "precursor_mz": 181.072,
+    "logp": -1.04,
+    "tpsa": 72.68,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.562,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 69.0447,
+        "intensity": 0.22,
+        "annotation": "[C3H4N2+H]+"
+      },
+      {
+        "mz": 96.0556,
+        "intensity": 0.44,
+        "annotation": "[C4H5N3+H]+"
+      },
+      {
+        "mz": 124.0505,
+        "intensity": 1.0,
+        "annotation": "[M+H-CH3NCO]+"
+      },
+      {
+        "mz": 153.0407,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C5H4N4O2]+"
+      },
+      {
+        "mz": 167.0564,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H6N4O2]+"
+      },
+      {
+        "mz": 181.072,
+        "intensity": 0.85,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG004",
+    "name": "Paraxanthine",
+    "smiles": "Cn1c(=O)[nH]c2ncn(C)c2c1=O",
+    "drug_class": "Caffeine Metabolite",
+    "indication": "Major CYP1A2 human metabolite of caffeine (isomer of theophylline & theobromine)",
+    "formula": "C7H8N4O2",
+    "exact_mass": 180.06473,
+    "molecular_weight": 180.167,
+    "adduct": "[M+H]+",
+    "precursor_mz": 181.072,
+    "logp": -1.04,
+    "tpsa": 72.68,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.562,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 96.0556,
+        "intensity": 0.3804,
+        "annotation": "[C4H5N3+H]+"
+      },
+      {
+        "mz": 124.0505,
+        "intensity": 1.0,
+        "annotation": "[M+H-CH3NCO]+"
+      },
+      {
+        "mz": 142.0611,
+        "intensity": 0.5217,
+        "annotation": "[M+H-C2H3N]+"
+      },
+      {
+        "mz": 153.0407,
+        "intensity": 0.2077,
+        "annotation": "2nd CID [C5H4N4O2]+"
+      },
+      {
+        "mz": 167.0564,
+        "intensity": 0.4565,
+        "annotation": "CID frag [C6H6N4O2]+"
+      },
+      {
+        "mz": 181.072,
+        "intensity": 0.9565,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG005",
+    "name": "Acetaminophen",
+    "smiles": "CC(=O)Nc1ccc(O)cc1",
+    "drug_class": "Analgesic / Antipyretic",
+    "indication": "First-line non-opioid analgesic and antipyretic (paracetamol)",
+    "formula": "C8H9NO2",
+    "exact_mass": 151.06333,
+    "molecular_weight": 151.165,
+    "adduct": "[M+H]+",
+    "precursor_mz": 152.0706,
+    "logp": 1.35,
+    "tpsa": 49.33,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.595,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 46.0287,
+        "intensity": 0.1162,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H5NO]+"
+      },
+      {
+        "mz": 65.0386,
+        "intensity": 0.2,
+        "annotation": "[C5H5]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 93.0335,
+        "intensity": 0.38,
+        "annotation": "[C6H5O]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C6H7N]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C6H6O]+"
+      },
+      {
+        "mz": 110.06,
+        "intensity": 1.0,
+        "annotation": "[M+H-C2H2O]+ (4-aminophenol)"
+      },
+      {
+        "mz": 122.06,
+        "intensity": 0.1825,
+        "annotation": "2nd CID [C7H7NO]+"
+      },
+      {
+        "mz": 124.0757,
+        "intensity": 0.298,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 134.06,
+        "intensity": 0.3121,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C8H9NO]+"
+      },
+      {
+        "mz": 138.055,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C7H7NO2]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG006",
+    "name": "Phenacetin",
+    "smiles": "CCOc1ccc(NC(C)=O)cc1",
+    "drug_class": "Analgesic (Historical) / Acetaminophen Analog",
+    "indication": "Ethoxy analog of acetaminophen metabolized to acetaminophen via O-deethylation",
+    "formula": "C10H13NO2",
+    "exact_mass": 179.09463,
+    "molecular_weight": 179.219,
+    "adduct": "[M+H]+",
+    "precursor_mz": 180.1019,
+    "logp": 2.04,
+    "tpsa": 38.33,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.771,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 46.0287,
+        "intensity": 0.1162,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H6O]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H5NO]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3595,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C6H7N]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.1825,
+        "annotation": "2nd CID [C7H8O]+"
+      },
+      {
+        "mz": 110.06,
+        "intensity": 1.0,
+        "annotation": "[C6H8NO]+"
+      },
+      {
+        "mz": 122.06,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C7H7NO]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C8H10O]+"
+      },
+      {
+        "mz": 124.0757,
+        "intensity": 0.1825,
+        "annotation": "2nd CID [C7H9NO]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C8H9NO]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.6,
+        "annotation": "[M+H-C2H2O]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.45,
+        "annotation": "[M+H-C2H4]+"
+      },
+      {
+        "mz": 163.0754,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 166.0863,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C9H11NO2]+"
+      },
+      {
+        "mz": 180.1019,
+        "intensity": 0.75,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG007",
+    "name": "Acetanilide",
+    "smiles": "CC(=O)Nc1ccccc1",
+    "drug_class": "Analgesic / Acetaminophen Core Analog",
+    "indication": "Parent anilide precursor of acetaminophen",
+    "formula": "C8H9NO",
+    "exact_mass": 135.06841,
+    "molecular_weight": 135.166,
+    "adduct": "[M+H]+",
+    "precursor_mz": 136.0757,
+    "logp": 1.64,
+    "tpsa": 29.1,
+    "hbd": 1,
+    "hba": 1,
+    "qed": 0.623,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 46.0287,
+        "intensity": 0.1162,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H5NO]+"
+      },
+      {
+        "mz": 77.0386,
+        "intensity": 0.36,
+        "annotation": "[C6H5]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3595,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 1.0,
+        "annotation": "[M+H-C2H2O]+ (aniline)"
+      },
+      {
+        "mz": 108.0808,
+        "intensity": 0.298,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 119.0491,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 122.06,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C7H7NO]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG008",
+    "name": "Aspirin",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "drug_class": "NSAID / Antiplatelet",
+    "indication": "Irreversible COX-1/COX-2 inhibitor used for pain, fever, and cardiovascular prophylaxis",
+    "formula": "C9H8O4",
+    "exact_mass": 180.04226,
+    "molecular_weight": 180.159,
+    "adduct": "[M+H]+",
+    "precursor_mz": 181.0495,
+    "logp": 1.31,
+    "tpsa": 63.6,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.55,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.3812,
+        "annotation": "BRICS [CH2O2+H]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O2]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3595,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 93.0335,
+        "intensity": 0.25,
+        "annotation": "[C6H5O]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C7H6O]+"
+      },
+      {
+        "mz": 121.0284,
+        "intensity": 1.0,
+        "annotation": "[C7H5O2]+ (salicyloyl)"
+      },
+      {
+        "mz": 123.0441,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C7H6O2]+"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.3595,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 139.0389,
+        "intensity": 0.68,
+        "annotation": "[M+H-C2H2O]+ (salicylic acid)"
+      },
+      {
+        "mz": 151.039,
+        "intensity": 0.1825,
+        "annotation": "2nd CID [C8H6O3]+"
+      },
+      {
+        "mz": 153.0546,
+        "intensity": 0.3358,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 163.039,
+        "intensity": 0.3121,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 165.0546,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C9H8O3]+"
+      },
+      {
+        "mz": 167.0339,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C8H6O4]+"
+      },
+      {
+        "mz": 181.0495,
+        "intensity": 0.45,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG009",
+    "name": "Salicylic Acid",
+    "smiles": "O=C(O)c1ccccc1O",
+    "drug_class": "Aspirin Metabolite / Keratolytic",
+    "indication": "Active primary hydrolysis metabolite of aspirin",
+    "formula": "C7H6O3",
+    "exact_mass": 138.03169,
+    "molecular_weight": 138.122,
+    "adduct": "[M+H]+",
+    "precursor_mz": 139.039,
+    "logp": 1.09,
+    "tpsa": 57.53,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.61,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.3578,
+        "annotation": "BRICS [CH2O2+H]+"
+      },
+      {
+        "mz": 65.0386,
+        "intensity": 0.22,
+        "annotation": "[C5H5]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1713,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 93.0335,
+        "intensity": 0.4,
+        "annotation": "[M+H-HCOOH]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.42,
+        "annotation": "BRICS [C6H6O+H]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.1778,
+        "annotation": "2nd CID [C7H6O]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.2797,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 121.0284,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 123.0441,
+        "intensity": 0.3907,
+        "annotation": "CID frag [C7H6O2]+"
+      },
+      {
+        "mz": 139.0389,
+        "intensity": 0.65,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG010",
+    "name": "Methyl Salicylate",
+    "smiles": "COC(=O)c1ccccc1O",
+    "drug_class": "Topical Analgesic / Ester",
+    "indication": "Topical counterirritant salicylate ester (oil of wintergreen)",
+    "formula": "C8H8O3",
+    "exact_mass": 152.04734,
+    "molecular_weight": 152.149,
+    "adduct": "[M+H]+",
+    "precursor_mz": 153.0546,
+    "logp": 1.18,
+    "tpsa": 46.53,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.614,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [CH2O2]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H4O2]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 93.0335,
+        "intensity": 0.35,
+        "annotation": "[C6H5O]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O+H]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 121.0284,
+        "intensity": 1.0,
+        "annotation": "[M+H-CH3OH]+"
+      },
+      {
+        "mz": 123.0441,
+        "intensity": 0.357,
+        "annotation": "CID frag [C7H6O2]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H8O2]+"
+      },
+      {
+        "mz": 139.039,
+        "intensity": 0.42,
+        "annotation": "CID frag [C7H6O3]+"
+      },
+      {
+        "mz": 153.0546,
+        "intensity": 0.7,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG011",
+    "name": "Ibuprofen",
+    "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
+    "drug_class": "NSAID (Propionic Acid)",
+    "indication": "Non-selective COX inhibitor for inflammation, pain, and fever",
+    "formula": "C13H18O2",
+    "exact_mass": 206.13068,
+    "molecular_weight": 206.285,
+    "adduct": "[M+H]+",
+    "precursor_mz": 207.138,
+    "logp": 3.07,
+    "tpsa": 37.3,
+    "hbd": 1,
+    "hba": 1,
+    "qed": 0.822,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H8]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 57.071,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C4H10]+"
+      },
+      {
+        "mz": 59.0491,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H6O]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H4O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C3H6O2+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H8]+"
+      },
+      {
+        "mz": 105.0699,
+        "intensity": 0.28,
+        "annotation": "[C8H9]+"
+      },
+      {
+        "mz": 107.0855,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H10]+"
+      },
+      {
+        "mz": 119.0855,
+        "intensity": 0.42,
+        "annotation": "[C9H11]+"
+      },
+      {
+        "mz": 121.1012,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H12]+"
+      },
+      {
+        "mz": 133.1023,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C10H14]+"
+      },
+      {
+        "mz": 135.0804,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H10O]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 149.0961,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H12O]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H10O2]+"
+      },
+      {
+        "mz": 161.1325,
+        "intensity": 1.0,
+        "annotation": "[M+H-HCOOH]+"
+      },
+      {
+        "mz": 163.1481,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 165.091,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H12O2]+"
+      },
+      {
+        "mz": 177.1274,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C12H16O]+"
+      },
+      {
+        "mz": 179.1067,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 189.1274,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 191.143,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H18O]+"
+      },
+      {
+        "mz": 193.1223,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C12H16O2]+"
+      },
+      {
+        "mz": 207.138,
+        "intensity": 0.55,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG012",
+    "name": "Naproxen",
+    "smiles": "COc1ccc2cc(C(C)C(=O)O)ccc2c1",
+    "drug_class": "NSAID (Propionic Acid)",
+    "indication": "Long-acting COX inhibitor for arthritis and acute musculoskeletal pain",
+    "formula": "C14H14O3",
+    "exact_mass": 230.09429,
+    "molecular_weight": 230.263,
+    "adduct": "[M+H]+",
+    "precursor_mz": 231.1016,
+    "logp": 3.04,
+    "tpsa": 46.53,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.881,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 59.0491,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H6O]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H4O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C3H6O2+H]+"
+      },
+      {
+        "mz": 129.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C10H8+H]+"
+      },
+      {
+        "mz": 141.0699,
+        "intensity": 0.3,
+        "annotation": "[C11H9]+"
+      },
+      {
+        "mz": 145.0648,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H8O]+"
+      },
+      {
+        "mz": 157.1012,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H12]+"
+      },
+      {
+        "mz": 159.0804,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H10O]+"
+      },
+      {
+        "mz": 170.0726,
+        "intensity": 0.48,
+        "annotation": "[C12H10O]+"
+      },
+      {
+        "mz": 173.0961,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H12O]+"
+      },
+      {
+        "mz": 185.0961,
+        "intensity": 1.0,
+        "annotation": "[M+H-HCOOH]+"
+      },
+      {
+        "mz": 187.0754,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H10O2]+"
+      },
+      {
+        "mz": 189.091,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 199.0754,
+        "intensity": 0.2577,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 201.091,
+        "intensity": 0.357,
+        "annotation": "CID frag [C13H12O2]+"
+      },
+      {
+        "mz": 203.0703,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 213.091,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 215.1067,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H14O2]+"
+      },
+      {
+        "mz": 217.0859,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H12O3]+"
+      },
+      {
+        "mz": 231.1016,
+        "intensity": 0.62,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG013",
+    "name": "Ketoprofen",
+    "smiles": "CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1",
+    "drug_class": "NSAID (Propionic Acid)",
+    "indication": "Benzophenone-based NSAID inhibiting prostaglandin synthesis",
+    "formula": "C16H14O3",
+    "exact_mass": 254.09429,
+    "molecular_weight": 254.285,
+    "adduct": "[M+H]+",
+    "precursor_mz": 255.1016,
+    "logp": 3.11,
+    "tpsa": 54.37,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.853,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 59.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H6O]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H4O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C3H6O2+H]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 105.0335,
+        "intensity": 0.62,
+        "annotation": "[C7H5O]+ (benzoyl)"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H6O]+"
+      },
+      {
+        "mz": 135.0804,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C9H10O]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H10O2]+"
+      },
+      {
+        "mz": 163.0754,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H10O2]+"
+      },
+      {
+        "mz": 165.0546,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H8O3]+"
+      },
+      {
+        "mz": 177.0546,
+        "intensity": 0.35,
+        "annotation": "[M+H-C6H6]+"
+      },
+      {
+        "mz": 179.0703,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H10O3]+"
+      },
+      {
+        "mz": 183.0804,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H10O]+"
+      },
+      {
+        "mz": 197.0961,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C14H12O]+"
+      },
+      {
+        "mz": 209.0961,
+        "intensity": 1.0,
+        "annotation": "[M+H-HCOOH]+"
+      },
+      {
+        "mz": 211.1117,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 213.091,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 225.091,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C15H12O2]+"
+      },
+      {
+        "mz": 227.0703,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 237.091,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 239.1067,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H14O2]+"
+      },
+      {
+        "mz": 241.0859,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H12O3]+"
+      },
+      {
+        "mz": 255.1016,
+        "intensity": 0.7,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG014",
+    "name": "Diclofenac",
+    "smiles": "O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl",
+    "drug_class": "NSAID (Acetic Acid)",
+    "indication": "Potent COX-2 preferential NSAID for osteoarthritis and pain",
+    "formula": "C14H11Cl2NO2",
+    "exact_mass": 295.01668,
+    "molecular_weight": 296.153,
+    "adduct": "[M+H]+",
+    "precursor_mz": 296.024,
+    "logp": 4.36,
+    "tpsa": 49.33,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.881,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H4O]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H4O2+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C7H8]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C6H7N]+"
+      },
+      {
+        "mz": 108.0808,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C7H9N]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8O]+"
+      },
+      {
+        "mz": 128.0262,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6ClN]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H9NO]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H8O2]+"
+      },
+      {
+        "mz": 144.9617,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C6H4Cl2]+"
+      },
+      {
+        "mz": 146.9763,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H4Cl2+H]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H9NO2]+"
+      },
+      {
+        "mz": 161.9872,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H5Cl2N]+"
+      },
+      {
+        "mz": 178.0651,
+        "intensity": 0.32,
+        "annotation": "[C13H8N]+"
+      },
+      {
+        "mz": 204.0575,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C12H10ClN]+"
+      },
+      {
+        "mz": 215.0496,
+        "intensity": 1.0,
+        "annotation": "[M+H-HCOOH-Cl]+"
+      },
+      {
+        "mz": 238.0185,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C12H9Cl2N]+"
+      },
+      {
+        "mz": 246.068,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H12ClNO]+"
+      },
+      {
+        "mz": 250.0185,
+        "intensity": 0.85,
+        "annotation": "[M+H-HCOOH]+"
+      },
+      {
+        "mz": 252.0341,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 254.0134,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 260.0473,
+        "intensity": 0.3389,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 262.0629,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C14H12ClNO2]+"
+      },
+      {
+        "mz": 268.029,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 278.0134,
+        "intensity": 0.45,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 278.9974,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 280.029,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H11Cl2NO]+"
+      },
+      {
+        "mz": 296.024,
+        "intensity": 0.6,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG015",
+    "name": "Indomethacin",
+    "smiles": "COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1",
+    "drug_class": "NSAID (Indole)",
+    "indication": "Indole-acetic acid NSAID used in gout and patent ductus arteriosus",
+    "formula": "C19H16ClNO4",
+    "exact_mass": 357.07679,
+    "molecular_weight": 357.793,
+    "adduct": "[M+H]+",
+    "precursor_mz": 358.0841,
+    "logp": 3.93,
+    "tpsa": 68.53,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.768,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H4O]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H4O2+H]+"
+      },
+      {
+        "mz": 111.0,
+        "intensity": 0.42,
+        "annotation": "[C6H4Cl]+"
+      },
+      {
+        "mz": 113.0153,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H5Cl+H]+"
+      },
+      {
+        "mz": 138.9945,
+        "intensity": 1.0,
+        "annotation": "[C7H4ClO]+ (4-chlorobenzoyl)"
+      },
+      {
+        "mz": 141.0102,
+        "intensity": 0.42,
+        "annotation": "CID frag [C7H5ClO]+"
+      },
+      {
+        "mz": 160.0757,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C10H9NO+H]+"
+      },
+      {
+        "mz": 174.0913,
+        "intensity": 0.34,
+        "annotation": "[C11H12NO]+"
+      },
+      {
+        "mz": 190.0863,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C11H11NO2]+"
+      },
+      {
+        "mz": 206.0812,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C11H11NO3]+"
+      },
+      {
+        "mz": 218.0812,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H11NO3]+"
+      },
+      {
+        "mz": 220.0968,
+        "intensity": 0.42,
+        "annotation": "CID frag [C12H13NO3]+"
+      },
+      {
+        "mz": 232.0968,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H13NO3]+"
+      },
+      {
+        "mz": 234.0761,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H11NO4]+"
+      },
+      {
+        "mz": 248.0917,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H13NO4]+"
+      },
+      {
+        "mz": 270.068,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H12ClNO]+"
+      },
+      {
+        "mz": 284.0837,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C17H14ClNO]+"
+      },
+      {
+        "mz": 286.0629,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H12ClNO2]+"
+      },
+      {
+        "mz": 300.0786,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C17H14ClNO2]+"
+      },
+      {
+        "mz": 312.0786,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 316.0735,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 322.1074,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 324.123,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C19H17NO4]+"
+      },
+      {
+        "mz": 326.0578,
+        "intensity": 0.2577,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 328.0735,
+        "intensity": 0.357,
+        "annotation": "CID frag [C18H14ClNO3]+"
+      },
+      {
+        "mz": 340.0735,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 342.0891,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H16ClNO3]+"
+      },
+      {
+        "mz": 344.0684,
+        "intensity": 0.42,
+        "annotation": "CID frag [C18H14ClNO4]+"
+      },
+      {
+        "mz": 358.0841,
+        "intensity": 0.65,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG016",
+    "name": "Celecoxib",
+    "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "drug_class": "Selective COX-2 Inhibitor",
+    "indication": "Diaryl-substituted pyrazole selective COX-2 anti-inflammatory drug",
+    "formula": "C17H14F3N3O2S",
+    "exact_mass": 381.07588,
+    "molecular_weight": 381.379,
+    "adduct": "[M+H]+",
+    "precursor_mz": 382.0832,
+    "logp": 3.51,
+    "tpsa": 77.98,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.754,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 53.0197,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [CH2F2]+"
+      },
+      {
+        "mz": 68.9958,
+        "intensity": 0.1856,
+        "annotation": "CID frag [CHF3]+"
+      },
+      {
+        "mz": 71.0103,
+        "intensity": 0.3627,
+        "annotation": "BRICS [CHF3+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 81.9957,
+        "intensity": 0.42,
+        "annotation": "CID frag [H3NO2S]+"
+      },
+      {
+        "mz": 91.0553,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C7H8]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C7H8+H]+"
+      },
+      {
+        "mz": 137.0321,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C4H3F3N2]+"
+      },
+      {
+        "mz": 158.027,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H7NO2S]+"
+      },
+      {
+        "mz": 159.0917,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H10N2]+"
+      },
+      {
+        "mz": 209.0885,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C11H10F2N2]+"
+      },
+      {
+        "mz": 213.0634,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H7F3N2]+"
+      },
+      {
+        "mz": 224.0488,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H9N3O2S]+"
+      },
+      {
+        "mz": 227.0791,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H9F3N2]+"
+      },
+      {
+        "mz": 235.123,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C16H14N2]+"
+      },
+      {
+        "mz": 262.0878,
+        "intensity": 0.45,
+        "annotation": "[C15H11F2N2]+"
+      },
+      {
+        "mz": 274.0456,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H9F2N3O2S]+"
+      },
+      {
+        "mz": 277.0253,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H7F3N2O2S]+"
+      },
+      {
+        "mz": 282.094,
+        "intensity": 1.0,
+        "annotation": "[M+H-SO2NH2-HF]+"
+      },
+      {
+        "mz": 285.1198,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C17H14F2N2]+"
+      },
+      {
+        "mz": 289.0947,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C16H11F3N2]+"
+      },
+      {
+        "mz": 292.0362,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H8F3N3O2S]+"
+      },
+      {
+        "mz": 303.1104,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H13F3N2]+"
+      },
+      {
+        "mz": 314.0958,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H15N3O2S]+"
+      },
+      {
+        "mz": 362.0769,
+        "intensity": 0.5,
+        "annotation": "[M+H-HF]+"
+      },
+      {
+        "mz": 364.0926,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C17H15F2N3O2S]+"
+      },
+      {
+        "mz": 365.0566,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 367.0723,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H13F3N2O2S]+"
+      },
+      {
+        "mz": 368.0675,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H12F3N3O2S]+"
+      },
+      {
+        "mz": 382.0832,
+        "intensity": 0.8,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG017",
+    "name": "Lidocaine",
+    "smiles": "CCN(CC)CC(=O)Nc1c(C)cccc1C",
+    "drug_class": "Local Anesthetic / Class IB Antiarrhythmic",
+    "indication": "Voltage-gated sodium channel blocker",
+    "formula": "C14H22N2O",
+    "exact_mass": 234.17321,
+    "molecular_weight": 234.343,
+    "adduct": "[M+H]+",
+    "precursor_mz": 235.1805,
+    "logp": 2.58,
+    "tpsa": 32.34,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.849,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C2H4O+H]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 58.0651,
+        "intensity": 0.38,
+        "annotation": "[C3H8N]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C2H5NO]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 86.0964,
+        "intensity": 1.0,
+        "annotation": "[CH2=N+(C2H5)2]"
+      },
+      {
+        "mz": 88.0757,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C4H9NO]+"
+      },
+      {
+        "mz": 102.0913,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C5H11NO]+"
+      },
+      {
+        "mz": 103.0866,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C4H10N2O]+"
+      },
+      {
+        "mz": 105.071,
+        "intensity": 0.2661,
+        "annotation": "CID frag [C8H10]+"
+      },
+      {
+        "mz": 107.0855,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C8H10+H]+"
+      },
+      {
+        "mz": 116.107,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C6H13NO]+"
+      },
+      {
+        "mz": 117.1022,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C5H12N2O]+"
+      },
+      {
+        "mz": 122.0964,
+        "intensity": 0.26,
+        "annotation": "[C8H12N]+ (xylidine)"
+      },
+      {
+        "mz": 131.1179,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C6H14N2O]+"
+      },
+      {
+        "mz": 150.0913,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C9H11NO]+"
+      },
+      {
+        "mz": 164.107,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C10H13NO]+"
+      },
+      {
+        "mz": 179.1179,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C10H14N2O]+"
+      },
+      {
+        "mz": 193.1335,
+        "intensity": 0.2209,
+        "annotation": "2nd CID [C11H16N2O]+"
+      },
+      {
+        "mz": 207.1492,
+        "intensity": 0.42,
+        "annotation": "CID frag [C12H18N2O]+"
+      },
+      {
+        "mz": 218.1539,
+        "intensity": 0.252,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 221.1648,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C13H20N2O]+"
+      },
+      {
+        "mz": 235.1805,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG018",
+    "name": "Bupivacaine",
+    "smiles": "CCCCN1CCCCC1C(=O)Nc1c(C)cccc1C",
+    "drug_class": "Local Anesthetic",
+    "indication": "Long-acting amide local anesthetic for regional nerve blocks",
+    "formula": "C18H28N2O",
+    "exact_mass": 288.22016,
+    "molecular_weight": 288.435,
+    "adduct": "[M+H]+",
+    "precursor_mz": 289.2274,
+    "logp": 3.9,
+    "tpsa": 32.34,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.891,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H8]+"
+      },
+      {
+        "mz": 46.0287,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 57.071,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C4H10]+"
+      },
+      {
+        "mz": 59.0855,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C4H10+H]+"
+      },
+      {
+        "mz": 86.0964,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C5H11N+H]+"
+      },
+      {
+        "mz": 98.0964,
+        "intensity": 0.35,
+        "annotation": "[C6H12N]+"
+      },
+      {
+        "mz": 100.1121,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C6H13N]+"
+      },
+      {
+        "mz": 105.071,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C8H10]+"
+      },
+      {
+        "mz": 107.0855,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C8H10+H]+"
+      },
+      {
+        "mz": 114.0913,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H11NO]+"
+      },
+      {
+        "mz": 122.0964,
+        "intensity": 0.25,
+        "annotation": "[C8H12N]+"
+      },
+      {
+        "mz": 128.107,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H13NO]+"
+      },
+      {
+        "mz": 129.1022,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H12N2O]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H9NO]+"
+      },
+      {
+        "mz": 140.1434,
+        "intensity": 1.0,
+        "annotation": "[C9H18N]+ (butylpiperidine)"
+      },
+      {
+        "mz": 142.1226,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H15NO]+"
+      },
+      {
+        "mz": 143.1179,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H14N2O]+"
+      },
+      {
+        "mz": 150.0913,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H11NO]+"
+      },
+      {
+        "mz": 156.1383,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H17NO]+"
+      },
+      {
+        "mz": 157.1335,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H16N2O]+"
+      },
+      {
+        "mz": 170.1539,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H19NO]+"
+      },
+      {
+        "mz": 185.1648,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H20N2O]+"
+      },
+      {
+        "mz": 219.1492,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H18N2O]+"
+      },
+      {
+        "mz": 233.1648,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H20N2O]+"
+      },
+      {
+        "mz": 247.1805,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H22N2O]+"
+      },
+      {
+        "mz": 261.1961,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 272.2009,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 275.2118,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C17H26N2O]+"
+      },
+      {
+        "mz": 289.2274,
+        "intensity": 0.7,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG019",
+    "name": "Procaine",
+    "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1",
+    "drug_class": "Local Anesthetic (Ester)",
+    "indication": "Amino-ester local anesthetic metabolized to PABA",
+    "formula": "C13H20N2O2",
+    "exact_mass": 236.15248,
+    "molecular_weight": 236.315,
+    "adduct": "[M+H]+",
+    "precursor_mz": 237.1598,
+    "logp": 1.77,
+    "tpsa": 55.56,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.604,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2488,
+        "annotation": "2nd CID [C3H9N]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C3H6O2]+"
+      },
+      {
+        "mz": 88.1121,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C5H13N]+"
+      },
+      {
+        "mz": 90.0913,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C4H11NO]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.3812,
+        "annotation": "BRICS [C6H7N+H]+"
+      },
+      {
+        "mz": 100.1121,
+        "intensity": 0.78,
+        "annotation": "[C6H14N]+"
+      },
+      {
+        "mz": 102.1277,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C6H15N]+"
+      },
+      {
+        "mz": 104.107,
+        "intensity": 0.1162,
+        "annotation": "2nd CID [C5H13NO]+"
+      },
+      {
+        "mz": 118.0863,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C5H11NO2]+"
+      },
+      {
+        "mz": 120.0444,
+        "intensity": 1.0,
+        "annotation": "[C7H6NO]+ (aminobenzoyl)"
+      },
+      {
+        "mz": 122.06,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C7H7NO]+"
+      },
+      {
+        "mz": 138.055,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C7H7NO2]+"
+      },
+      {
+        "mz": 146.1176,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C7H15NO2]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C9H10O2]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C8H9NO2]+"
+      },
+      {
+        "mz": 164.0706,
+        "intensity": 0.52,
+        "annotation": "[M+H-HN(C2H5)2]+"
+      },
+      {
+        "mz": 166.0863,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C9H11NO2]+"
+      },
+      {
+        "mz": 181.0972,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C9H12N2O2]+"
+      },
+      {
+        "mz": 191.1543,
+        "intensity": 0.246,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 193.1699,
+        "intensity": 0.3216,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 194.1176,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C11H15NO2]+"
+      },
+      {
+        "mz": 195.1128,
+        "intensity": 0.2488,
+        "annotation": "2nd CID [C10H14N2O2]+"
+      },
+      {
+        "mz": 209.1285,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H16N2O2]+"
+      },
+      {
+        "mz": 220.1332,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 222.1489,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C13H19NO2]+"
+      },
+      {
+        "mz": 223.1441,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C12H18N2O2]+"
+      },
+      {
+        "mz": 237.1598,
+        "intensity": 0.68,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG020",
+    "name": "Propranolol",
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "drug_class": "Beta-Blocker (Non-selective)",
+    "indication": "Beta-adrenergic antagonist for hypertension, arrhythmias, and migraine prophylaxis",
+    "formula": "C16H21NO2",
+    "exact_mass": 259.15723,
+    "molecular_weight": 259.349,
+    "adduct": "[M+H]+",
+    "precursor_mz": 260.1645,
+    "logp": 2.58,
+    "tpsa": 41.49,
+    "hbd": 2,
+    "hba": 3,
+    "qed": 0.838,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.42,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 61.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8O+H]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7NO]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO]+"
+      },
+      {
+        "mz": 77.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H8O2]+"
+      },
+      {
+        "mz": 92.0706,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO2]+"
+      },
+      {
+        "mz": 98.0964,
+        "intensity": 0.38,
+        "annotation": "[C6H12N]+"
+      },
+      {
+        "mz": 104.107,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C5H13NO]+"
+      },
+      {
+        "mz": 116.107,
+        "intensity": 1.0,
+        "annotation": "[C6H14NO]+"
+      },
+      {
+        "mz": 118.1226,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO]+"
+      },
+      {
+        "mz": 127.0553,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C10H8]+"
+      },
+      {
+        "mz": 129.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C10H8+H]+"
+      },
+      {
+        "mz": 134.1176,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO2]+"
+      },
+      {
+        "mz": 145.0648,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H8O]+"
+      },
+      {
+        "mz": 157.0648,
+        "intensity": 0.44,
+        "annotation": "[C11H9O]+"
+      },
+      {
+        "mz": 159.0804,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H10O]+"
+      },
+      {
+        "mz": 183.0804,
+        "intensity": 0.65,
+        "annotation": "[M+H-C3H9N-H2O]+"
+      },
+      {
+        "mz": 189.091,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C12H12O2]+"
+      },
+      {
+        "mz": 203.1067,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H14O2]+"
+      },
+      {
+        "mz": 218.1176,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H15NO2]+"
+      },
+      {
+        "mz": 232.1332,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 242.1539,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 243.138,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 244.1696,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H21NO]+"
+      },
+      {
+        "mz": 246.1489,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H19NO2]+"
+      },
+      {
+        "mz": 260.1645,
+        "intensity": 0.76,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG021",
+    "name": "Atenolol",
+    "smiles": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",
+    "drug_class": "Beta-Blocker (Beta-1 Selective)",
+    "indication": "Cardioselective beta-1 blocker for hypertension and angina",
+    "formula": "C14H22N2O3",
+    "exact_mass": 266.16304,
+    "molecular_weight": 266.341,
+    "adduct": "[M+H]+",
+    "precursor_mz": 267.1703,
+    "logp": 0.45,
+    "tpsa": 84.58,
+    "hbd": 3,
+    "hba": 4,
+    "qed": 0.638,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 46.0287,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH3NO]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H5NO+H]+"
+      },
+      {
+        "mz": 61.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8O+H]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7NO]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.32,
+        "annotation": "[C4H12N]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 104.107,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C5H13NO]+"
+      },
+      {
+        "mz": 116.107,
+        "intensity": 0.6,
+        "annotation": "[C6H14NO]+"
+      },
+      {
+        "mz": 118.1226,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO]+"
+      },
+      {
+        "mz": 134.1176,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO2]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H9NO]+"
+      },
+      {
+        "mz": 145.0648,
+        "intensity": 1.0,
+        "annotation": "[C10H9O]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H9NO2]+"
+      },
+      {
+        "mz": 166.0863,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H11NO2]+"
+      },
+      {
+        "mz": 190.0863,
+        "intensity": 0.72,
+        "annotation": "[M+H-C3H9N-H2O]+"
+      },
+      {
+        "mz": 196.0968,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H13NO3]+"
+      },
+      {
+        "mz": 210.1125,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H15NO3]+"
+      },
+      {
+        "mz": 224.1645,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H21NO2]+"
+      },
+      {
+        "mz": 225.1234,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H16N2O3]+"
+      },
+      {
+        "mz": 239.139,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 249.1598,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 250.1438,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 251.1754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H22N2O2]+"
+      },
+      {
+        "mz": 252.1594,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H21NO3]+"
+      },
+      {
+        "mz": 253.1547,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H20N2O3]+"
+      },
+      {
+        "mz": 267.1703,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG022",
+    "name": "Metoprolol",
+    "smiles": "COCCc1ccc(OCC(O)CNC(C)C)cc1",
+    "drug_class": "Beta-Blocker (Beta-1 Selective)",
+    "indication": "Selective beta-1 receptor blocker for heart failure and hypertension",
+    "formula": "C15H25NO3",
+    "exact_mass": 267.18344,
+    "molecular_weight": 267.369,
+    "adduct": "[M+H]+",
+    "precursor_mz": 268.1907,
+    "logp": 1.61,
+    "tpsa": 50.72,
+    "hbd": 2,
+    "hba": 4,
+    "qed": 0.714,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H6O]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.42,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 61.0648,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C3H8O+H]+"
+      },
+      {
+        "mz": 63.0441,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O2]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.35,
+        "annotation": "[C4H12N]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 104.107,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C5H13NO]+"
+      },
+      {
+        "mz": 116.107,
+        "intensity": 1.0,
+        "annotation": "[C6H14NO]+"
+      },
+      {
+        "mz": 118.1226,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO]+"
+      },
+      {
+        "mz": 134.1176,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H15NO2]+"
+      },
+      {
+        "mz": 137.0961,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H12O]+"
+      },
+      {
+        "mz": 153.091,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H12O2]+"
+      },
+      {
+        "mz": 159.0804,
+        "intensity": 0.46,
+        "annotation": "[C11H11O]+"
+      },
+      {
+        "mz": 167.1067,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H14O2]+"
+      },
+      {
+        "mz": 191.1067,
+        "intensity": 0.58,
+        "annotation": "[M+H-C3H9N-H2O]+"
+      },
+      {
+        "mz": 197.1172,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H16O3]+"
+      },
+      {
+        "mz": 210.1489,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C12H19NO2]+"
+      },
+      {
+        "mz": 211.1329,
+        "intensity": 0.42,
+        "annotation": "CID frag [C12H18O3]+"
+      },
+      {
+        "mz": 224.1645,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H21NO2]+"
+      },
+      {
+        "mz": 226.1438,
+        "intensity": 0.42,
+        "annotation": "CID frag [C12H19NO3]+"
+      },
+      {
+        "mz": 236.1645,
+        "intensity": 0.2577,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 238.1802,
+        "intensity": 0.357,
+        "annotation": "CID frag [C14H23NO2]+"
+      },
+      {
+        "mz": 240.1594,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 250.1802,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 251.1642,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 252.1958,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H25NO2]+"
+      },
+      {
+        "mz": 254.1751,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H23NO3]+"
+      },
+      {
+        "mz": 268.1907,
+        "intensity": 0.8,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG023",
+    "name": "Pindolol",
+    "smiles": "CC(C)NCC(O)COc1cccc2[nH]ccc12",
+    "drug_class": "Beta-Blocker (Partial Agonist)",
+    "indication": "Non-selective beta-blocker with intrinsic sympathomimetic activity",
+    "formula": "C14H20N2O2",
+    "exact_mass": 248.15248,
+    "molecular_weight": 248.326,
+    "adduct": "[M+H]+",
+    "precursor_mz": 249.1598,
+    "logp": 1.91,
+    "tpsa": 57.28,
+    "hbd": 3,
+    "hba": 3,
+    "qed": 0.732,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.42,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 61.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8O+H]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7NO]+"
+      },
+      {
+        "mz": 63.0441,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H6O2]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO]+"
+      },
+      {
+        "mz": 77.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H8O2]+"
+      },
+      {
+        "mz": 90.0913,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C4H11NO]+"
+      },
+      {
+        "mz": 92.0706,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO2]+"
+      },
+      {
+        "mz": 104.107,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C5H13NO]+"
+      },
+      {
+        "mz": 116.107,
+        "intensity": 1.0,
+        "annotation": "[C6H14NO]+"
+      },
+      {
+        "mz": 118.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H7N]+"
+      },
+      {
+        "mz": 134.06,
+        "intensity": 0.45,
+        "annotation": "[C8H8NO]+"
+      },
+      {
+        "mz": 148.0757,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H9NO]+"
+      },
+      {
+        "mz": 172.0757,
+        "intensity": 0.62,
+        "annotation": "[M+H-C3H9N-H2O]+"
+      },
+      {
+        "mz": 176.107,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C11H13NO]+"
+      },
+      {
+        "mz": 178.0863,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H11NO2]+"
+      },
+      {
+        "mz": 191.1179,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C11H14N2O]+"
+      },
+      {
+        "mz": 192.1019,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H13NO2]+"
+      },
+      {
+        "mz": 207.1128,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H14N2O2]+"
+      },
+      {
+        "mz": 221.1285,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 231.1492,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 232.1332,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 233.1648,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H20N2O]+"
+      },
+      {
+        "mz": 235.1441,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H18N2O2]+"
+      },
+      {
+        "mz": 249.1598,
+        "intensity": 0.76,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG024",
+    "name": "Dopamine",
+    "smiles": "NCCc1ccc(O)c(O)c1",
+    "drug_class": "Neurotransmitter / Catecholamine",
+    "indication": "Endogenous catecholamine neurotransmitter and vasopressor",
+    "formula": "C8H11NO2",
+    "exact_mass": 153.07898,
+    "molecular_weight": 153.181,
+    "adduct": "[M+H]+",
+    "precursor_mz": 154.0863,
+    "logp": 0.6,
+    "tpsa": 66.48,
+    "hbd": 3,
+    "hba": 3,
+    "qed": 0.545,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H7N+H]+"
+      },
+      {
+        "mz": 91.0542,
+        "intensity": 0.35,
+        "annotation": "[C7H7]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C7H8O]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O2+H]+"
+      },
+      {
+        "mz": 119.0491,
+        "intensity": 0.48,
+        "annotation": "[M+H-NH3-H2O]+"
+      },
+      {
+        "mz": 122.0964,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H11N]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10O]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O2]+"
+      },
+      {
+        "mz": 126.055,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.3532,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11NO]+"
+      },
+      {
+        "mz": 139.0754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10O2]+"
+      },
+      {
+        "mz": 154.0863,
+        "intensity": 0.65,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG025",
+    "name": "Norepinephrine",
+    "smiles": "NC[C@H](O)c1ccc(O)c(O)c1",
+    "drug_class": "Neurotransmitter / Catecholamine",
+    "indication": "Endogenous sympathomimetic catecholamine (hydroxylated dopamine)",
+    "formula": "C8H11NO3",
+    "exact_mass": 169.07389,
+    "molecular_weight": 169.18,
+    "adduct": "[M+H]+",
+    "precursor_mz": 170.0812,
+    "logp": 0.09,
+    "tpsa": 86.71,
+    "hbd": 4,
+    "hba": 4,
+    "qed": 0.472,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H7NO+H]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.42,
+        "annotation": "[C7H7O]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O2+H]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C7H8O2]+"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 0.58,
+        "annotation": "[M+H-H2O-NH3]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H11NO]+"
+      },
+      {
+        "mz": 139.0754,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10O2]+"
+      },
+      {
+        "mz": 141.0546,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O3]+"
+      },
+      {
+        "mz": 142.0499,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 153.0546,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 154.0863,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11NO2]+"
+      },
+      {
+        "mz": 155.0703,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10O3]+"
+      },
+      {
+        "mz": 170.0812,
+        "intensity": 0.52,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG026",
+    "name": "Epinephrine",
+    "smiles": "CNC[C@H](O)c1ccc(O)c(O)c1",
+    "drug_class": "Hormone / Sympathomimetic",
+    "indication": "Adrenaline; emergency treatment of anaphylaxis and cardiac arrest",
+    "formula": "C9H13NO3",
+    "exact_mass": 183.08954,
+    "molecular_weight": 183.207,
+    "adduct": "[M+H]+",
+    "precursor_mz": 184.0968,
+    "logp": 0.35,
+    "tpsa": 72.72,
+    "hbd": 4,
+    "hba": 4,
+    "qed": 0.51,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C2H6O+H]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9N]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7NO]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9NO]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.38,
+        "annotation": "[C7H7O]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O2+H]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C7H8O2]+"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 0.46,
+        "annotation": "[M+H-H2O-CH3NH2]+"
+      },
+      {
+        "mz": 139.0754,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10O2]+"
+      },
+      {
+        "mz": 141.0546,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O3]+"
+      },
+      {
+        "mz": 152.107,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H13NO]+"
+      },
+      {
+        "mz": 154.0863,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H11NO2]+"
+      },
+      {
+        "mz": 155.0703,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10O3]+"
+      },
+      {
+        "mz": 156.0655,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 166.0863,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 167.0703,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 168.1019,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H13NO2]+"
+      },
+      {
+        "mz": 169.0733,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 170.0812,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11NO3]+"
+      },
+      {
+        "mz": 184.0968,
+        "intensity": 0.55,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG027",
+    "name": "Serotonin",
+    "smiles": "NCCc1c[nH]c2ccc(O)cc12",
+    "drug_class": "Neurotransmitter / Indolamine",
+    "indication": "5-Hydroxytryptamine; key monoamine neurotransmitter",
+    "formula": "C10H12N2O",
+    "exact_mass": 176.09496,
+    "molecular_weight": 176.219,
+    "adduct": "[M+H]+",
+    "precursor_mz": 177.1022,
+    "logp": 1.37,
+    "tpsa": 62.04,
+    "hbd": 3,
+    "hba": 2,
+    "qed": 0.647,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H7N+H]+"
+      },
+      {
+        "mz": 115.0542,
+        "intensity": 0.25,
+        "annotation": "[C9H7]+"
+      },
+      {
+        "mz": 118.0651,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C8H7N]+"
+      },
+      {
+        "mz": 132.0808,
+        "intensity": 0.4,
+        "annotation": "[C9H10N]+"
+      },
+      {
+        "mz": 134.06,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C8H7NO+H]+"
+      },
+      {
+        "mz": 146.0964,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H11N]+"
+      },
+      {
+        "mz": 148.0757,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H9NO]+"
+      },
+      {
+        "mz": 149.0709,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 159.0917,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 160.0757,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 161.1073,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H12N2]+"
+      },
+      {
+        "mz": 162.0913,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H11NO]+"
+      },
+      {
+        "mz": 177.1022,
+        "intensity": 0.62,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG028",
+    "name": "Melatonin",
+    "smiles": "COc1ccc2[nH]cc(CCNC(C)=O)c2c1",
+    "drug_class": "Hormone / Circadian Regulator",
+    "indication": "Pineal indoleamine hormone regulating sleep-wake cycles",
+    "formula": "C13H16N2O2",
+    "exact_mass": 232.12118,
+    "molecular_weight": 232.283,
+    "adduct": "[M+H]+",
+    "precursor_mz": 233.1285,
+    "logp": 1.86,
+    "tpsa": 54.12,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.845,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.1162,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H5NO]+"
+      },
+      {
+        "mz": 74.06,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C3H7NO]+"
+      },
+      {
+        "mz": 88.0757,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C4H9NO]+"
+      },
+      {
+        "mz": 118.0651,
+        "intensity": 0.3595,
+        "annotation": "BRICS [C8H7N+H]+"
+      },
+      {
+        "mz": 132.0808,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C9H9N]+"
+      },
+      {
+        "mz": 134.06,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C8H7NO]+"
+      },
+      {
+        "mz": 143.073,
+        "intensity": 0.3,
+        "annotation": "[C10H9N]+"
+      },
+      {
+        "mz": 146.0964,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C10H11N]+"
+      },
+      {
+        "mz": 148.0757,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C9H9NO]+"
+      },
+      {
+        "mz": 159.0679,
+        "intensity": 0.44,
+        "annotation": "[C10H9NO]+"
+      },
+      {
+        "mz": 161.1073,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C10H12N2]+"
+      },
+      {
+        "mz": 162.0913,
+        "intensity": 0.2554,
+        "annotation": "CID frag [C10H11NO]+"
+      },
+      {
+        "mz": 174.0913,
+        "intensity": 1.0,
+        "annotation": "[M+H-CH3CONH2]+"
+      },
+      {
+        "mz": 176.107,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C11H13NO]+"
+      },
+      {
+        "mz": 177.1022,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C10H12N2O]+"
+      },
+      {
+        "mz": 189.1022,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C11H12N2O]+"
+      },
+      {
+        "mz": 191.1179,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H14N2O]+"
+      },
+      {
+        "mz": 201.1022,
+        "intensity": 0.2554,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 203.1179,
+        "intensity": 0.3538,
+        "annotation": "CID frag [C12H14N2O]+"
+      },
+      {
+        "mz": 205.0972,
+        "intensity": 0.1987,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 216.1019,
+        "intensity": 0.2838,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 219.1128,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C12H14N2O2]+"
+      },
+      {
+        "mz": 233.1285,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG029",
+    "name": "Tyramine",
+    "smiles": "NCCc1ccc(O)cc1",
+    "drug_class": "Biogenic Amine / Metabolite",
+    "indication": "Trace amine derived from tyrosine decarboxylation",
+    "formula": "C8H11NO",
+    "exact_mass": 137.08406,
+    "molecular_weight": 137.182,
+    "adduct": "[M+H]+",
+    "precursor_mz": 138.0913,
+    "logp": 0.89,
+    "tpsa": 46.25,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.636,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C2H7N+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.28,
+        "annotation": "[C7H9]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O+H]+"
+      },
+      {
+        "mz": 103.0542,
+        "intensity": 0.36,
+        "annotation": "[C8H7]+"
+      },
+      {
+        "mz": 107.0855,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O]+"
+      },
+      {
+        "mz": 110.06,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 120.0808,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 122.0964,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11N]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10O]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.65,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG030",
+    "name": "Tryptophan",
+    "smiles": "N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+    "drug_class": "Essential Amino Acid / Metabolite",
+    "indication": "Biosynthetic precursor of serotonin and melatonin",
+    "formula": "C11H12N2O2",
+    "exact_mass": 204.08988,
+    "molecular_weight": 204.229,
+    "adduct": "[M+H]+",
+    "precursor_mz": 205.0972,
+    "logp": 1.12,
+    "tpsa": 79.11,
+    "hbd": 3,
+    "hba": 2,
+    "qed": 0.701,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C2H5NO]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H4O2]+"
+      },
+      {
+        "mz": 74.06,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H7NO]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H6O2]+"
+      },
+      {
+        "mz": 76.0393,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H5NO2]+"
+      },
+      {
+        "mz": 90.055,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C3H7NO2+H]+"
+      },
+      {
+        "mz": 118.0651,
+        "intensity": 0.44,
+        "annotation": "[C8H8N]+ (indole)"
+      },
+      {
+        "mz": 132.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H9N]+"
+      },
+      {
+        "mz": 146.06,
+        "intensity": 0.56,
+        "annotation": "[C9H8NO]+"
+      },
+      {
+        "mz": 159.0917,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 161.1073,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 163.0866,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 174.0913,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C11H11NO]+"
+      },
+      {
+        "mz": 177.0659,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 187.0866,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 188.0706,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 189.1022,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H12N2O]+"
+      },
+      {
+        "mz": 190.0863,
+        "intensity": 0.42,
+        "annotation": "CID frag [C11H11NO2]+"
+      },
+      {
+        "mz": 205.0972,
+        "intensity": 0.68,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG031",
+    "name": "Nicotine",
+    "smiles": "CN1CCC[C@H]1c1cccnc1",
+    "drug_class": "Alkaloid / Cholinergic Agonist",
+    "indication": "Nicotinic acetylcholine receptor agonist alkaloid",
+    "formula": "C10H14N2",
+    "exact_mass": 162.1157,
+    "molecular_weight": 162.236,
+    "adduct": "[M+H]+",
+    "precursor_mz": 163.123,
+    "logp": 1.85,
+    "tpsa": 16.13,
+    "hbd": 0,
+    "hba": 2,
+    "qed": 0.626,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 72.0808,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C4H9N]+"
+      },
+      {
+        "mz": 80.0495,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C5H5N+H]+"
+      },
+      {
+        "mz": 84.0808,
+        "intensity": 1.0,
+        "annotation": "[C5H10N]+ (N-methylpyrrolinium)"
+      },
+      {
+        "mz": 86.0964,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C5H11N+H]+"
+      },
+      {
+        "mz": 106.0651,
+        "intensity": 0.48,
+        "annotation": "[C7H8N]+"
+      },
+      {
+        "mz": 117.0573,
+        "intensity": 0.52,
+        "annotation": "[C8H7N]+"
+      },
+      {
+        "mz": 130.0651,
+        "intensity": 0.65,
+        "annotation": "[C9H8N]+"
+      },
+      {
+        "mz": 135.0917,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 148.0995,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 149.1073,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H12N2]+"
+      },
+      {
+        "mz": 163.123,
+        "intensity": 0.8,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG032",
+    "name": "Cotinine",
+    "smiles": "CN1C(=O)CC[C@H]1c1cccnc1",
+    "drug_class": "Nicotine Metabolite",
+    "indication": "Primary CYP2A6 oxidative metabolite of nicotine (biomarker of tobacco exposure)",
+    "formula": "C10H12N2O",
+    "exact_mass": 176.09496,
+    "molecular_weight": 176.219,
+    "adduct": "[M+H]+",
+    "precursor_mz": 177.1022,
+    "logp": 1.37,
+    "tpsa": 33.2,
+    "hbd": 0,
+    "hba": 2,
+    "qed": 0.647,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 80.0495,
+        "intensity": 1.0,
+        "annotation": "[C5H6N]+ (pyridinium)"
+      },
+      {
+        "mz": 86.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C4H7NO]+"
+      },
+      {
+        "mz": 98.06,
+        "intensity": 0.68,
+        "annotation": "[C5H8NO]+"
+      },
+      {
+        "mz": 100.0757,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C5H9NO+H]+"
+      },
+      {
+        "mz": 135.0917,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 146.06,
+        "intensity": 0.42,
+        "annotation": "[M+H-CH3NH2]+"
+      },
+      {
+        "mz": 149.0709,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 162.0788,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 163.0866,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H10N2O]+"
+      },
+      {
+        "mz": 177.1022,
+        "intensity": 0.82,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG033",
+    "name": "Atropine",
+    "smiles": "CN1[C@@H]2CC[C@H]1C[C@H](OC(=O)C(CO)c1ccccc1)C2",
+    "drug_class": "Anticholinergic / Tropane Alkaloid",
+    "indication": "Competitive muscarinic acetylcholine receptor antagonist",
+    "formula": "C17H23NO3",
+    "exact_mass": 289.16779,
+    "molecular_weight": 289.375,
+    "adduct": "[M+H]+",
+    "precursor_mz": 290.1751,
+    "logp": 1.93,
+    "tpsa": 49.77,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.861,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [CH2O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H6O2+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 91.039,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H6O3]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.36,
+        "annotation": "[C7H9]+"
+      },
+      {
+        "mz": 112.1121,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H13N]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8O]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C8H10O]+"
+      },
+      {
+        "mz": 124.1121,
+        "intensity": 1.0,
+        "annotation": "[C8H14N]+ (tropine)"
+      },
+      {
+        "mz": 126.1277,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H15N]+"
+      },
+      {
+        "mz": 128.107,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H13NO]+"
+      },
+      {
+        "mz": 135.0804,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H10O]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 142.1226,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H15NO]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H10O2]+"
+      },
+      {
+        "mz": 156.1019,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H13NO2]+"
+      },
+      {
+        "mz": 167.0703,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H10O3]+"
+      },
+      {
+        "mz": 170.1176,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H15NO2]+"
+      },
+      {
+        "mz": 200.1281,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H17NO3]+"
+      },
+      {
+        "mz": 214.1438,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H19NO3]+"
+      },
+      {
+        "mz": 244.1696,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 246.1489,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H19NO2]+"
+      },
+      {
+        "mz": 248.1645,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 260.1645,
+        "intensity": 0.3,
+        "annotation": "[M+H-CH2O]+"
+      },
+      {
+        "mz": 262.1438,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 272.1645,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 274.1802,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H23NO2]+"
+      },
+      {
+        "mz": 275.1516,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 276.1594,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H21NO3]+"
+      },
+      {
+        "mz": 290.1751,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG034",
+    "name": "Scopolamine",
+    "smiles": "CN1[C@@H]2C[C@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12",
+    "drug_class": "Anticholinergic / Tropane Alkaloid",
+    "indication": "Muscarinic antagonist used for motion sickness and postoperative nausea",
+    "formula": "C17H21NO4",
+    "exact_mass": 303.14706,
+    "molecular_weight": 303.358,
+    "adduct": "[M+H]+",
+    "precursor_mz": 304.1543,
+    "logp": 0.92,
+    "tpsa": 62.3,
+    "hbd": 1,
+    "hba": 5,
+    "qed": 0.662,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 47.0128,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [CH2O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H6O2+H]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 91.039,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H6O3]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.38,
+        "annotation": "[C8H9O]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C8H10O]+"
+      },
+      {
+        "mz": 126.0913,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H11NO]+"
+      },
+      {
+        "mz": 135.0804,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H10O]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 1.0,
+        "annotation": "[C8H12NO]+ (scopoline)"
+      },
+      {
+        "mz": 140.107,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H13NO]+"
+      },
+      {
+        "mz": 142.0863,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H11NO2]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H10O2]+"
+      },
+      {
+        "mz": 156.1019,
+        "intensity": 0.72,
+        "annotation": "[C8H14NO2]+"
+      },
+      {
+        "mz": 167.0703,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H10O3]+"
+      },
+      {
+        "mz": 170.0812,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H11NO3]+"
+      },
+      {
+        "mz": 184.0968,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H13NO3]+"
+      },
+      {
+        "mz": 214.1074,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H15NO4]+"
+      },
+      {
+        "mz": 228.123,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H17NO4]+"
+      },
+      {
+        "mz": 258.1489,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 260.1281,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H17NO3]+"
+      },
+      {
+        "mz": 262.1438,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 274.1438,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H19NO3]+"
+      },
+      {
+        "mz": 276.123,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 286.1438,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 288.1594,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H21NO3]+"
+      },
+      {
+        "mz": 289.1309,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 290.1387,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H19NO4]+"
+      },
+      {
+        "mz": 304.1543,
+        "intensity": 0.76,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG035",
+    "name": "Quinine",
+    "smiles": "C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@H](O)c1ccnc2ccc(OC)cc12",
+    "drug_class": "Antimalarial / Cinchona Alkaloid",
+    "indication": "Natural product cinchona alkaloid antimalarial drug",
+    "formula": "C20H24N2O2",
+    "exact_mass": 324.18378,
+    "molecular_weight": 324.424,
+    "adduct": "[M+H]+",
+    "precursor_mz": 325.1911,
+    "logp": 3.17,
+    "tpsa": 45.59,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.878,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 81.0699,
+        "intensity": 1.0,
+        "annotation": "[C6H9]+"
+      },
+      {
+        "mz": 112.1121,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H13N]+"
+      },
+      {
+        "mz": 130.0651,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C9H7N+H]+"
+      },
+      {
+        "mz": 138.1277,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C9H15N+H]+"
+      },
+      {
+        "mz": 142.1226,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H15NO]+"
+      },
+      {
+        "mz": 146.06,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H7NO]+"
+      },
+      {
+        "mz": 152.1434,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H17N]+"
+      },
+      {
+        "mz": 160.0757,
+        "intensity": 0.62,
+        "annotation": "[C10H10NO]+"
+      },
+      {
+        "mz": 168.1383,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H17NO]+"
+      },
+      {
+        "mz": 174.0913,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C11H11NO]+"
+      },
+      {
+        "mz": 176.0706,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H9NO2]+"
+      },
+      {
+        "mz": 184.0757,
+        "intensity": 0.44,
+        "annotation": "[C12H10NO]+"
+      },
+      {
+        "mz": 190.0863,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H11NO2]+"
+      },
+      {
+        "mz": 269.1648,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C17H20N2O]+"
+      },
+      {
+        "mz": 279.1856,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C19H22N2]+"
+      },
+      {
+        "mz": 283.1805,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C18H22N2O]+"
+      },
+      {
+        "mz": 285.1598,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C17H20N2O2]+"
+      },
+      {
+        "mz": 293.1648,
+        "intensity": 0.2577,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 295.1805,
+        "intensity": 0.357,
+        "annotation": "CID frag [C19H22N2O]+"
+      },
+      {
+        "mz": 297.1598,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 299.1754,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C18H22N2O2]+"
+      },
+      {
+        "mz": 307.1805,
+        "intensity": 0.56,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 309.1961,
+        "intensity": 0.42,
+        "annotation": "CID frag [C20H24N2O]+"
+      },
+      {
+        "mz": 311.1754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H22N2O2]+"
+      },
+      {
+        "mz": 325.1911,
+        "intensity": 0.84,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG036",
+    "name": "Morphine",
+    "smiles": "CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5",
+    "drug_class": "Opioid Analgesic",
+    "indication": "Prototype mu-opioid receptor agonist for severe acute and chronic pain",
+    "formula": "C17H19NO3",
+    "exact_mass": 285.13649,
+    "molecular_weight": 285.343,
+    "adduct": "[M+H]+",
+    "precursor_mz": 286.1438,
+    "logp": 1.2,
+    "tpsa": 52.93,
+    "hbd": 2,
+    "hba": 4,
+    "qed": 0.703,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 152.0621,
+        "intensity": 0.62,
+        "annotation": "[C12H8]+"
+      },
+      {
+        "mz": 165.0699,
+        "intensity": 1.0,
+        "annotation": "[C13H9]+"
+      },
+      {
+        "mz": 181.0648,
+        "intensity": 0.54,
+        "annotation": "[C13H9O]+"
+      },
+      {
+        "mz": 201.091,
+        "intensity": 0.78,
+        "annotation": "[C13H13O2]+"
+      },
+      {
+        "mz": 254.1539,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C17H19NO]+"
+      },
+      {
+        "mz": 256.1332,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H17NO2]+"
+      },
+      {
+        "mz": 258.1125,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 268.1332,
+        "intensity": 0.35,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 270.1489,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H19NO2]+"
+      },
+      {
+        "mz": 271.1203,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 272.1281,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H17NO3]+"
+      },
+      {
+        "mz": 286.1438,
+        "intensity": 0.86,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG037",
+    "name": "Codeine",
+    "smiles": "COc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341",
+    "drug_class": "Opioid Analgesic / Antitussive",
+    "indication": "3-O-methylmorphine prodrug metabolized by CYP2D6 to morphine",
+    "formula": "C18H21NO3",
+    "exact_mass": 299.15214,
+    "molecular_weight": 299.37,
+    "adduct": "[M+H]+",
+    "precursor_mz": 300.1594,
+    "logp": 1.5,
+    "tpsa": 41.93,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.798,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 165.0699,
+        "intensity": 1.0,
+        "annotation": "[C13H9]+"
+      },
+      {
+        "mz": 199.0754,
+        "intensity": 0.52,
+        "annotation": "[C13H11O2]+"
+      },
+      {
+        "mz": 215.1067,
+        "intensity": 0.8,
+        "annotation": "[C14H15O2]+"
+      },
+      {
+        "mz": 254.1539,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C17H19NO]+"
+      },
+      {
+        "mz": 256.1332,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C16H17NO2]+"
+      },
+      {
+        "mz": 268.1332,
+        "intensity": 0.2268,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 270.1489,
+        "intensity": 0.42,
+        "annotation": "BRICS [C17H19NO2+H]+"
+      },
+      {
+        "mz": 272.1281,
+        "intensity": 0.2436,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 282.1489,
+        "intensity": 0.34,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 284.1645,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C18H21NO2]+"
+      },
+      {
+        "mz": 285.1359,
+        "intensity": 0.21,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 286.1438,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C17H19NO3]+"
+      },
+      {
+        "mz": 300.1594,
+        "intensity": 0.86,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG038",
+    "name": "Tramadol",
+    "smiles": "COc1cccc([C@]2(O)CCCC[C@@H]2CN(C)C)c1",
+    "drug_class": "Atypical Opioid Analgesic",
+    "indication": "Weak mu-opioid agonist and serotonin/norepinephrine reuptake inhibitor",
+    "formula": "C16H25NO2",
+    "exact_mass": 263.18853,
+    "molecular_weight": 263.381,
+    "adduct": "[M+H]+",
+    "precursor_mz": 264.1958,
+    "logp": 2.63,
+    "tpsa": 32.7,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.906,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 58.0651,
+        "intensity": 1.0,
+        "annotation": "[CH2=N+(CH3)2]"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 101.0961,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H12O+H]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O]+"
+      },
+      {
+        "mz": 115.1117,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H14O]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.22,
+        "annotation": "[C8H9O]+"
+      },
+      {
+        "mz": 142.159,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C9H19N]+"
+      },
+      {
+        "mz": 144.1383,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H17NO]+"
+      },
+      {
+        "mz": 158.1539,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H19NO]+"
+      },
+      {
+        "mz": 177.1274,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H16O]+"
+      },
+      {
+        "mz": 191.143,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H18O]+"
+      },
+      {
+        "mz": 193.1223,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C12H16O2]+"
+      },
+      {
+        "mz": 205.1587,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H20O]+"
+      },
+      {
+        "mz": 207.138,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H18O2]+"
+      },
+      {
+        "mz": 218.1903,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H23N]+"
+      },
+      {
+        "mz": 220.1696,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H21NO]+"
+      },
+      {
+        "mz": 221.1536,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H20O2]+"
+      },
+      {
+        "mz": 232.1696,
+        "intensity": 0.2577,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 234.1852,
+        "intensity": 0.357,
+        "annotation": "CID frag [C15H23NO]+"
+      },
+      {
+        "mz": 236.1645,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 246.1852,
+        "intensity": 0.34,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 248.2009,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H25NO]+"
+      },
+      {
+        "mz": 249.1723,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 250.1802,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H23NO2]+"
+      },
+      {
+        "mz": 264.1958,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG039",
+    "name": "Diazepam",
+    "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",
+    "drug_class": "Benzodiazepine",
+    "indication": "GABA-A positive allosteric modulator for anxiety, seizures, and muscle spasms",
+    "formula": "C16H13ClN2O",
+    "exact_mass": 284.07164,
+    "molecular_weight": 284.746,
+    "adduct": "[M+H]+",
+    "precursor_mz": 285.0789,
+    "logp": 3.15,
+    "tpsa": 32.67,
+    "hbd": 0,
+    "hba": 2,
+    "qed": 0.792,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 154.0418,
+        "intensity": 0.78,
+        "annotation": "[C8H9ClN]+"
+      },
+      {
+        "mz": 175.0866,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H10N2O]+"
+      },
+      {
+        "mz": 193.0886,
+        "intensity": 1.0,
+        "annotation": "[C14H11N]+"
+      },
+      {
+        "mz": 195.032,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H7ClN2O]+"
+      },
+      {
+        "mz": 209.0476,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H9ClN2O]+"
+      },
+      {
+        "mz": 222.1152,
+        "intensity": 0.55,
+        "annotation": "[M+H-CO-Cl]+"
+      },
+      {
+        "mz": 237.1022,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H12N2O]+"
+      },
+      {
+        "mz": 243.0684,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 249.1022,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 251.1179,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H14N2O]+"
+      },
+      {
+        "mz": 257.084,
+        "intensity": 0.62,
+        "annotation": "[M+H-CO]+"
+      },
+      {
+        "mz": 270.0554,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 271.0633,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H11ClN2O]+"
+      },
+      {
+        "mz": 285.0789,
+        "intensity": 0.85,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG040",
+    "name": "Nordazepam",
+    "smiles": "O=C1CN=C(c2ccccc2)c2cc(Cl)ccc2N1",
+    "drug_class": "Benzodiazepine / Diazepam Metabolite",
+    "indication": "Active N-desmethyl metabolite of diazepam",
+    "formula": "C15H11ClN2O",
+    "exact_mass": 270.05599,
+    "molecular_weight": 270.719,
+    "adduct": "[M+H]+",
+    "precursor_mz": 271.0633,
+    "logp": 3.13,
+    "tpsa": 41.46,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.85,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 77.0397,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1433,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 140.0262,
+        "intensity": 1.0,
+        "annotation": "[C7H7ClN]+"
+      },
+      {
+        "mz": 161.0709,
+        "intensity": 0.1433,
+        "annotation": "2nd CID [C9H8N2O]+"
+      },
+      {
+        "mz": 165.0699,
+        "intensity": 0.65,
+        "annotation": "[C13H9]+"
+      },
+      {
+        "mz": 195.032,
+        "intensity": 0.315,
+        "annotation": "CID frag [C9H7ClN2O]+"
+      },
+      {
+        "mz": 208.0995,
+        "intensity": 0.48,
+        "annotation": "[M+H-CO-Cl]+"
+      },
+      {
+        "mz": 229.0527,
+        "intensity": 0.3384,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 235.0866,
+        "intensity": 0.3675,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 237.1022,
+        "intensity": 0.315,
+        "annotation": "CID frag [C15H12N2O]+"
+      },
+      {
+        "mz": 243.0684,
+        "intensity": 0.58,
+        "annotation": "[M+H-CO]+"
+      },
+      {
+        "mz": 254.0367,
+        "intensity": 0.35,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 271.0633,
+        "intensity": 0.82,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG041",
+    "name": "Oxazepam",
+    "smiles": "O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O",
+    "drug_class": "Benzodiazepine / Active Metabolite",
+    "indication": "Hydroxylated active metabolite of nordazepam and diazepam",
+    "formula": "C15H11ClN2O2",
+    "exact_mass": 286.05091,
+    "molecular_weight": 286.718,
+    "adduct": "[M+H]+",
+    "precursor_mz": 287.0582,
+    "logp": 2.45,
+    "tpsa": 61.69,
+    "hbd": 2,
+    "hba": 3,
+    "qed": 0.846,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 163.0542,
+        "intensity": 0.36,
+        "annotation": "[C13H7]+"
+      },
+      {
+        "mz": 177.0659,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H8N2O2]+"
+      },
+      {
+        "mz": 195.032,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C9H7ClN2O]+"
+      },
+      {
+        "mz": 211.0269,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H7ClN2O2]+"
+      },
+      {
+        "mz": 237.1022,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C15H12N2O]+"
+      },
+      {
+        "mz": 241.0527,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O-CO]+"
+      },
+      {
+        "mz": 245.0476,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 251.0815,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 253.0972,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H12N2O2]+"
+      },
+      {
+        "mz": 259.0633,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 269.0476,
+        "intensity": 0.88,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 270.0316,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 271.0633,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H11ClN2O]+"
+      },
+      {
+        "mz": 287.0582,
+        "intensity": 0.74,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG042",
+    "name": "Temazepam",
+    "smiles": "CN1C(=O)C(O)N=C(c2ccccc2)c2cc(Cl)ccc21",
+    "drug_class": "Benzodiazepine / Diazepam Metabolite",
+    "indication": "3-Hydroxy active metabolite of diazepam used for insomnia",
+    "formula": "C16H13ClN2O2",
+    "exact_mass": 300.06656,
+    "molecular_weight": 300.745,
+    "adduct": "[M+H]+",
+    "precursor_mz": 301.0738,
+    "logp": 2.47,
+    "tpsa": 52.9,
+    "hbd": 1,
+    "hba": 3,
+    "qed": 0.879,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 177.0699,
+        "intensity": 0.34,
+        "annotation": "[C14H9]+"
+      },
+      {
+        "mz": 191.0815,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H10N2O2]+"
+      },
+      {
+        "mz": 209.0476,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H9ClN2O]+"
+      },
+      {
+        "mz": 211.0269,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H7ClN2O2]+"
+      },
+      {
+        "mz": 225.0425,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H9ClN2O2]+"
+      },
+      {
+        "mz": 251.1179,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H14N2O]+"
+      },
+      {
+        "mz": 253.0972,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H12N2O2]+"
+      },
+      {
+        "mz": 255.0684,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O-CO]+"
+      },
+      {
+        "mz": 259.0633,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 265.0972,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 267.1128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H14N2O2]+"
+      },
+      {
+        "mz": 271.0633,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H11ClN2O]+"
+      },
+      {
+        "mz": 273.0789,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 283.0633,
+        "intensity": 0.85,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 285.0789,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H13ClN2O]+"
+      },
+      {
+        "mz": 286.0504,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 287.0582,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H11ClN2O2]+"
+      },
+      {
+        "mz": 301.0738,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG043",
+    "name": "Fluoxetine",
+    "smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+    "drug_class": "SSRI Antidepressant",
+    "indication": "Selective serotonin reuptake inhibitor (Prozac)",
+    "formula": "C17H18F3NO",
+    "exact_mass": 309.13405,
+    "molecular_weight": 309.331,
+    "adduct": "[M+H]+",
+    "precursor_mz": 310.1413,
+    "logp": 4.44,
+    "tpsa": 21.26,
+    "hbd": 1,
+    "hba": 2,
+    "qed": 0.852,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 44.0495,
+        "intensity": 0.52,
+        "annotation": "[CH2=NHCH3]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 71.0103,
+        "intensity": 0.3627,
+        "annotation": "BRICS [CHF3+H]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C4H11N]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 117.0699,
+        "intensity": 0.34,
+        "annotation": "[C9H9]+"
+      },
+      {
+        "mz": 121.1012,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H12]+"
+      },
+      {
+        "mz": 136.1121,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H13N]+"
+      },
+      {
+        "mz": 137.0961,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H12O]+"
+      },
+      {
+        "mz": 145.0271,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C7H5F3]+"
+      },
+      {
+        "mz": 147.0416,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H5F3]+"
+      },
+      {
+        "mz": 148.1121,
+        "intensity": 1.0,
+        "annotation": "[C10H14N]+"
+      },
+      {
+        "mz": 150.1277,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H15N]+"
+      },
+      {
+        "mz": 152.107,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H13NO]+"
+      },
+      {
+        "mz": 163.0365,
+        "intensity": 0.42,
+        "annotation": "CID frag [C7H5F3O]+"
+      },
+      {
+        "mz": 166.1226,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H15NO]+"
+      },
+      {
+        "mz": 234.11,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H14F3NO]+"
+      },
+      {
+        "mz": 242.1539,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H19NO]+"
+      },
+      {
+        "mz": 253.0835,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C14H11F3O]+"
+      },
+      {
+        "mz": 267.0991,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H13F3O]+"
+      },
+      {
+        "mz": 281.1148,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H15F3O]+"
+      },
+      {
+        "mz": 282.11,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 292.1507,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C17H19F2NO]+"
+      },
+      {
+        "mz": 293.1148,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 295.1179,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 296.1257,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H16F3NO]+"
+      },
+      {
+        "mz": 310.1413,
+        "intensity": 0.68,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG044",
+    "name": "Sertraline",
+    "smiles": "CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21",
+    "drug_class": "SSRI Antidepressant",
+    "indication": "Selective serotonin reuptake inhibitor for major depressive and anxiety disorders",
+    "formula": "C17H17Cl2N",
+    "exact_mass": 305.0738,
+    "molecular_weight": 306.236,
+    "adduct": "[M+H]+",
+    "precursor_mz": 306.0811,
+    "logp": 5.18,
+    "tpsa": 12.03,
+    "hbd": 1,
+    "hba": 1,
+    "qed": 0.806,
+    "lipinski_violations": 1,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 113.0153,
+        "intensity": 0.1255,
+        "annotation": "2nd CID [C6H5Cl]+"
+      },
+      {
+        "mz": 129.0699,
+        "intensity": 0.42,
+        "annotation": "[C10H9]+"
+      },
+      {
+        "mz": 133.1012,
+        "intensity": 0.1376,
+        "annotation": "2nd CID [C10H12]+"
+      },
+      {
+        "mz": 144.9617,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H4Cl2]+"
+      },
+      {
+        "mz": 146.9763,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H4Cl2]+"
+      },
+      {
+        "mz": 148.1121,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H13N]+"
+      },
+      {
+        "mz": 158.9763,
+        "intensity": 1.0,
+        "annotation": "[C7H5Cl2]+"
+      },
+      {
+        "mz": 162.1277,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H15N]+"
+      },
+      {
+        "mz": 238.159,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C17H19N]+"
+      },
+      {
+        "mz": 243.0935,
+        "intensity": 0.1376,
+        "annotation": "2nd CID [C16H15Cl]+"
+      },
+      {
+        "mz": 258.1044,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H16ClN]+"
+      },
+      {
+        "mz": 270.1044,
+        "intensity": 0.3389,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 272.1201,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C17H18ClN]+"
+      },
+      {
+        "mz": 275.0389,
+        "intensity": 0.88,
+        "annotation": "[M+H-CH3NH2]+"
+      },
+      {
+        "mz": 277.0545,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H14Cl2]+"
+      },
+      {
+        "mz": 278.0498,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 289.0545,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 291.0576,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 292.0654,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H15Cl2N]+"
+      },
+      {
+        "mz": 306.0811,
+        "intensity": 0.64,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG045",
+    "name": "Amitriptyline",
+    "smiles": "CN(C)CCC=C1c2ccccc2CCc2ccccc21",
+    "drug_class": "Tricyclic Antidepressant",
+    "indication": "Serotonin-norepinephrine reuptake inhibitor for depression and neuropathic pain",
+    "formula": "C20H23N",
+    "exact_mass": 277.18305,
+    "molecular_weight": 277.411,
+    "adduct": "[M+H]+",
+    "precursor_mz": 278.1903,
+    "logp": 4.17,
+    "tpsa": 3.24,
+    "hbd": 0,
+    "hba": 1,
+    "qed": 0.814,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 91.0542,
+        "intensity": 1.0,
+        "annotation": "[C7H7]+ (tropylium)"
+      },
+      {
+        "mz": 117.0699,
+        "intensity": 0.48,
+        "annotation": "[C9H9]+"
+      },
+      {
+        "mz": 191.0855,
+        "intensity": 0.6,
+        "annotation": "[C15H11]+"
+      },
+      {
+        "mz": 195.1168,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C15H14+H]+"
+      },
+      {
+        "mz": 205.1023,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C16H14]+"
+      },
+      {
+        "mz": 207.1168,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C16H14]+"
+      },
+      {
+        "mz": 219.1179,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C17H16]+"
+      },
+      {
+        "mz": 221.1325,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C17H16]+"
+      },
+      {
+        "mz": 233.1325,
+        "intensity": 0.92,
+        "annotation": "[M+H-HN(CH3)2]+"
+      },
+      {
+        "mz": 235.1481,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C18H18]+"
+      },
+      {
+        "mz": 250.159,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 263.1669,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 264.1747,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H21N]+"
+      },
+      {
+        "mz": 278.1903,
+        "intensity": 0.76,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG046",
+    "name": "Carbamazepine",
+    "smiles": "NC(=O)N1c2ccccc2C=Cc2ccccc21",
+    "drug_class": "Anticonvulsant",
+    "indication": "Voltage-gated sodium channel blocker for epilepsy and trigeminal neuralgia",
+    "formula": "C15H12N2O",
+    "exact_mass": 236.09496,
+    "molecular_weight": 236.274,
+    "adduct": "[M+H]+",
+    "precursor_mz": 237.1022,
+    "logp": 3.39,
+    "tpsa": 46.33,
+    "hbd": 1,
+    "hba": 1,
+    "qed": 0.748,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0287,
+        "intensity": 0.42,
+        "annotation": "CID frag [CH3NO]+"
+      },
+      {
+        "mz": 179.073,
+        "intensity": 0.36,
+        "annotation": "[C14H11]+"
+      },
+      {
+        "mz": 192.0808,
+        "intensity": 0.52,
+        "annotation": "[C14H10N]+"
+      },
+      {
+        "mz": 194.0964,
+        "intensity": 1.0,
+        "annotation": "[M+H-HNCO]+"
+      },
+      {
+        "mz": 209.1073,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 220.0757,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 222.0913,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H11NO]+"
+      },
+      {
+        "mz": 237.1022,
+        "intensity": 0.82,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG047",
+    "name": "Diphenhydramine",
+    "smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1",
+    "drug_class": "H1 Antihistamine",
+    "indication": "First-generation H1 receptor antagonist for allergies and insomnia",
+    "formula": "C17H21NO",
+    "exact_mass": 255.16231,
+    "molecular_weight": 255.361,
+    "adduct": "[M+H]+",
+    "precursor_mz": 256.1696,
+    "logp": 3.35,
+    "tpsa": 12.47,
+    "hbd": 0,
+    "hba": 2,
+    "qed": 0.785,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6O]+"
+      },
+      {
+        "mz": 58.0651,
+        "intensity": 0.48,
+        "annotation": "[CH2=N+(CH3)2]"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H11N]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 90.0913,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H11NO]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C7H8O]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H10O]+"
+      },
+      {
+        "mz": 137.0961,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H12O]+"
+      },
+      {
+        "mz": 152.0621,
+        "intensity": 0.34,
+        "annotation": "[C12H8]+"
+      },
+      {
+        "mz": 166.1226,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H15NO]+"
+      },
+      {
+        "mz": 167.0855,
+        "intensity": 1.0,
+        "annotation": "[C13H11]+ (diphenylmethyl)"
+      },
+      {
+        "mz": 169.1012,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H12]+"
+      },
+      {
+        "mz": 180.1383,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C11H17NO]+"
+      },
+      {
+        "mz": 185.0961,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H12O]+"
+      },
+      {
+        "mz": 199.1117,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C14H14O]+"
+      },
+      {
+        "mz": 213.1274,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H16O]+"
+      },
+      {
+        "mz": 228.1383,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 241.1461,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 242.1539,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H19NO]+"
+      },
+      {
+        "mz": 256.1696,
+        "intensity": 0.62,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG048",
+    "name": "Cetirizine",
+    "smiles": "O=C(O)COCCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1",
+    "drug_class": "H1 Antihistamine (2nd Gen)",
+    "indication": "Non-sedating second-generation H1 antagonist",
+    "formula": "C21H25ClN2O3",
+    "exact_mass": 388.15537,
+    "molecular_weight": 388.895,
+    "adduct": "[M+H]+",
+    "precursor_mz": 389.1626,
+    "logp": 3.15,
+    "tpsa": 53.01,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.704,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H4O]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.42,
+        "annotation": "CID frag [C2H4O2]+"
+      },
+      {
+        "mz": 75.0441,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H6O2]+"
+      },
+      {
+        "mz": 77.0233,
+        "intensity": 0.42,
+        "annotation": "CID frag [C2H4O3]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 87.0917,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C4H10N2+H]+"
+      },
+      {
+        "mz": 89.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C4H8O2]+"
+      },
+      {
+        "mz": 91.039,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H6O3]+"
+      },
+      {
+        "mz": 105.0546,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H8O3]+"
+      },
+      {
+        "mz": 113.0153,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H5Cl+H]+"
+      },
+      {
+        "mz": 115.123,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H14N2]+"
+      },
+      {
+        "mz": 166.0777,
+        "intensity": 0.4,
+        "annotation": "[C13H10]+"
+      },
+      {
+        "mz": 189.1234,
+        "intensity": 0.32,
+        "annotation": "[C8H17N2O3]+"
+      },
+      {
+        "mz": 201.0466,
+        "intensity": 1.0,
+        "annotation": "[C13H10Cl]+ (chlorobenzhydryl)"
+      },
+      {
+        "mz": 279.1703,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H22N2O3]+"
+      },
+      {
+        "mz": 287.131,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H19ClN2]+"
+      },
+      {
+        "mz": 301.1466,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C18H21ClN2]+"
+      },
+      {
+        "mz": 313.1313,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H21ClN2O3]+"
+      },
+      {
+        "mz": 315.1623,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H23ClN2]+"
+      },
+      {
+        "mz": 331.1572,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H23ClN2O]+"
+      },
+      {
+        "mz": 343.1572,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 345.1728,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 347.1521,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 353.186,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 355.2016,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C21H26N2O3]+"
+      },
+      {
+        "mz": 361.1313,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 371.1521,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 373.1677,
+        "intensity": 0.42,
+        "annotation": "CID frag [C21H25ClN2O2]+"
+      },
+      {
+        "mz": 389.1626,
+        "intensity": 0.7,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG049",
+    "name": "Metformin",
+    "smiles": "CN(C)C(=N)NC(=N)N",
+    "drug_class": "Antidiabetic (Biguanide)",
+    "indication": "First-line medication for type 2 diabetes reducing hepatic gluconeogenesis",
+    "formula": "C4H11N5",
+    "exact_mass": 129.10145,
+    "molecular_weight": 129.167,
+    "adduct": "[M+H]+",
+    "precursor_mz": 130.1087,
+    "logp": -1.03,
+    "tpsa": 88.99,
+    "hbd": 4,
+    "hba": 2,
+    "qed": 0.249,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0447,
+        "intensity": 0.4162,
+        "annotation": "CID frag [CH4N2]+"
+      },
+      {
+        "mz": 46.0651,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 59.0604,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H6N2]+"
+      },
+      {
+        "mz": 60.0556,
+        "intensity": 1.0,
+        "annotation": "[C2H8N2]+"
+      },
+      {
+        "mz": 71.0604,
+        "intensity": 0.84,
+        "annotation": "[C3H7N2]+"
+      },
+      {
+        "mz": 72.0556,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H5N3]+"
+      },
+      {
+        "mz": 73.076,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C3H8N2]+"
+      },
+      {
+        "mz": 74.0713,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H7N3]+"
+      },
+      {
+        "mz": 87.0665,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C2H6N4]+"
+      },
+      {
+        "mz": 88.0869,
+        "intensity": 0.6,
+        "annotation": "[C3H10N3]+"
+      },
+      {
+        "mz": 101.0822,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C3H8N4]+"
+      },
+      {
+        "mz": 102.0774,
+        "intensity": 0.1894,
+        "annotation": "2nd CID [C2H7N5]+"
+      },
+      {
+        "mz": 113.0822,
+        "intensity": 0.45,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 115.0852,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H10N4]+"
+      },
+      {
+        "mz": 116.0931,
+        "intensity": 0.4162,
+        "annotation": "CID frag [C3H9N5]+"
+      },
+      {
+        "mz": 130.1087,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG050",
+    "name": "Warfarin",
+    "smiles": "CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",
+    "drug_class": "Anticoagulant (Vitamin K Antagonist)",
+    "indication": "Coumarin anticoagulant inhibiting VKORC1",
+    "formula": "C19H16O4",
+    "exact_mass": 308.10486,
+    "molecular_weight": 308.333,
+    "adduct": "[M+H]+",
+    "precursor_mz": 309.1121,
+    "logp": 3.61,
+    "tpsa": 67.51,
+    "hbd": 1,
+    "hba": 4,
+    "qed": 0.748,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 45.0335,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H4O]+"
+      },
+      {
+        "mz": 59.0491,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H6O]+"
+      },
+      {
+        "mz": 73.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C4H8O+H]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H8]+"
+      },
+      {
+        "mz": 107.0855,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H10]+"
+      },
+      {
+        "mz": 121.0284,
+        "intensity": 0.38,
+        "annotation": "[C7H5O2]+"
+      },
+      {
+        "mz": 135.0804,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H10O]+"
+      },
+      {
+        "mz": 149.0961,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H12O]+"
+      },
+      {
+        "mz": 163.0389,
+        "intensity": 1.0,
+        "annotation": "[C9H7O3]+ (4-hydroxycoumarin)"
+      },
+      {
+        "mz": 177.0546,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C10H8O3]+"
+      },
+      {
+        "mz": 191.0703,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C11H10O3]+"
+      },
+      {
+        "mz": 217.0859,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C13H12O3]+"
+      },
+      {
+        "mz": 219.0652,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C12H10O4]+"
+      },
+      {
+        "mz": 233.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C13H12O4]+"
+      },
+      {
+        "mz": 237.091,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C16H12O2]+"
+      },
+      {
+        "mz": 251.0703,
+        "intensity": 0.56,
+        "annotation": "[M+H-C3H6O]+"
+      },
+      {
+        "mz": 253.0859,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C16H12O3]+"
+      },
+      {
+        "mz": 267.1016,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 279.1016,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C18H14O3]+"
+      },
+      {
+        "mz": 281.0808,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 291.1016,
+        "intensity": 0.315,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 293.1172,
+        "intensity": 0.42,
+        "annotation": "CID frag [C19H16O3]+"
+      },
+      {
+        "mz": 295.0965,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C18H14O4]+"
+      },
+      {
+        "mz": 309.1121,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG051",
+    "name": "Omeprazole",
+    "smiles": "COc1ccc2[nH]c(S(=O)Cc3ncc(C)c(OC)c3C)nc2c1",
+    "drug_class": "Proton Pump Inhibitor",
+    "indication": "Irreversible H+/K+-ATPase inhibitor for GERD and peptic ulcers",
+    "formula": "C17H19N3O3S",
+    "exact_mass": 345.11471,
+    "molecular_weight": 345.424,
+    "adduct": "[M+H]+",
+    "precursor_mz": 346.122,
+    "logp": 2.9,
+    "tpsa": 77.1,
+    "hbd": 1,
+    "hba": 5,
+    "qed": 0.769,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 48.9743,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [OS]+"
+      },
+      {
+        "mz": 65.0056,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [CH4OS]+"
+      },
+      {
+        "mz": 108.0808,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C7H9N+H]+"
+      },
+      {
+        "mz": 119.0604,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C7H6N2]+"
+      },
+      {
+        "mz": 122.0964,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C8H11N]+"
+      },
+      {
+        "mz": 135.0553,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C7H6N2O]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.42,
+        "annotation": "[C8H10NO]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C8H11NO]+"
+      },
+      {
+        "mz": 149.0709,
+        "intensity": 0.64,
+        "annotation": "[C8H9N2O]+"
+      },
+      {
+        "mz": 152.107,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C9H13NO]+"
+      },
+      {
+        "mz": 167.0274,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C7H6N2OS]+"
+      },
+      {
+        "mz": 170.0634,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C8H11NOS]+"
+      },
+      {
+        "mz": 181.043,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C8H8N2OS+H]+"
+      },
+      {
+        "mz": 183.0223,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C7H6N2O2S]+"
+      },
+      {
+        "mz": 186.0583,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C8H11NO2S]+"
+      },
+      {
+        "mz": 197.0379,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C8H8N2O2S]+"
+      },
+      {
+        "mz": 198.0583,
+        "intensity": 1.0,
+        "annotation": "[C9H12NO2S]+"
+      },
+      {
+        "mz": 200.074,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C9H13NO2S]+"
+      },
+      {
+        "mz": 211.0536,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C9H10N2O2S]+"
+      },
+      {
+        "mz": 286.1009,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C15H15N3OS]+"
+      },
+      {
+        "mz": 302.0958,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C15H15N3O2S]+"
+      },
+      {
+        "mz": 314.0958,
+        "intensity": 0.2604,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 316.1114,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H17N3O2S]+"
+      },
+      {
+        "mz": 318.0907,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C15H15N3O3S]+"
+      },
+      {
+        "mz": 332.1063,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C16H17N3O3S]+"
+      },
+      {
+        "mz": 346.122,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG052",
+    "name": "Losartan",
+    "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+    "drug_class": "Angiotensin II Receptor Blocker",
+    "indication": "Antihypertensive ARB blocking AT1 receptors",
+    "formula": "C22H23ClN6O",
+    "exact_mass": 422.16219,
+    "molecular_weight": 422.92,
+    "adduct": "[M+H]+",
+    "precursor_mz": 423.1695,
+    "logp": 4.27,
+    "tpsa": 92.51,
+    "hbd": 2,
+    "hba": 5,
+    "qed": 0.442,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C3H8]+"
+      },
+      {
+        "mz": 57.071,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C4H10]+"
+      },
+      {
+        "mz": 59.0855,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C4H10+H]+"
+      },
+      {
+        "mz": 71.0352,
+        "intensity": 0.3847,
+        "annotation": "BRICS [CH2N4+H]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 103.0058,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H3ClN2+H]+"
+      },
+      {
+        "mz": 133.0163,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C4H5ClN2O]+"
+      },
+      {
+        "mz": 147.032,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C5H7ClN2O]+"
+      },
+      {
+        "mz": 155.1179,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C8H14N2O]+"
+      },
+      {
+        "mz": 159.0684,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C7H11ClN2]+"
+      },
+      {
+        "mz": 161.0476,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C6H9ClN2O]+"
+      },
+      {
+        "mz": 169.1335,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H16N2O]+"
+      },
+      {
+        "mz": 180.0808,
+        "intensity": 0.42,
+        "annotation": "[C13H10N]+"
+      },
+      {
+        "mz": 189.0789,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H13ClN2O]+"
+      },
+      {
+        "mz": 192.0808,
+        "intensity": 0.5,
+        "annotation": "[C14H10N]+"
+      },
+      {
+        "mz": 203.0946,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H15ClN2O]+"
+      },
+      {
+        "mz": 207.0917,
+        "intensity": 1.0,
+        "annotation": "[C14H11N2]+ (biphenyl-tetrazole)"
+      },
+      {
+        "mz": 279.1259,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H19ClN2O]+"
+      },
+      {
+        "mz": 355.1572,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C21H23ClN2O]+"
+      },
+      {
+        "mz": 367.1069,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C18H15ClN6O]+"
+      },
+      {
+        "mz": 381.1225,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C19H17ClN6O]+"
+      },
+      {
+        "mz": 387.1928,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-HCl"
+      },
+      {
+        "mz": 389.2084,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C22H24N6O]+"
+      },
+      {
+        "mz": 393.1589,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C21H21ClN6]+"
+      },
+      {
+        "mz": 395.1382,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 405.1589,
+        "intensity": 0.48,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 407.1745,
+        "intensity": 0.42,
+        "annotation": "CID frag [C22H23ClN6]+"
+      },
+      {
+        "mz": 409.1538,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C21H21ClN6O]+"
+      },
+      {
+        "mz": 423.1695,
+        "intensity": 0.76,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG053",
+    "name": "Trimethoprim",
+    "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+    "drug_class": "Antibiotic (DHFR Inhibitor)",
+    "indication": "Bacteriostatic dihydrofolate reductase inhibitor",
+    "formula": "C14H18N4O3",
+    "exact_mass": 290.13789,
+    "molecular_weight": 290.323,
+    "adduct": "[M+H]+",
+    "precursor_mz": 291.1452,
+    "logp": 1.26,
+    "tpsa": 105.51,
+    "hbd": 2,
+    "hba": 7,
+    "qed": 0.853,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 79.0542,
+        "intensity": 0.3515,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 96.0556,
+        "intensity": 0.1137,
+        "annotation": "2nd CID [C4H5N3]+"
+      },
+      {
+        "mz": 110.0713,
+        "intensity": 0.1137,
+        "annotation": "2nd CID [C5H7N3]+"
+      },
+      {
+        "mz": 111.0665,
+        "intensity": 0.3728,
+        "annotation": "BRICS [C4H6N4+H]+"
+      },
+      {
+        "mz": 123.0665,
+        "intensity": 0.78,
+        "annotation": "[C5H7N4]+ (diaminopyrimidine)"
+      },
+      {
+        "mz": 125.0822,
+        "intensity": 0.2498,
+        "annotation": "CID frag [C5H8N4]+"
+      },
+      {
+        "mz": 139.0754,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C8H10O2]+"
+      },
+      {
+        "mz": 153.091,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C9H12O2]+"
+      },
+      {
+        "mz": 155.0703,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C8H10O3]+"
+      },
+      {
+        "mz": 169.0859,
+        "intensity": 0.2498,
+        "annotation": "CID frag [C9H12O3]+"
+      },
+      {
+        "mz": 183.1016,
+        "intensity": 0.2498,
+        "annotation": "CID frag [C10H14O3]+"
+      },
+      {
+        "mz": 230.1162,
+        "intensity": 1.0,
+        "annotation": "[C12H14N4O]+"
+      },
+      {
+        "mz": 231.124,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C12H14N4O]+"
+      },
+      {
+        "mz": 246.1237,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C13H15N3O2]+"
+      },
+      {
+        "mz": 247.119,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C12H14N4O2]+"
+      },
+      {
+        "mz": 259.119,
+        "intensity": 0.3238,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 261.0982,
+        "intensity": 0.6,
+        "annotation": "[M+H-CH2O]+"
+      },
+      {
+        "mz": 262.1186,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C13H15N3O3]+"
+      },
+      {
+        "mz": 263.1139,
+        "intensity": 0.1852,
+        "annotation": "2nd CID [C12H14N4O3]+"
+      },
+      {
+        "mz": 274.1186,
+        "intensity": 0.3145,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 276.1343,
+        "intensity": 0.4071,
+        "annotation": "CID frag [C14H17N3O3]+"
+      },
+      {
+        "mz": 277.1295,
+        "intensity": 0.4071,
+        "annotation": "CID frag [C13H16N4O3]+"
+      },
+      {
+        "mz": 291.1452,
+        "intensity": 0.85,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG054",
+    "name": "Sulfamethoxazole",
+    "smiles": "Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1",
+    "drug_class": "Antibiotic (Sulfonamide)",
+    "indication": "Dihydropteroate synthase inhibitor paired with trimethoprim",
+    "formula": "C10H11N3O3S",
+    "exact_mass": 253.05211,
+    "molecular_weight": 253.283,
+    "adduct": "[M+H]+",
+    "precursor_mz": 254.0594,
+    "logp": 1.37,
+    "tpsa": 98.22,
+    "hbd": 2,
+    "hba": 5,
+    "qed": 0.805,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 64.9692,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [O2S]+"
+      },
+      {
+        "mz": 70.0287,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C3H3NO]+"
+      },
+      {
+        "mz": 81.9957,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [H3NO2S]+"
+      },
+      {
+        "mz": 84.0444,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H5NO]+"
+      },
+      {
+        "mz": 85.0396,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C3H4N2O]+"
+      },
+      {
+        "mz": 92.0495,
+        "intensity": 0.84,
+        "annotation": "[C6H6N]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H7N]+"
+      },
+      {
+        "mz": 99.0553,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H6N2O]+"
+      },
+      {
+        "mz": 108.0444,
+        "intensity": 0.62,
+        "annotation": "[C6H6NO]+"
+      },
+      {
+        "mz": 143.0161,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6O2S]+"
+      },
+      {
+        "mz": 149.0015,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C3H4N2O3S]+"
+      },
+      {
+        "mz": 156.0114,
+        "intensity": 1.0,
+        "annotation": "[C6H6NO2S]+ (sulfanilyl)"
+      },
+      {
+        "mz": 158.027,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H7NO2S]+"
+      },
+      {
+        "mz": 163.0172,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H6N2O3S]+"
+      },
+      {
+        "mz": 173.0379,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H8N2O2S]+"
+      },
+      {
+        "mz": 188.0818,
+        "intensity": 0.46,
+        "annotation": "[M+H-SO2]+"
+      },
+      {
+        "mz": 225.0328,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C9H8N2O3S]+"
+      },
+      {
+        "mz": 237.0328,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 239.0485,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H10N2O3S]+"
+      },
+      {
+        "mz": 240.0437,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H9N3O3S]+"
+      },
+      {
+        "mz": 254.0594,
+        "intensity": 0.8,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG055",
+    "name": "Ciprofloxacin",
+    "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O",
+    "drug_class": "Antibiotic (Fluoroquinolone)",
+    "indication": "Broad-spectrum DNA gyrase / topoisomerase IV inhibitor",
+    "formula": "C17H18FN3O3",
+    "exact_mass": 331.13322,
+    "molecular_weight": 331.347,
+    "adduct": "[M+H]+",
+    "precursor_mz": 332.1405,
+    "logp": 1.58,
+    "tpsa": 74.57,
+    "hbd": 2,
+    "hba": 4,
+    "qed": 0.893,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 41.0397,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C3H6]+"
+      },
+      {
+        "mz": 43.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H6+H]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.3847,
+        "annotation": "BRICS [CH2O2+H]+"
+      },
+      {
+        "mz": 87.0917,
+        "intensity": 0.42,
+        "annotation": "CID frag [C4H10N2]+"
+      },
+      {
+        "mz": 164.0506,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C9H6FNO+H]+"
+      },
+      {
+        "mz": 204.0819,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C12H10FNO]+"
+      },
+      {
+        "mz": 208.0404,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C10H6FNO3]+"
+      },
+      {
+        "mz": 230.0812,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H11NO3]+"
+      },
+      {
+        "mz": 231.0565,
+        "intensity": 0.48,
+        "annotation": "[C12H8FN2O2]+"
+      },
+      {
+        "mz": 232.0768,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C13H10FNO2]+"
+      },
+      {
+        "mz": 245.1085,
+        "intensity": 0.62,
+        "annotation": "[M+H-CO2-C2H5N]+"
+      },
+      {
+        "mz": 248.0717,
+        "intensity": 0.42,
+        "annotation": "CID frag [C13H10FNO3]+"
+      },
+      {
+        "mz": 270.1601,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C16H19N3O]+"
+      },
+      {
+        "mz": 274.1186,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H15N3O3]+"
+      },
+      {
+        "mz": 276.1143,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H14FN3O2]+"
+      },
+      {
+        "mz": 286.135,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 288.1507,
+        "intensity": 1.0,
+        "annotation": "[M+H-CO2]+"
+      },
+      {
+        "mz": 292.1092,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H14FN3O3]+"
+      },
+      {
+        "mz": 298.155,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C17H19N3O2]+"
+      },
+      {
+        "mz": 304.1092,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 314.1299,
+        "intensity": 0.78,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 315.1139,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 316.1456,
+        "intensity": 0.42,
+        "annotation": "CID frag [C17H18FN3O2]+"
+      },
+      {
+        "mz": 332.1405,
+        "intensity": 0.84,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG056",
+    "name": "Amoxicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O",
+    "drug_class": "Antibiotic (Beta-Lactam)",
+    "indication": "Broad-spectrum aminopenicillin cell-wall synthesis inhibitor",
+    "formula": "C16H19N3O5S",
+    "exact_mass": 365.10454,
+    "molecular_weight": 365.411,
+    "adduct": "[M+H]+",
+    "precursor_mz": 366.1118,
+    "logp": 0.02,
+    "tpsa": 132.96,
+    "hbd": 4,
+    "hba": 6,
+    "qed": 0.553,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0287,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.3847,
+        "annotation": "BRICS [CH2O2+H]+"
+      },
+      {
+        "mz": 60.0444,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C2H5NO+H]+"
+      },
+      {
+        "mz": 75.0553,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H6N2O]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O+H]+"
+      },
+      {
+        "mz": 114.0372,
+        "intensity": 0.44,
+        "annotation": "[C5H8NS]+"
+      },
+      {
+        "mz": 124.0757,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H9NO]+"
+      },
+      {
+        "mz": 136.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H9NO]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 152.0706,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H9NO2]+"
+      },
+      {
+        "mz": 158.0634,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C7H11NOS+H]+"
+      },
+      {
+        "mz": 160.0427,
+        "intensity": 0.58,
+        "annotation": "[C6H10NO2S]+ (thiazolidine)"
+      },
+      {
+        "mz": 167.0815,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10N2O2]+"
+      },
+      {
+        "mz": 188.0376,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C7H9NO3S]+"
+      },
+      {
+        "mz": 202.0532,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11NO3S]+"
+      },
+      {
+        "mz": 203.0485,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C7H10N2O3S]+"
+      },
+      {
+        "mz": 208.0427,
+        "intensity": 0.64,
+        "annotation": "[C10H10NO2S]+"
+      },
+      {
+        "mz": 217.0641,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H12N2O3S]+"
+      },
+      {
+        "mz": 245.0591,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C9H12N2O4S]+"
+      },
+      {
+        "mz": 274.0856,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C10H15N3O4S]+"
+      },
+      {
+        "mz": 320.1063,
+        "intensity": 0.2482,
+        "annotation": "[M+H]+-HCOOH"
+      },
+      {
+        "mz": 322.122,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 324.1013,
+        "intensity": 0.3532,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 338.0805,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 348.1013,
+        "intensity": 0.3532,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 349.0853,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+"
+      },
+      {
+        "mz": 350.1169,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H19N3O4S]+"
+      },
+      {
+        "mz": 351.1009,
+        "intensity": 0.42,
+        "annotation": "CID frag [C16H18N2O5S]+"
+      },
+      {
+        "mz": 352.0962,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C15H17N3O5S]+"
+      },
+      {
+        "mz": 366.1118,
+        "intensity": 0.72,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG057",
+    "name": "Isoniazid",
+    "smiles": "NNC(=O)c1ccncc1",
+    "drug_class": "Antitubercular Agent",
+    "indication": "First-line prodrug targeting mycolic acid synthesis in Mycobacterium tuberculosis",
+    "formula": "C6H7N3O",
+    "exact_mass": 137.05891,
+    "molecular_weight": 137.142,
+    "adduct": "[M+H]+",
+    "precursor_mz": 138.0662,
+    "logp": -0.31,
+    "tpsa": 68.01,
+    "hbd": 2,
+    "hba": 3,
+    "qed": 0.317,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0287,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [CH3NO]+"
+      },
+      {
+        "mz": 61.0396,
+        "intensity": 0.3847,
+        "annotation": "BRICS [CH4N2O+H]+"
+      },
+      {
+        "mz": 79.0417,
+        "intensity": 0.56,
+        "annotation": "[C5H5N]+ (pyridine)"
+      },
+      {
+        "mz": 80.0495,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C5H5N+H]+"
+      },
+      {
+        "mz": 93.0447,
+        "intensity": 0.42,
+        "annotation": "[C6H5N]+"
+      },
+      {
+        "mz": 108.0444,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H5NO]+"
+      },
+      {
+        "mz": 110.0713,
+        "intensity": 0.3007,
+        "annotation": "[M+H]+-CO"
+      },
+      {
+        "mz": 121.0396,
+        "intensity": 1.0,
+        "annotation": "[M+H-NH3]+ (isonicotinoyl)"
+      },
+      {
+        "mz": 123.0553,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H6N2O]+"
+      },
+      {
+        "mz": 138.0662,
+        "intensity": 0.8,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG058",
+    "name": "Ephedrine",
+    "smiles": "CN[C@@H](C)[C@H](O)c1ccccc1",
+    "drug_class": "Sympathomimetic Alkaloid",
+    "indication": "Alpha/beta-adrenergic agonist vasopressor and bronchodilator",
+    "formula": "C10H15NO",
+    "exact_mass": 165.11536,
+    "molecular_weight": 165.236,
+    "adduct": "[M+H]+",
+    "precursor_mz": 166.1226,
+    "logp": 1.33,
+    "tpsa": 32.26,
+    "hbd": 2,
+    "hba": 2,
+    "qed": 0.708,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7N]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9N]+"
+      },
+      {
+        "mz": 61.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8O+H]+"
+      },
+      {
+        "mz": 74.0964,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C4H11N]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9NO]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.1856,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 90.0913,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C4H11NO]+"
+      },
+      {
+        "mz": 91.0542,
+        "intensity": 0.36,
+        "annotation": "[C7H7]+"
+      },
+      {
+        "mz": 93.0699,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C7H8]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O]+"
+      },
+      {
+        "mz": 117.0699,
+        "intensity": 0.62,
+        "annotation": "[C9H9]+"
+      },
+      {
+        "mz": 121.1012,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H12]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10O]+"
+      },
+      {
+        "mz": 133.0886,
+        "intensity": 0.48,
+        "annotation": "[M+H-H2O-CH3]+"
+      },
+      {
+        "mz": 136.1121,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H13N]+"
+      },
+      {
+        "mz": 137.0961,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H12O]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 148.1121,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 149.0961,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 150.1277,
+        "intensity": 0.42,
+        "annotation": "CID frag [C10H15N]+"
+      },
+      {
+        "mz": 151.0992,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 152.107,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H13NO]+"
+      },
+      {
+        "mz": 166.1226,
+        "intensity": 0.7,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG059",
+    "name": "Phenylephrine",
+    "smiles": "CNC[C@H](O)c1cccc(O)c1",
+    "drug_class": "Alpha-1 Adrenergic Agonist",
+    "indication": "Selective alpha-1 agonist decongestant and vasopressor",
+    "formula": "C9H13NO2",
+    "exact_mass": 167.09463,
+    "molecular_weight": 167.208,
+    "adduct": "[M+H]+",
+    "precursor_mz": 168.1019,
+    "logp": 0.65,
+    "tpsa": 52.49,
+    "hbd": 3,
+    "hba": 3,
+    "qed": 0.619,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 46.0651,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H7N]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C2H6O+H]+"
+      },
+      {
+        "mz": 60.0808,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C3H9N]+"
+      },
+      {
+        "mz": 62.06,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C2H7NO]+"
+      },
+      {
+        "mz": 76.0757,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H9NO]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.1173,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 91.0542,
+        "intensity": 0.34,
+        "annotation": "[C7H7]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O+H]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.1842,
+        "annotation": "2nd CID [C7H8O]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.5,
+        "annotation": "[C8H9O]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H10O]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H8O2]+"
+      },
+      {
+        "mz": 135.0679,
+        "intensity": 0.44,
+        "annotation": "[C8H9NO]+"
+      },
+      {
+        "mz": 136.1121,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H13N]+"
+      },
+      {
+        "mz": 138.0913,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H11NO]+"
+      },
+      {
+        "mz": 139.0754,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H10O2]+"
+      },
+      {
+        "mz": 140.0706,
+        "intensity": 0.2005,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 150.0913,
+        "intensity": 1.0,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 152.107,
+        "intensity": 0.42,
+        "annotation": "CID frag [C9H13NO]+"
+      },
+      {
+        "mz": 153.0784,
+        "intensity": 0.2386,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 154.0863,
+        "intensity": 0.42,
+        "annotation": "CID frag [C8H11NO2]+"
+      },
+      {
+        "mz": 168.1019,
+        "intensity": 0.64,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG060",
+    "name": "Resveratrol",
+    "smiles": "Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+    "drug_class": "Natural Product / Stilbenoid",
+    "indication": "Polyphenolic phytoalexin studied in cardioprotection and aging",
+    "formula": "C14H12O3",
+    "exact_mass": 228.07864,
+    "molecular_weight": 228.247,
+    "adduct": "[M+H]+",
+    "precursor_mz": 229.0859,
+    "logp": 2.97,
+    "tpsa": 60.69,
+    "hbd": 3,
+    "hba": 3,
+    "qed": 0.692,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 79.0542,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C6H6]+"
+      },
+      {
+        "mz": 95.0491,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C6H6O]+"
+      },
+      {
+        "mz": 105.0699,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C8H8]+"
+      },
+      {
+        "mz": 107.0491,
+        "intensity": 0.68,
+        "annotation": "[C7H7O]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C7H8O+H]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C6H6O2]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C8H8O]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C7H8O2+H]+"
+      },
+      {
+        "mz": 135.0441,
+        "intensity": 1.0,
+        "annotation": "[C8H7O2]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C8H8O2]+"
+      },
+      {
+        "mz": 197.0961,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C14H12O]+"
+      },
+      {
+        "mz": 211.0754,
+        "intensity": 0.56,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 213.091,
+        "intensity": 0.42,
+        "annotation": "CID frag [C14H12O2]+"
+      },
+      {
+        "mz": 229.0859,
+        "intensity": 0.82,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG061",
+    "name": "Quercetin",
+    "smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+    "drug_class": "Natural Product / Flavonol",
+    "indication": "Antioxidant plant flavonol and kinase inhibitor scaffold",
+    "formula": "C15H10O7",
+    "exact_mass": 302.04265,
+    "molecular_weight": 302.238,
+    "adduct": "[M+H]+",
+    "precursor_mz": 303.0499,
+    "logp": 1.99,
+    "tpsa": 131.36,
+    "hbd": 5,
+    "hba": 7,
+    "qed": 0.434,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 95.0491,
+        "intensity": 0.251,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C6H6O2+H]+"
+      },
+      {
+        "mz": 153.0182,
+        "intensity": 1.0,
+        "annotation": "[C7H5O4]+ (RDA A-ring)"
+      },
+      {
+        "mz": 179.0339,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C9H6O4]+"
+      },
+      {
+        "mz": 195.0288,
+        "intensity": 0.3847,
+        "annotation": "BRICS [C9H6O5+H]+"
+      },
+      {
+        "mz": 229.0495,
+        "intensity": 0.72,
+        "annotation": "[M+H-H2O-2CO]+"
+      },
+      {
+        "mz": 257.0444,
+        "intensity": 0.64,
+        "annotation": "[M+H-H2O-CO]+"
+      },
+      {
+        "mz": 271.0601,
+        "intensity": 0.1911,
+        "annotation": "2nd CID [C15H10O5]+"
+      },
+      {
+        "mz": 285.0394,
+        "intensity": 0.52,
+        "annotation": "[M+H-H2O]+"
+      },
+      {
+        "mz": 287.055,
+        "intensity": 0.42,
+        "annotation": "CID frag [C15H10O6]+"
+      },
+      {
+        "mz": 303.0499,
+        "intensity": 0.86,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG062",
+    "name": "Curcumin",
+    "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+    "drug_class": "Natural Product / Diarylheptanoid",
+    "indication": "Bioactive polyphenol from Curcuma longa studied in anti-inflammatory pathways",
+    "formula": "C21H20O6",
+    "exact_mass": 368.12599,
+    "molecular_weight": 368.385,
+    "adduct": "[M+H]+",
+    "precursor_mz": 369.1333,
+    "logp": 3.37,
+    "tpsa": 93.06,
+    "hbd": 2,
+    "hba": 6,
+    "qed": 0.548,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 95.0491,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C6H6O]+"
+      },
+      {
+        "mz": 101.0597,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C5H8O2+H]+"
+      },
+      {
+        "mz": 109.0648,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C7H8O+H]+"
+      },
+      {
+        "mz": 111.0441,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C6H6O2]+"
+      },
+      {
+        "mz": 121.0648,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C8H8O]+"
+      },
+      {
+        "mz": 125.0597,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C7H8O2]+"
+      },
+      {
+        "mz": 137.0597,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C8H8O2]+"
+      },
+      {
+        "mz": 145.0284,
+        "intensity": 0.46,
+        "annotation": "[C9H5O2]+"
+      },
+      {
+        "mz": 149.0597,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C9H8O2]+"
+      },
+      {
+        "mz": 151.0754,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C9H10O2]+"
+      },
+      {
+        "mz": 163.0754,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C10H10O2]+"
+      },
+      {
+        "mz": 165.0546,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C9H8O3]+"
+      },
+      {
+        "mz": 177.0546,
+        "intensity": 1.0,
+        "annotation": "[C10H9O3]+ (feruloyl)"
+      },
+      {
+        "mz": 179.0703,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C10H10O3]+"
+      },
+      {
+        "mz": 191.0703,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C11H10O3]+"
+      },
+      {
+        "mz": 193.0859,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C11H12O3]+"
+      },
+      {
+        "mz": 207.0652,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C11H10O4]+"
+      },
+      {
+        "mz": 217.0859,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C13H12O3]+"
+      },
+      {
+        "mz": 221.0808,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C12H12O4]+"
+      },
+      {
+        "mz": 233.0808,
+        "intensity": 0.1682,
+        "annotation": "2nd CID [C13H12O4]+"
+      },
+      {
+        "mz": 245.0808,
+        "intensity": 0.5,
+        "annotation": "[C14H13O4]+"
+      },
+      {
+        "mz": 247.0965,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C14H14O4]+"
+      },
+      {
+        "mz": 285.1121,
+        "intensity": 0.44,
+        "annotation": "[C17H17O4]+"
+      },
+      {
+        "mz": 327.1227,
+        "intensity": 0.3108,
+        "annotation": "[M+H]+-C2H2O"
+      },
+      {
+        "mz": 337.107,
+        "intensity": 0.2604,
+        "annotation": "[M+H]+-CH3OH"
+      },
+      {
+        "mz": 339.1227,
+        "intensity": 0.42,
+        "annotation": "CID frag [C20H18O5]+"
+      },
+      {
+        "mz": 351.1227,
+        "intensity": 0.3108,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 353.1384,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C21H20O5]+"
+      },
+      {
+        "mz": 355.1176,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C20H18O6]+"
+      },
+      {
+        "mz": 369.1333,
+        "intensity": 0.78,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG063",
+    "name": "Sildenafil",
+    "smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12",
+    "drug_class": "PDE5 Inhibitor",
+    "indication": "Selective phosphodiesterase-5 inhibitor for pulmonary hypertension and ED",
+    "formula": "C22H30N6O4S",
+    "exact_mass": 474.20492,
+    "molecular_weight": 474.587,
+    "adduct": "[M+H]+",
+    "precursor_mz": 475.2122,
+    "logp": 1.61,
+    "tpsa": 113.42,
+    "hbd": 1,
+    "hba": 7,
+    "qed": 0.553,
+    "lipinski_violations": 0,
+    "drug_like": true,
+    "peaks": [
+      {
+        "mz": 43.0553,
+        "intensity": 0.1633,
+        "annotation": "CID frag [C3H8]+"
+      },
+      {
+        "mz": 45.0699,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 47.0491,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C2H6O]+"
+      },
+      {
+        "mz": 58.0651,
+        "intensity": 0.4,
+        "annotation": "[C3H8N]+"
+      },
+      {
+        "mz": 100.0995,
+        "intensity": 0.76,
+        "annotation": "[C5H12N2]+ (N-methylpiperazine)"
+      },
+      {
+        "mz": 101.1073,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C5H12N2]+"
+      },
+      {
+        "mz": 123.0804,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C8H10O]+"
+      },
+      {
+        "mz": 143.0161,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C6H6O2S+H]+"
+      },
+      {
+        "mz": 151.0614,
+        "intensity": 0.3192,
+        "annotation": "BRICS [C6H6N4O+H]+"
+      },
+      {
+        "mz": 165.0692,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C5H12N2O2S]+"
+      },
+      {
+        "mz": 179.0927,
+        "intensity": 0.162,
+        "annotation": "2nd CID [C8H10N4O]+"
+      },
+      {
+        "mz": 187.0423,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C8H10O3S]+"
+      },
+      {
+        "mz": 193.1084,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C9H12N4O]+"
+      },
+      {
+        "mz": 241.1005,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C11H16N2O2S]+"
+      },
+      {
+        "mz": 257.0954,
+        "intensity": 0.1032,
+        "annotation": "2nd CID [C11H16N2O3S]+"
+      },
+      {
+        "mz": 283.119,
+        "intensity": 1.0,
+        "annotation": "[C15H15N4O2]+"
+      },
+      {
+        "mz": 285.1267,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C13H20N2O3S]+"
+      },
+      {
+        "mz": 299.1503,
+        "intensity": 0.162,
+        "annotation": "2nd CID [C16H18N4O2]+"
+      },
+      {
+        "mz": 311.1503,
+        "intensity": 0.64,
+        "annotation": "[C17H19N4O2]+"
+      },
+      {
+        "mz": 313.1659,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C17H20N4O2]+"
+      },
+      {
+        "mz": 363.1122,
+        "intensity": 0.162,
+        "annotation": "2nd CID [C16H18N4O4S]+"
+      },
+      {
+        "mz": 377.1278,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C17H20N4O4S]+"
+      },
+      {
+        "mz": 417.1703,
+        "intensity": 0.162,
+        "annotation": "2nd CID [C19H24N6O3S]+"
+      },
+      {
+        "mz": 419.1496,
+        "intensity": 0.162,
+        "annotation": "2nd CID [C18H22N6O4S]+"
+      },
+      {
+        "mz": 431.186,
+        "intensity": 0.3696,
+        "annotation": "CID frag [C20H26N6O3S]+"
+      },
+      {
+        "mz": 433.1653,
+        "intensity": 0.2268,
+        "annotation": "CID frag [C19H24N6O4S]+"
+      },
+      {
+        "mz": 447.1809,
+        "intensity": 0.373,
+        "annotation": "CID frag [C20H26N6O4S]+"
+      },
+      {
+        "mz": 460.1887,
+        "intensity": 0.21,
+        "annotation": "[M+H]+-CH3"
+      },
+      {
+        "mz": 461.1966,
+        "intensity": 0.42,
+        "annotation": "CID frag [C21H28N6O4S]+"
+      },
+      {
+        "mz": 475.2122,
+        "intensity": 0.88,
+        "annotation": "[M+H]+"
+      }
+    ]
+  },
+  {
+    "id": "DRUG064",
+    "name": "Atorvastatin",
+    "smiles": "CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(=O)O",
+    "drug_class": "Statin (HMG-CoA Reductase Inhibitor)",
+    "indication": "Lipid-lowering drug inhibiting rate-limiting cholesterol biosynthesis",
+    "formula": "C33H35FN2O5",
+    "exact_mass": 558.253,
+    "molecular_weight": 558.65,
+    "adduct": "[M+H]+",
+    "precursor_mz": 559.2603,
+    "logp": 6.31,
+    "tpsa": 111.79,
+    "hbd": 4,
+    "hba": 4,
+    "qed": 0.163,
+    "lipinski_violations": 2,
+    "drug_like": false,
+    "peaks": [
+      {
+        "mz": 45.0699,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C3H8+H]+"
+      },
+      {
+        "mz": 47.0128,
+        "intensity": 0.2577,
+        "annotation": "CID frag [CH2O2]+"
+      },
+      {
+        "mz": 61.0284,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C2H4O2]+"
+      },
+      {
+        "mz": 68.0495,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C4H5N+H]+"
+      },
+      {
+        "mz": 77.0397,
+        "intensity": 0.3024,
+        "annotation": "CID frag [C6H6]+"
+      },
+      {
+        "mz": 79.0542,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H6+H]+"
+      },
+      {
+        "mz": 91.039,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C3H6O3]+"
+      },
+      {
+        "mz": 94.0651,
+        "intensity": 0.42,
+        "annotation": "CID frag [C6H7N]+"
+      },
+      {
+        "mz": 97.0448,
+        "intensity": 0.3627,
+        "annotation": "BRICS [C6H5F+H]+"
+      },
+      {
+        "mz": 105.0546,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C4H8O3]+"
+      },
+      {
+        "mz": 122.06,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C7H7NO]+"
+      },
+      {
+        "mz": 135.0652,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C5H10O4]+"
+      },
+      {
+        "mz": 149.0808,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C6H12O4]+"
+      },
+      {
+        "mz": 163.0965,
+        "intensity": 0.42,
+        "annotation": "CID frag [C7H14O4]+"
+      },
+      {
+        "mz": 250.139,
+        "intensity": 0.42,
+        "annotation": "[C17H17FN]+"
+      },
+      {
+        "mz": 292.1496,
+        "intensity": 0.48,
+        "annotation": "[C19H19FN]+"
+      },
+      {
+        "mz": 399.1867,
+        "intensity": 0.42,
+        "annotation": "CID frag [C26H23FN2O]+"
+      },
+      {
+        "mz": 413.2024,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C27H25FN2O]+"
+      },
+      {
+        "mz": 427.218,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C28H27FN2O]+"
+      },
+      {
+        "mz": 440.2232,
+        "intensity": 1.0,
+        "annotation": "[M+H-C6H5NCO]+"
+      },
+      {
+        "mz": 457.2286,
+        "intensity": 0.2577,
+        "annotation": "CID frag [C29H29FN2O2]+"
+      },
+      {
+        "mz": 466.2024,
+        "intensity": 0.56,
+        "annotation": "[M+H-C6H7N]+"
+      },
+      {
+        "mz": 468.2181,
+        "intensity": 0.42,
+        "annotation": "CID frag [C27H30FNO5]+"
+      },
+      {
+        "mz": 483.229,
+        "intensity": 0.42,
+        "annotation": "CID frag [C27H31FN2O5]+"
+      },
+      {
+        "mz": 515.2704,
+        "intensity": 0.3245,
+        "annotation": "[M+H]+-CO2"
+      },
+      {
+        "mz": 531.229,
+        "intensity": 0.2768,
+        "annotation": "[M+H]+-C2H4"
+      },
+      {
+        "mz": 541.2497,
+        "intensity": 0.3914,
+        "annotation": "[M+H]+-H2O"
+      },
+      {
+        "mz": 542.2337,
+        "intensity": 0.2864,
+        "annotation": "[M+H]+-NH3"
+      },
+      {
+        "mz": 543.2654,
+        "intensity": 0.42,
+        "annotation": "CID frag [C33H35FN2O4]+"
+      },
+      {
+        "mz": 559.2603,
+        "intensity": 0.82,
+        "annotation": "[M+H]+"
+      }
+    ]
+  }
+]
