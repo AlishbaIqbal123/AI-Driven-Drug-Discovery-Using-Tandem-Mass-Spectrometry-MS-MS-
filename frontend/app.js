@@ -612,8 +612,8 @@ function renderElucidationResults(res) {
   const fpEl = $("#fpHeatmap");
   fpEl.innerHTML = res.predicted_fingerprint_top_bits
     .map((b) => {
-      const alpha = Math.max(0.15, Math.min(1, b.probability));
-      return `<div class="fp-cell" style="background: rgba(34,211,238,${alpha.toFixed(2)});" title="ECFP4 Bit #${escapeHtml(b.bit)}: ${(b.probability * 100).toFixed(1)}% probability"></div>`;
+      const alpha = Math.max(0.14, Math.min(1, b.probability));
+      return `<div class="fp-cell" style="background: rgba(15,76,129,${alpha.toFixed(2)});" title="ECFP4 Bit #${escapeHtml(b.bit)}: ${(b.probability * 100).toFixed(1)}% probability"></div>`;
     })
     .join("");
 
@@ -731,8 +731,8 @@ function drawMirrorPlot(container, expPeaks, simPeaks, matchedPairs) {
   for (let i = 0; i <= ticks; i++) {
     const mzVal = minMz + (i / ticks) * (maxMz - minMz);
     const x = scaleX(mzVal);
-    grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#1e293b" stroke-dasharray="3,3"/>`;
-    grid += `<text x="${x}" y="${H - 10}" text-anchor="middle" fill="#94a3b8" font-size="11">${mzVal.toFixed(0)}</text>`;
+    grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#e6e4dc" stroke-dasharray="3,3"/>`;
+    grid += `<text x="${x}" y="${H - 10}" text-anchor="middle" fill="#4a5562" font-size="11">${mzVal.toFixed(0)}</text>`;
   }
 
   let expSvg = "";
@@ -740,11 +740,11 @@ function drawMirrorPlot(container, expPeaks, simPeaks, matchedPairs) {
     const x = scaleX(p.mz);
     const y = midY - p.intensity * halfH;
     const isMatch = matchedExpSet.has(p.mz.toFixed(3));
-    const color = isMatch ? "#34d399" : "#22d3ee";
+    const color = isMatch ? "#0d7a5f" : "#0f4c81";
     expSvg += `<line x1="${x}" y1="${midY}" x2="${x}" y2="${y}" stroke="${color}" stroke-width="${isMatch ? 3 : 2}" stroke-linecap="round">
       <title>Experimental Peak: m/z ${p.mz.toFixed(4)} | Int ${(p.intensity * 100).toFixed(1)}%${isMatch ? " (MATCHED)" : ""}</title></line>`;
     if (p.intensity >= 0.42 || isMatch) {
-      expSvg += `<text x="${x}" y="${y - 4}" text-anchor="middle" fill="${color}" font-size="9.5">${p.mz.toFixed(1)}</text>`;
+      expSvg += `<text x="${x}" y="${y - 4}" text-anchor="middle" fill="${color}" font-size="9.5" font-weight="600">${p.mz.toFixed(1)}</text>`;
     }
   }
 
@@ -753,26 +753,26 @@ function drawMirrorPlot(container, expPeaks, simPeaks, matchedPairs) {
     const x = scaleX(p.mz);
     const y = midY + p.intensity * halfH;
     const isMatch = matchedSimSet.has(p.mz.toFixed(3));
-    const color = isMatch ? "#34d399" : "#f59e0b";
+    const color = isMatch ? "#0d7a5f" : "#b45309";
     simSvg += `<line x1="${x}" y1="${midY}" x2="${x}" y2="${y}" stroke="${color}" stroke-width="${isMatch ? 3 : 2}" stroke-linecap="round">
       <title>Simulated Peak: m/z ${p.mz.toFixed(4)} | Int ${(p.intensity * 100).toFixed(1)}% | ${escapeHtml(p.annotation || "")}</title></line>`;
     if (p.intensity >= 0.48 || isMatch) {
-      simSvg += `<text x="${x}" y="${y + 11}" text-anchor="middle" fill="${color}" font-size="9.5">${p.mz.toFixed(1)}</text>`;
+      simSvg += `<text x="${x}" y="${y + 11}" text-anchor="middle" fill="${color}" font-size="9.5" font-weight="600">${p.mz.toFixed(1)}</text>`;
     }
   }
 
   container.innerHTML = `
     <svg viewBox="0 0 ${W} ${H}" width="100%" height="280">
       ${grid}
-      <line x1="${padL}" y1="${midY}" x2="${W - padR}" y2="${midY}" stroke="#64748b" stroke-width="1.5"/>
-      <text x="${padL - 8}" y="${padT + 10}" text-anchor="end" fill="#22d3ee" font-size="10">100%</text>
-      <text x="${padL - 8}" y="${midY + 4}" text-anchor="end" fill="#94a3b8" font-size="10">0%</text>
-      <text x="${padL - 8}" y="${H - padB - 2}" text-anchor="end" fill="#f59e0b" font-size="10">100%</text>
-      <text x="${W - padR}" y="${padT + 10}" text-anchor="end" fill="#22d3ee" font-size="10.5" font-weight="700">&uarr; Experimental MS/MS</text>
-      <text x="${W - padR}" y="${H - padB - 4}" text-anchor="end" fill="#f59e0b" font-size="10.5" font-weight="700">&darr; Forward Simulated MS/MS</text>
+      <line x1="${padL}" y1="${midY}" x2="${W - padR}" y2="${midY}" stroke="#64748b" stroke-width="1.4"/>
+      <text x="${padL - 8}" y="${padT + 10}" text-anchor="end" fill="#0f4c81" font-size="10">100%</text>
+      <text x="${padL - 8}" y="${midY + 4}" text-anchor="end" fill="#64748b" font-size="10">0%</text>
+      <text x="${padL - 8}" y="${H - padB - 2}" text-anchor="end" fill="#b45309" font-size="10">100%</text>
+      <text x="${W - padR}" y="${padT + 10}" text-anchor="end" fill="#0f4c81" font-size="10.5" font-weight="700">&uarr; Experimental MS/MS</text>
+      <text x="${W - padR}" y="${H - padB - 4}" text-anchor="end" fill="#b45309" font-size="10.5" font-weight="700">&darr; Forward Simulated MS/MS</text>
       ${expSvg}
       ${simSvg}
-      <text x="${W / 2}" y="${H - 1}" text-anchor="middle" fill="#64748b" font-size="10">Mass-to-Charge Ratio (m/z, Da)</text>
+      <text x="${W / 2}" y="${H - 1}" text-anchor="middle" fill="#4a5562" font-size="10">Mass-to-Charge Ratio (m/z, Da)</text>
     </svg>`;
 }
 
@@ -795,10 +795,10 @@ function drawStickPlot(container, peaks) {
   for (const p of peaks) {
     const x = scaleX(p.mz);
     const y = baseY - p.intensity * plotH;
-    bars += `<line x1="${x}" y1="${baseY}" x2="${x}" y2="${y}" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round">
+    bars += `<line x1="${x}" y1="${baseY}" x2="${x}" y2="${y}" stroke="#0f4c81" stroke-width="2.6" stroke-linecap="round">
       <title>m/z ${p.mz.toFixed(4)} (${(p.intensity * 100).toFixed(1)}%) — ${escapeHtml(p.annotation || "")}</title></line>`;
     if (p.intensity >= 0.36) {
-      bars += `<text x="${x}" y="${y - 5}" text-anchor="middle" fill="#67e8f9" font-size="9.5">${p.mz.toFixed(1)}</text>`;
+      bars += `<text x="${x}" y="${y - 5}" text-anchor="middle" fill="#0f4c81" font-size="9.5" font-weight="600">${p.mz.toFixed(1)}</text>`;
     }
   }
 
@@ -806,18 +806,18 @@ function drawStickPlot(container, peaks) {
   for (let i = 0; i <= 5; i++) {
     const mzVal = minMz + (i / 5) * (maxMz - minMz);
     const x = scaleX(mzVal);
-    ticks += `<text x="${x}" y="${H - 12}" text-anchor="middle" fill="#94a3b8" font-size="10.5">${mzVal.toFixed(0)}</text>`;
+    ticks += `<text x="${x}" y="${H - 12}" text-anchor="middle" fill="#4a5562" font-size="10.5">${mzVal.toFixed(0)}</text>`;
   }
 
   container.innerHTML = `
     <svg viewBox="0 0 ${W} ${H}" width="100%" height="250">
-      <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="#64748b" stroke-width="1.5"/>
-      <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${baseY}" stroke="#475569" stroke-width="1"/>
-      <text x="${padL - 8}" y="${padT + 8}" text-anchor="end" fill="#94a3b8" font-size="10">100%</text>
-      <text x="${padL - 8}" y="${baseY}" text-anchor="end" fill="#94a3b8" font-size="10">0%</text>
+      <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="#64748b" stroke-width="1.4"/>
+      <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${baseY}" stroke="#94a3b8" stroke-width="1"/>
+      <text x="${padL - 8}" y="${padT + 8}" text-anchor="end" fill="#4a5562" font-size="10">100%</text>
+      <text x="${padL - 8}" y="${baseY}" text-anchor="end" fill="#4a5562" font-size="10">0%</text>
       ${ticks}
       ${bars}
-      <text x="${W / 2}" y="${H - 1}" text-anchor="middle" fill="#64748b" font-size="10">Simulated Fragment m/z (Da)</text>
+      <text x="${W / 2}" y="${H - 1}" text-anchor="middle" fill="#4a5562" font-size="10">Simulated Fragment m/z (Da)</text>
     </svg>`;
 }
 

@@ -6,23 +6,24 @@
   <title>SpecElucidate AI — MS/MS Drug Discovery &amp; Structure Elucidation Studio</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/static/fonts/font.css" />
   <link rel="stylesheet" href="/static/styles.css" />
 </head>
 <body>
   <header class="topbar">
     <a class="brand brand-link" href="/" data-nav-link data-tab="home">
       <div class="brand-logo" aria-hidden="true">
-        <svg viewBox="0 0 36 36" width="34" height="34">
-          <polygon class="logo-hex" points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
-          <line class="logo-peak p1" x1="11" y1="24" x2="11" y2="16" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
-          <line class="logo-peak p2" x1="16" y1="24" x2="16" y2="11" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/>
-          <line class="logo-peak p3" x1="21" y1="24" x2="21" y2="14" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
-          <line class="logo-peak p4" x1="26" y1="24" x2="26" y2="18" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round"/>
+        <svg viewBox="0 0 36 36" width="32" height="32">
+          <polygon class="logo-hex" points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" fill="none" stroke="#0f4c81" stroke-width="2.1"/>
+          <line class="logo-peak p1" x1="11" y1="24" x2="11" y2="16" stroke="#0d7a5f" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p2" x1="16" y1="24" x2="16" y2="11" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p3" x1="21" y1="24" x2="21" y2="14" stroke="#b45309" stroke-width="2.4" stroke-linecap="round"/>
+          <line class="logo-peak p4" x1="26" y1="24" x2="26" y2="18" stroke="#5b3e96" stroke-width="2.4" stroke-linecap="round"/>
         </svg>
       </div>
       <div>
-        <h1>SpecElucidate <span class="accent">AI</span></h1>
-        <p class="subtitle">AI-Driven Drug Discovery &amp; Molecular Structure Elucidation (MS/MS)</p>
+        <h1>SpecElucidate AI</h1>
+        <p class="subtitle">MS/MS Drug Discovery and Structure Elucidation</p>
       </div>
     </a>
 
@@ -37,295 +38,343 @@
 
     <div class="status-pill" id="systemStatus">
       <span class="dot"></span>
-      <span id="statusText">Initializing models...</span>
+      <span id="statusText">Loading models...</span>
     </div>
   </header>
 
   <main class="container">
-    <!-- ==================== PAGE 0: LANDING PAGE (/) ==================== -->
+    <!-- ==================== PAGE 0: LANDING PAGE (/) — 8 DISTINCT SECTIONS ==================== -->
     <section id="tab-home" class="tab-panel active">
-      <!-- Hero Section -->
+      <!-- Section 1: Opening Hero -->
       <div class="hero-section">
-        <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
-        <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
-
         <div class="hero-grid">
           <div class="hero-copy">
-            <div class="hero-eyebrow">
-              <span class="eyebrow-pulse"></span>
-              <span>MassSpecGym Research Framework &bull; 3-Stage AI Drug Discovery Platform</span>
-            </div>
-            <h2 class="hero-title">
-              Decode Unknown Drug Molecules Directly from
-              <span class="gradient-text">Tandem Mass Spectrometry (MS/MS)</span>
-            </h2>
+            <h2 class="hero-title">Identify unknown drug molecules from MS/MS spectra</h2>
             <p class="hero-lead">
-              When laboratories encounter an unknown pharmaceutical compound or drug metabolite, reference libraries alone fail.
-              <strong>SpecElucidate AI</strong> unites neural fingerprint retrieval, conditioned <em>de novo</em> graph synthesis,
-              and <strong>forward MS/MS spectrum simulation reranking</strong> to identify and validate small-molecule structures with visual proof.
+              Load a tandem mass spectrum or choose a reference compound. SpecElucidate AI predicts a 256-bit molecular fingerprint,
+              proposes novel candidates when no library entry matches, and checks every candidate against a simulated MS/MS spectrum.
             </p>
             <div class="hero-actions">
-              <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">
-                Launch Elucidation Dashboard &rarr;
-              </a>
-              <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-lg">
-                Try Forward Simulator
-              </a>
-              <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-ghost btn-lg">
-                Read SRS &amp; 19 Papers
-              </a>
+              <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">Open dashboard</a>
+              <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-lg">Simulate a SMILES</a>
+              <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-ghost btn-lg">Read SRS and papers</a>
             </div>
-            <div class="hero-metrics">
-              <div class="hero-metric">
-                <div class="hero-metric-val">64</div>
-                <div class="hero-metric-lbl">Curated Drugs, Metabolites &amp; Isomers</div>
-              </div>
-              <div class="hero-metric">
-                <div class="hero-metric-val">+57.1%</div>
-                <div class="hero-metric-lbl">Relative Top-1 Gain (8-Fold Unseen CV)</div>
-              </div>
-              <div class="hero-metric">
-                <div class="hero-metric-val">100%</div>
-                <div class="hero-metric-lbl">RDKit Valid De Novo Candidates</div>
-              </div>
-              <div class="hero-metric">
-                <div class="hero-metric-val">19</div>
-                <div class="hero-metric-lbl">Authenticated Research Papers</div>
-              </div>
-            </div>
+            <p class="hero-note">
+              Includes 64 curated drugs, metabolites, and constitutional isomers, 5 sample spectra, and 19 verified research references.
+            </p>
           </div>
 
-          <!-- Animated Live Product Visual -->
-          <div class="hero-visual-card">
-            <div class="hero-visual-header">
-              <span class="badge badge-info">Live MS/MS Pipeline Preview</span>
-              <span class="mono muted">ESI+ [M+H]+ &bull; CID</span>
+          <!-- One Clear Scientific Visual: Sample Caffeine Mirror Plate -->
+          <div class="hero-specimen">
+            <div class="hero-specimen-top">
+              <span class="hero-specimen-name">Sample mirror plate: Caffeine (C8H10N4O2)</span>
+              <span class="mono muted">[M+H]+ 195.09 Da</span>
             </div>
-            <svg viewBox="0 0 460 285" class="hero-svg" role="img" aria-label="Animated MS/MS Spectrum to Molecular Structure Visualization">
-              <defs>
-                <linearGradient id="heroSpecGrad" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0%" stop-color="#22d3ee"/>
-                  <stop offset="50%" stop-color="#34d399"/>
-                  <stop offset="100%" stop-color="#a78bfa"/>
-                </linearGradient>
-              </defs>
-              <!-- Background Grid -->
-              <line x1="24" y1="150" x2="436" y2="150" stroke="#334155" stroke-width="1.4"/>
-              <line x1="24" y1="50" x2="436" y2="50" stroke="#1e293b" stroke-dasharray="4,4"/>
-              <line x1="24" y1="100" x2="436" y2="100" stroke="#1e293b" stroke-dasharray="4,4"/>
-              <line x1="24" y1="200" x2="436" y2="200" stroke="#1e293b" stroke-dasharray="4,4"/>
-              <line x1="24" y1="248" x2="436" y2="248" stroke="#1e293b" stroke-dasharray="4,4"/>
+            <svg viewBox="0 0 460 272" class="hero-svg" role="img" aria-label="Sample mirror spectrum comparing experimental Caffeine MS/MS peaks with forward-simulated fragment ions">
+              <line x1="24" y1="142" x2="438" y2="142" stroke="#64748b" stroke-width="1.3"/>
+              <line x1="24" y1="48" x2="438" y2="48" stroke="#e6e4dc" stroke-dasharray="3,3"/>
+              <line x1="24" y1="95" x2="438" y2="95" stroke="#e6e4dc" stroke-dasharray="3,3"/>
+              <line x1="24" y1="189" x2="438" y2="189" stroke="#e6e4dc" stroke-dasharray="3,3"/>
+              <line x1="24" y1="236" x2="438" y2="236" stroke="#e6e4dc" stroke-dasharray="3,3"/>
 
-              <text x="28" y="34" fill="#22d3ee" font-size="10.5" font-weight="700">&uarr; EXPERIMENTAL MS/MS SPECTRUM</text>
-              <text x="28" y="268" fill="#f59e0b" font-size="10.5" font-weight="700">&darr; STAGE 3 FORWARD SIMULATED VALIDATION</text>
+              <text x="24" y="34" fill="#0f4c81" font-size="10.5" font-weight="600">Experimental MS/MS (input)</text>
+              <text x="24" y="256" fill="#b45309" font-size="10.5" font-weight="600">Simulated MS/MS (Stage 3 check)</text>
 
-              <!-- Animated Experimental Peaks (Top) -->
-              <line class="hero-peak hp1" x1="66" y1="150" x2="66" y2="112" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
-              <line class="hero-peak hp2" x1="112" y1="150" x2="112" y2="86" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
-              <line class="hero-peak hp3" x1="156" y1="150" x2="156" y2="122" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/>
-              <line class="hero-peak hp4" x1="208" y1="150" x2="208" y2="56" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
-              <line class="hero-peak hp5" x1="258" y1="150" x2="258" y2="104" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/>
-              <line class="hero-peak hp6" x1="312" y1="150" x2="312" y2="72" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
-              <line class="hero-peak hp7" x1="364" y1="150" x2="364" y2="120" stroke="#a78bfa" stroke-width="3.5" stroke-linecap="round"/>
-              <line class="hero-peak hp8" x1="406" y1="150" x2="406" y2="82" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <!-- Experimental Peaks (Top) -->
+              <line class="hero-peak hp1" x1="74" y1="142" x2="74" y2="112" stroke="#0f4c81" stroke-width="3.2" stroke-linecap="round"/>
+              <line class="hero-peak hp2" x1="126" y1="142" x2="126" y2="104" stroke="#0d7a5f" stroke-width="3.8" stroke-linecap="round"/>
+              <line class="hero-peak hp3" x1="184" y1="142" x2="184" y2="82" stroke="#0d7a5f" stroke-width="4" stroke-linecap="round"/>
+              <line class="hero-peak hp4" x1="268" y1="142" x2="268" y2="48" stroke="#0d7a5f" stroke-width="4.4" stroke-linecap="round"/>
+              <line class="hero-peak hp5" x1="336" y1="142" x2="336" y2="114" stroke="#0f4c81" stroke-width="3" stroke-linecap="round"/>
+              <line class="hero-peak hp6" x1="402" y1="142" x2="402" y2="62" stroke="#0d7a5f" stroke-width="4.2" stroke-linecap="round"/>
 
-              <!-- Animated Simulated Mirror Peaks (Bottom) -->
-              <line class="hero-peak hp2" x1="112" y1="150" x2="112" y2="210" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
-              <line class="hero-peak hp3" x1="156" y1="150" x2="156" y2="180" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
-              <line class="hero-peak hp4" x1="208" y1="150" x2="208" y2="240" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
-              <line class="hero-peak hp5" x1="258" y1="150" x2="258" y2="196" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
-              <line class="hero-peak hp6" x1="312" y1="150" x2="312" y2="224" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
-              <line class="hero-peak hp8" x1="406" y1="150" x2="406" y2="216" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+              <text x="126" y="96" text-anchor="middle" fill="#0d7a5f" font-size="9.5" font-weight="600">83.1</text>
+              <text x="184" y="74" text-anchor="middle" fill="#0d7a5f" font-size="9.5" font-weight="600">110.1</text>
+              <text x="268" y="42" text-anchor="middle" fill="#0d7a5f" font-size="9.5" font-weight="700">138.1</text>
+              <text x="402" y="55" text-anchor="middle" fill="#0d7a5f" font-size="9.5" font-weight="700">195.1</text>
 
-              <!-- Floating Molecule Emblem Badge -->
-              <g class="hero-mol-badge" transform="translate(330, 12)">
-                <rect x="0" y="0" width="116" height="44" rx="10" fill="#0f172a" stroke="url(#heroSpecGrad)" stroke-width="1.6"/>
-                <polygon points="22,12 31,17 31,27 22,32 13,27 13,17" fill="none" stroke="#22d3ee" stroke-width="1.6"/>
-                <text x="42" y="20" fill="#f8fafc" font-size="10" font-weight="700">C8H10N4O2</text>
-                <text x="42" y="34" fill="#34d399" font-size="9" font-weight="700">Match 98.4%</text>
-              </g>
+              <!-- Forward Simulated Mirror Peaks (Bottom) -->
+              <line class="hero-peak hp2" x1="126" y1="142" x2="126" y2="178" stroke="#0d7a5f" stroke-width="3.8" stroke-linecap="round"/>
+              <line class="hero-peak hp3" x1="184" y1="142" x2="184" y2="198" stroke="#0d7a5f" stroke-width="4" stroke-linecap="round"/>
+              <line class="hero-peak hp4" x1="268" y1="142" x2="268" y2="232" stroke="#0d7a5f" stroke-width="4.4" stroke-linecap="round"/>
+              <line class="hero-peak hp5" x1="312" y1="142" x2="312" y2="172" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+              <line class="hero-peak hp6" x1="402" y1="142" x2="402" y2="218" stroke="#0d7a5f" stroke-width="4.2" stroke-linecap="round"/>
             </svg>
-            <div class="hero-visual-footer">
-              <span>Stage 1: MIST FP Encoder</span>
-              <span>&rarr;</span>
-              <span>Stage 2: De Novo BRICS</span>
-              <span>&rarr;</span>
-              <span class="accent">Stage 3: Sim Rerank</span>
+            <div class="hero-specimen-caption">
+              <span>Green peaks match within 0.08 Da</span>
+              <span class="mono">Sample file: caffeine_unknown.mgf</span>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Purpose of the Product -->
+      <!-- Section 2: Purpose & Research Problem -->
       <div class="landing-section">
-        <div class="section-heading">
-          <span class="badge badge-novelty">Product Purpose</span>
+        <div class="section-header-left">
           <h2>Why SpecElucidate AI Exists</h2>
-          <p class="muted">Bridging the critical gap between raw tandem mass spectrometry peaks and trustworthy drug candidate structures.</p>
+          <p>Most unknown small molecules in drug discovery and metabolomics are missing from spectral libraries, leaving chemists with a wide accuracy gap.</p>
         </div>
 
-        <div class="purpose-grid">
-          <div class="feature-card">
-            <div class="feature-icon icon-cyan">01</div>
-            <h3>The Unknown-Molecule Bottleneck</h3>
-            <p>In drug discovery and untargeted metabolomics, mass spectrometers shatter unknown molecules into fragment ions. Spectral library search works well only when a compound is already catalogued—failing on novel leads and human metabolites.</p>
+        <div class="problem-split">
+          <div class="split-card">
+            <div class="split-stat">70%–87%</div>
+            <h3>Known molecules in spectral libraries</h3>
+            <p>When a compound already exists in a reference database, tools such as SIRIUS 4 and CASMI consensus pipelines identify it reliably.</p>
+            <p class="muted">Limit: database matching fails whenever a lab isolates a new drug analog, natural product, or uncatalogued human metabolite.</p>
           </div>
-          <div class="feature-card">
-            <div class="feature-icon icon-amber">02</div>
-            <h3>Solving the 2%–8% De Novo Gap</h3>
-            <p>State-of-the-art <em>de novo</em> models (MSNovelist, DiffMS) achieve only 2%–8% Top-1 exact match on MassSpecGym and often produce unverified SMILES. Our hybrid pipeline adds independent physical fragmentation verification.</p>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon icon-emerald">03</div>
-            <h3>Closed-Loop Forward Validation</h3>
-            <p>Stage 3 simulates an MS/MS spectrum for every retrieved and <em>de novo</em> candidate via RDKit CID cleavage + neural intensity prediction, lifting strict 8-fold unseen Top-1 accuracy from <strong>10.94% &rarr; 17.19%</strong> (and <strong>39.29%</strong> on analog-supported compounds).</p>
+          <div class="split-card split-card-accent">
+            <div class="split-stat split-stat-warn">2.3%–8.3%</div>
+            <h3>De novo generation without a database</h3>
+            <p>Generating a brand-new molecule from an MS/MS spectrum alone remains an open problem (DiffMS: 2.30% Top-1; fingerprint-guided MolForge: 8.34% Top-1 on MassSpecGym).</p>
+            <p class="muted">Many generators also depend on an upfront formula and do not verify whether a proposed SMILES actually reproduces the observed fragment peaks.</p>
           </div>
         </div>
       </div>
 
-      <!-- Product Steps: How to Use -->
+      <!-- Section 3: How the Three-Stage Pipeline Works -->
       <div class="landing-section">
-        <div class="section-heading">
-          <span class="badge badge-info">How It Works</span>
+        <div class="section-header-left">
+          <h2>Three stages from raw peaks to a checked structure</h2>
+          <p>Formula input is optional. Every candidate—retrieved or newly generated—passes through forward MS/MS simulation before final ranking.</p>
+        </div>
+
+        <div class="pipeline-overview">
+          <div class="pipe-col">
+            <div class="pipe-label">Stage 1 · Retrieval</div>
+            <h3>Neural fingerprint prediction</h3>
+            <p>Encodes normalized fragment <code>m/z</code> bins and neutral-loss bins into a 404-value vector, predicts a 256-bit Morgan (ECFP4) fingerprint, and ranks library matches by Tanimoto and mass proximity.</p>
+          </div>
+          <div class="pipe-col">
+            <div class="pipe-label">Stage 2 · De novo generation</div>
+            <h3>Conditioned candidate synthesis</h3>
+            <p>When a compound is absent from the library, generates RDKit-validated structures from top spectral scaffolds using 15 medicinal-chemistry reactions and BRICS fragment recombination.</p>
+          </div>
+          <div class="pipe-col pipe-col-primary">
+            <div class="pipe-label">Stage 3 · Forward validation</div>
+            <h3>Spectrum simulation reranking</h3>
+            <p>Predicts an ESI+ MS/MS spectrum for every candidate via RDKit CID bond cleavage blended with a trained neural intensity model, then reranks candidates against the input peaks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Scale Shift — Honest Verified Results -->
+      <div class="landing-section">
+        <div class="evidence-band">
+          <h2>Measured results on strict unseen cross-validation</h2>
+          <p class="evidence-sub">
+            Evaluated across 64 compounds under leak-free 8-fold cross-validation (56 trained, 8 completely unseen per fold, no formula given). Figures trace directly to <code>docs/EVALUATION_RESULTS.json</code>.
+          </p>
+          <div class="evidence-figures">
+            <div>
+              <div class="ev-fig-val is-green">17.19%</div>
+              <div class="ev-fig-label">Overall unseen Top-1 (11 of 64)</div>
+              <div class="ev-fig-detail">Up from 10.94% (7 of 64) before Stage 3 reranking (+57.1% relative lift).</div>
+            </div>
+            <div>
+              <div class="ev-fig-val is-green">39.29%</div>
+              <div class="ev-fig-label">Analog-supported unseen (11 of 28)</div>
+              <div class="ev-fig-detail">Unseen compounds with a training analog (Tanimoto &ge; 0.45); up from 25.00%.</div>
+            </div>
+            <div>
+              <div class="ev-fig-val is-amber">0.00%</div>
+              <div class="ev-fig-label">Scaffold-isolated unseen (0 of 36)</div>
+              <div class="ev-fig-detail">Honest boundary: novel scaffolds with no close neighbor still need MassSpecGym-scale training.</div>
+            </div>
+            <div>
+              <div class="ev-fig-val">100%</div>
+              <div class="ev-fig-label">Chemical validity (355 of 355)</div>
+              <div class="ev-fig-detail">Every de novo candidate passes RDKit sanitization; 5 of 5 sample queries hit Top-1 in-library.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: 5-Step Product Usage Guide -->
+      <div class="landing-section">
+        <div class="section-header-left">
           <h2>How to Use SpecElucidate AI in 5 Clear Steps</h2>
-          <p class="muted">From raw MS/MS spectrum upload to interactive mirror-plot validation and drug-likeness profiling.</p>
+          <p>Follow these five actions to test a sample spectrum, explore unknown discovery, and verify candidate chemistry.</p>
         </div>
 
-        <div class="landing-steps-grid">
-          <div class="landing-step-card">
-            <div class="landing-step-num">STEP 1</div>
-            <h3>Load or Upload MS/MS Data</h3>
-            <p>Open the <strong>Dashboard</strong> and pick any of the 64 curated drugs, click a built-in <code>.mgf</code>/<code>.json</code> challenge sample, or upload your own lab MS/MS peak list.</p>
-            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">Go to Dashboard &rarr;</a>
+        <div class="steps-ledger">
+          <div class="step-row">
+            <span class="step-row-num">Step 1</span>
+            <div>
+              <h3>Load a sample or upload your MS/MS file</h3>
+              <p>Open the Dashboard and click one of the 5 built-in <code>.mgf</code> or <code>.json</code> challenge files, choose any of the 64 library drugs, or upload a custom peak list.</p>
+            </div>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-row-link">Open dashboard</a>
           </div>
-          <div class="landing-step-card">
-            <div class="landing-step-num">STEP 2</div>
-            <h3>Tune Pipeline &amp; Unknown Mode</h3>
-            <p>Adjust Stage 3 reranking weight (<code>&alpha;</code>), set precursor mass tolerance, or enable <strong>Hide Selected Drug from DB</strong> to test true unknown <em>de novo</em> discovery.</p>
-            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">Configure Controls &rarr;</a>
+          <div class="step-row">
+            <span class="step-row-num">Step 2</span>
+            <div>
+              <h3>Set the reranking weight and test mode</h3>
+              <p>Adjust Stage 3 simulation weight (<code>&alpha;</code>, default <code>0.55</code>) and mass window, or check <strong>Hide Selected Drug from DB</strong> to simulate an unseen molecule.</p>
+            </div>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-row-link">Adjust controls</a>
           </div>
-          <div class="landing-step-card">
-            <div class="landing-step-num">STEP 3</div>
-            <h3>Run 3-Stage AI Elucidation</h3>
-            <p>Stage 1 predicts a 256-bit ECFP4 fingerprint, Stage 2 generates valid novel structures via BRICS + MedChem edits, and Stage 3 simulates MS/MS spectra to rerank every candidate.</p>
-            <a href="/workflow" data-nav-link data-tab="workflow" class="step-link">Inspect Architecture &rarr;</a>
+          <div class="step-row">
+            <span class="step-row-num">Step 3</span>
+            <div>
+              <h3>Run the three-stage elucidation pipeline</h3>
+              <p>Click <strong>Run 3-Stage AI Elucidation</strong> to predict the fingerprint, synthesize novel candidates, simulate every spectrum, and compare Stage 1 rank against Stage 3 rank.</p>
+            </div>
+            <a href="/workflow" data-nav-link data-tab="workflow" class="step-row-link">See pipeline flow</a>
           </div>
-          <div class="landing-step-card">
-            <div class="landing-step-num">STEP 4</div>
-            <h3>Validate Mirror Plots &amp; QED</h3>
-            <p>Click any ranked candidate to inspect matched diagnostic ions on the interactive <strong>Mirror MS/MS Plot</strong>, RDKit 2D molecular structure, LogP, QED, and Lipinski Ro5 compliance.</p>
-            <a href="/dashboard" data-nav-link data-tab="studio" class="step-link">View Mirror Plots &rarr;</a>
+          <div class="step-row">
+            <span class="step-row-num">Step 4</span>
+            <div>
+              <h3>Inspect mirror plots and drug-likeness</h3>
+              <p>Click any candidate card to check matched green fragment peaks on the mirror plot alongside RDKit 2D structure, Exact Mass, LogP, QED, and Lipinski Rule-of-Five status.</p>
+            </div>
+            <a href="/dashboard" data-nav-link data-tab="studio" class="step-row-link">Inspect candidates</a>
           </div>
-          <div class="landing-step-card">
-            <div class="landing-step-num">STEP 5</div>
-            <h3>Simulate SMILES &amp; Benchmark</h3>
-            <p>Test custom synthetic SMILES in the <strong>Forward Simulator</strong>, run live <strong>MassSpecGym Benchmarks</strong>, or inspect the complete <strong>SRS &amp; 19 verified research papers</strong>.</p>
-            <a href="/simulator" data-nav-link data-tab="simulator" class="step-link">Open Forward Simulator &rarr;</a>
+          <div class="step-row">
+            <span class="step-row-num">Step 5</span>
+            <div>
+              <h3>Simulate custom SMILES and review benchmarks</h3>
+              <p>Predict MS/MS spectra for any modified drug analog in the Forward Simulator, run live 64-drug benchmarks, or read the full SRS and 19 verified research papers.</p>
+            </div>
+            <a href="/simulator" data-nav-link data-tab="simulator" class="step-row-link">Open simulator</a>
           </div>
         </div>
       </div>
 
-      <!-- Platform Pages Directory -->
+      <!-- Section 6: Platform Pages Index -->
       <div class="landing-section">
-        <div class="section-heading">
-          <span class="badge badge-denovo">Platform Workspace</span>
-          <h2>Explore Every Page of the Application</h2>
-          <p class="muted">Clean dedicated routes with seamless navigation and full end-to-end functionality.</p>
+        <div class="section-header-left">
+          <h2>Pages in this application</h2>
+          <p>Every view has its own direct URL and stays reachable from the top navigation bar.</p>
         </div>
 
-        <div class="pages-directory-grid">
+        <div class="pages-index">
           <a href="/dashboard" data-nav-link data-tab="studio" class="dir-card">
             <div class="dir-card-top">
-              <span class="badge badge-db">/dashboard</span>
-              <span class="dir-arrow">&rarr;</span>
+              <h3>Elucidation Dashboard</h3>
+              <code>/dashboard</code>
             </div>
-            <h3>Unified Elucidation Dashboard</h3>
-            <p>Full operational command center: 3-stage pipeline runner, built-in sample loaders, mirror plots, ECFP4 heatmap, ranked RDKit candidate cards, and searchable 64-drug dataset table.</p>
+            <p>Run 3-stage elucidation, load built-in samples, inspect mirror plots and RDKit 2D structures, and search all 64 reference compounds.</p>
           </a>
           <a href="/simulator" data-nav-link data-tab="simulator" class="dir-card">
             <div class="dir-card-top">
-              <span class="badge badge-novelty">/simulator</span>
-              <span class="dir-arrow">&rarr;</span>
+              <h3>Forward MS/MS Simulator</h3>
+              <code>/simulator</code>
             </div>
-            <h3>Forward MS/MS Simulator</h3>
-            <p>Enter any SMILES string (including custom novel analogs) and ionization adduct to predict CID fragment peaks, 2D structure, and Lipinski drug-likeness.</p>
+            <p>Enter any SMILES string and ionization adduct to predict CID fragment peaks, 2D geometry, and drug-likeness descriptors.</p>
           </a>
           <a href="/benchmarks" data-nav-link data-tab="benchmark" class="dir-card">
             <div class="dir-card-top">
-              <span class="badge badge-info">/benchmarks</span>
-              <span class="dir-arrow">&rarr;</span>
+              <h3>Benchmarks and Metrics</h3>
+              <code>/benchmarks</code>
             </div>
-            <h3>Benchmarks &amp; 2%–8% Gap Analysis</h3>
-            <p>Compare Stage 1 vs. Stage 3 reranking live using Top-1/5/10, Tanimoto, MCES, Leave-One-Out <em>de novo</em> probes, and published literature baselines.</p>
+            <p>Compare Stage 1 retrieval against Stage 3 reranking using Top-1/5/10, Tanimoto, MCES, leave-one-out probes, and literature baselines.</p>
           </a>
           <a href="/workflow" data-nav-link data-tab="workflow" class="dir-card">
             <div class="dir-card-top">
-              <span class="badge badge-denovo">/workflow</span>
-              <span class="dir-arrow">&rarr;</span>
+              <h3>Workflow and Architecture</h3>
+              <code>/workflow</code>
             </div>
-            <h3>Workflow, Problem &amp; Provenance</h3>
-            <p>Interactive visual SVG workflow diagram, research gap mapping, 5-step technical breakdown, and controls documentation.</p>
+            <p>Review the visual pipeline diagram, research gap mapping, 5-step technical walkthrough, and control definitions.</p>
           </a>
           <a href="/documentation" data-nav-link data-tab="docs" class="dir-card">
             <div class="dir-card-top">
-              <span class="badge badge-db">/documentation</span>
-              <span class="dir-arrow">&rarr;</span>
+              <h3>SRS and 19 Verified Papers</h3>
+              <code>/documentation</code>
             </div>
-            <h3>SRS, Architecture &amp; 19 Papers</h3>
-            <p>Read the complete IEEE 830 / ISO 29148 Software Requirements Specification, Research Report with 19 authenticated DOIs, and System Architecture.</p>
+            <p>Read the IEEE 830 Software Requirements Specification, System Architecture, and Research Report with authenticated DOIs.</p>
           </a>
         </div>
       </div>
 
-      <!-- Bottom Launch CTA -->
+      <!-- Section 7: Dataset, Model & Sample Files Transparency -->
+      <div class="landing-section">
+        <div class="section-header-left">
+          <h2>Included dataset, trained models, and test spectra</h2>
+          <p>All models are pre-trained and cached in the repository so you can test immediately without retraining.</p>
+        </div>
+
+        <div class="provenance-table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Artifact</th>
+                <th>Path</th>
+                <th>Contents</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Reference Library</strong></td>
+                <td><code>data/drugs_metabolites.json</code></td>
+                <td>64 curated FDA drugs, human metabolites, and constitutional isomers (61 formulas, 57 classes)</td>
+              </tr>
+              <tr>
+                <td><strong>Pre-Trained Pipeline</strong></td>
+                <td><code>data/model_cache/trained_pipeline_v1.pkl</code></td>
+                <td>Stage 1 neural fingerprint retriever (576 augmented spectra) + Stage 3 forward simulator</td>
+              </tr>
+              <tr>
+                <td><strong>Sample Test Spectra</strong></td>
+                <td><code>data/sample_queries/</code></td>
+                <td>5 ready-to-run files: Caffeine, Ibuprofen, Propranolol, Theophylline (isomer), Acetaminophen</td>
+              </tr>
+              <tr>
+                <td><strong>Word SRS &amp; Report</strong></td>
+                <td><code>docs/SpecElucidate_AI_SRS_and_Research_Report.docx</code></td>
+                <td>Combined IEEE 830 SRS, dataset guide, 8-fold unseen CV audit, and 19 authentic references</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Section 8: Closing Action Band -->
       <div class="cta-banner">
         <div>
-          <h3>Ready to Elucidate an Unknown MS/MS Spectrum?</h3>
-          <p class="muted">Jump straight into the live dashboard with pre-trained models and 5 built-in sample challenges ready to test in 3 clicks.</p>
+          <h2>Test an MS/MS spectrum now</h2>
+          <p class="muted">Open the dashboard with five built-in challenge spectra ready to run, or inspect the complete SRS and research references.</p>
         </div>
         <div class="cta-actions">
-          <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">Open Dashboard &rarr;</a>
-          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="btn btn-secondary btn-lg">View Benchmarks</a>
+          <a href="/dashboard" data-nav-link data-tab="studio" class="btn btn-primary btn-lg">Open dashboard</a>
+          <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-secondary btn-lg">Read SRS and papers</a>
         </div>
       </div>
     </section>
 
     <!-- ==================== PAGE 1: UNIFIED DASHBOARD (/dashboard) ==================== -->
     <section id="tab-studio" class="tab-panel">
-      <!-- Unified Dashboard Command Header -->
       <div class="dashboard-header-bar">
         <div>
-          <div class="dashboard-eyebrow">SPECELUCIDATE AI &bull; COMMAND CENTER</div>
           <h2 class="dashboard-title">Interactive Elucidation &amp; Dataset Dashboard</h2>
+          <p class="muted">Select a sample spectrum or upload an MGF/JSON file, adjust reranking weight, and verify candidates against simulated MS/MS peaks.</p>
         </div>
         <div class="dashboard-quick-actions">
-          <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-sm">Forward Simulator</a>
-          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="btn btn-secondary btn-sm">Live Benchmarks</a>
-          <a href="/documentation" data-nav-link data-tab="docs" class="btn btn-secondary btn-sm">SRS &amp; Report</a>
-          <button type="button" id="jumpDatasetBtn" class="btn btn-primary btn-sm">Browse 64-Drug Dataset &darr;</button>
+          <a href="/simulator" data-nav-link data-tab="simulator" class="btn btn-secondary btn-sm">Forward simulator</a>
+          <a href="/benchmarks" data-nav-link data-tab="benchmark" class="btn btn-secondary btn-sm">Run benchmarks</a>
+          <button type="button" id="jumpDatasetBtn" class="btn btn-primary btn-sm">Browse 64-drug library</button>
         </div>
       </div>
 
       <div class="dashboard-kpi-strip">
         <div class="dash-kpi">
-          <span class="dash-kpi-label">Curated Reference Library</span>
+          <span class="dash-kpi-label">Reference library</span>
           <span class="dash-kpi-val" id="dashLibCount">64 Drugs</span>
-          <span class="dash-kpi-sub">61 Formulas &bull; 57 Classes</span>
+          <span class="dash-kpi-sub">61 formulas · 57 drug classes</span>
         </div>
         <div class="dash-kpi">
-          <span class="dash-kpi-label">Active AI Pipeline</span>
+          <span class="dash-kpi-label">Pipeline stages</span>
           <span class="dash-kpi-val">3 Stages</span>
-          <span class="dash-kpi-sub">Retrieval + De Novo + Sim Rerank</span>
+          <span class="dash-kpi-sub">Retrieval · De novo · Simulation</span>
         </div>
         <div class="dash-kpi">
-          <span class="dash-kpi-label">Unseen 8-Fold CV Lift</span>
-          <span class="dash-kpi-val accent">+57.1%</span>
-          <span class="dash-kpi-sub">Top-1: 10.94% &rarr; 17.19% (Analog: 39.3%)</span>
+          <span class="dash-kpi-label">8-fold unseen Top-1</span>
+          <span class="dash-kpi-val accent">17.19%</span>
+          <span class="dash-kpi-sub">11 of 64 (39.3% with training analog)</span>
         </div>
         <div class="dash-kpi">
-          <span class="dash-kpi-label">De Novo Validity Rate</span>
-          <span class="dash-kpi-val" style="color:var(--emerald);">100%</span>
-          <span class="dash-kpi-sub">RDKit Sanitized Molecular Graphs</span>
+          <span class="dash-kpi-label">De novo validity</span>
+          <span class="dash-kpi-val" style="color:var(--matched);">100%</span>
+          <span class="dash-kpi-sub">RDKit sanitized structures</span>
         </div>
       </div>
       <!-- System & Dataset Provenance Banner -->
@@ -501,7 +550,7 @@
             <div class="panel-header">
               <div>
                 <h2 id="mirrorTitle">Interactive MS/MS Mirror Plot (Experimental vs. Simulated)</h2>
-                <p class="muted" id="mirrorSubtitle">Top (cyan): Experimental MS/MS query &bull; Bottom (amber): Candidate forward-simulated MS/MS &bull; Green: Matched diagnostic ions</p>
+                <p class="muted" id="mirrorSubtitle">Top (cobalt): Experimental MS/MS query &bull; Bottom (ochre): Candidate forward-simulated MS/MS &bull; Green: Matched diagnostic ions</p>
               </div>
               <div class="mirror-metrics" id="mirrorMetrics"></div>
             </div>
@@ -726,76 +775,76 @@
         <div class="workflow-diagram-box">
           <svg viewBox="0 0 1080 310" class="workflow-svg" role="img" aria-label="Three-Stage MS/MS Elucidation Workflow Diagram">
             <defs>
-              <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+              <marker id="arrowCobalt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f4c81"/>
               </marker>
-              <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+              <marker id="arrowOchre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
               </marker>
               <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d7a5f"/>
               </marker>
             </defs>
 
             <!-- Node 0: Input -->
-            <rect x="16" y="70" width="175" height="140" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
-            <text x="103" y="98" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700">INPUT DATA</text>
-            <text x="103" y="122" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">Unknown MS/MS</text>
-            <text x="103" y="144" text-anchor="middle" fill="#94a3b8" font-size="11">Peaks (m/z, intensity)</text>
-            <text x="103" y="162" text-anchor="middle" fill="#94a3b8" font-size="11">Precursor m/z + Adduct</text>
-            <text x="103" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">MGF / JSON / Peak List</text>
-            <text x="103" y="198" text-anchor="middle" fill="#22d3ee" font-size="10">Normalize + Dual Binning</text>
+            <rect x="16" y="70" width="175" height="140" rx="10" fill="#faf9f5" stroke="#0f4c81" stroke-width="1.8"/>
+            <text x="103" y="96" text-anchor="middle" fill="#0f4c81" font-size="11" font-weight="700">INPUT DATA</text>
+            <text x="103" y="120" text-anchor="middle" fill="#14191f" font-size="14" font-weight="700">Unknown MS/MS</text>
+            <text x="103" y="142" text-anchor="middle" fill="#4a5562" font-size="11">Peaks (m/z, intensity)</text>
+            <text x="103" y="160" text-anchor="middle" fill="#4a5562" font-size="11">Precursor m/z + Adduct</text>
+            <text x="103" y="178" text-anchor="middle" fill="#4a5562" font-size="11">MGF / JSON / Peak List</text>
+            <text x="103" y="198" text-anchor="middle" fill="#0f4c81" font-size="10.5" font-weight="600">Normalize + Dual Binning</text>
 
-            <line x1="191" y1="140" x2="233" y2="140" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+            <line x1="191" y1="140" x2="233" y2="140" stroke="#0f4c81" stroke-width="2" marker-end="url(#arrowCobalt)"/>
 
             <!-- Node 1: Stage 1 -->
-            <rect x="238" y="30" width="215" height="115" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
-            <text x="345" y="54" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">STAGE 1: RETRIEVAL</text>
-            <text x="345" y="76" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="700">MIST-Style FP Encoder</text>
-            <text x="345" y="97" text-anchor="middle" fill="#94a3b8" font-size="11">m/z + Neutral Loss MLP</text>
-            <text x="345" y="114" text-anchor="middle" fill="#94a3b8" font-size="11">&rarr; 256-bit ECFP4 Fingerprint</text>
-            <text x="345" y="131" text-anchor="middle" fill="#94a3b8" font-size="11">&rarr; Rank DB Candidates</text>
+            <rect x="238" y="30" width="215" height="115" rx="10" fill="#ffffff" stroke="#0f4c81" stroke-width="1.8"/>
+            <text x="345" y="54" text-anchor="middle" fill="#0f4c81" font-size="11" font-weight="700">STAGE 1 · RETRIEVAL</text>
+            <text x="345" y="76" text-anchor="middle" fill="#14191f" font-size="13.5" font-weight="700">MIST-Style FP Encoder</text>
+            <text x="345" y="97" text-anchor="middle" fill="#4a5562" font-size="11">m/z + Neutral Loss MLP</text>
+            <text x="345" y="114" text-anchor="middle" fill="#4a5562" font-size="11">&rarr; 256-bit ECFP4 Fingerprint</text>
+            <text x="345" y="131" text-anchor="middle" fill="#4a5562" font-size="11">&rarr; Rank DB Candidates</text>
 
             <!-- Node 2: Stage 2 -->
-            <rect x="238" y="168" width="215" height="115" rx="12" fill="#0f172a" stroke="#a78bfa" stroke-width="2"/>
-            <text x="345" y="192" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700">STAGE 2: DE NOVO</text>
-            <text x="345" y="214" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="700">Conditioned Generator</text>
-            <text x="345" y="235" text-anchor="middle" fill="#94a3b8" font-size="11">FP + Mass Guided Scaffolds</text>
-            <text x="345" y="252" text-anchor="middle" fill="#94a3b8" font-size="11">BRICS Recombination +</text>
-            <text x="345" y="269" text-anchor="middle" fill="#94a3b8" font-size="11">MedChem Graph Mutations</text>
+            <rect x="238" y="168" width="215" height="115" rx="10" fill="#ffffff" stroke="#5b3e96" stroke-width="1.8"/>
+            <text x="345" y="192" text-anchor="middle" fill="#5b3e96" font-size="11" font-weight="700">STAGE 2 · DE NOVO</text>
+            <text x="345" y="214" text-anchor="middle" fill="#14191f" font-size="13.5" font-weight="700">Conditioned Generator</text>
+            <text x="345" y="235" text-anchor="middle" fill="#4a5562" font-size="11">FP + Mass Guided Scaffolds</text>
+            <text x="345" y="252" text-anchor="middle" fill="#4a5562" font-size="11">BRICS Recombination +</text>
+            <text x="345" y="269" text-anchor="middle" fill="#4a5562" font-size="11">MedChem Graph Mutations</text>
 
             <!-- Stage 1 -> Stage 2 arrow -->
-            <line x1="345" y1="145" x2="345" y2="163" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+            <line x1="345" y1="145" x2="345" y2="163" stroke="#0f4c81" stroke-width="1.8" marker-end="url(#arrowCobalt)"/>
 
             <!-- Arrows into Stage 3 -->
-            <path d="M 453 88 L 495 88 L 495 128 L 522 128" fill="none" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
-            <path d="M 453 225 L 495 225 L 495 162 L 522 162" fill="none" stroke="#a78bfa" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+            <path d="M 453 88 L 495 88 L 495 128 L 522 128" fill="none" stroke="#0f4c81" stroke-width="2" marker-end="url(#arrowCobalt)"/>
+            <path d="M 453 225 L 495 225 L 495 162 L 522 162" fill="none" stroke="#5b3e96" stroke-width="2" marker-end="url(#arrowCobalt)"/>
 
-            <!-- Node 3: Stage 3 (Core Novelty) -->
-            <rect x="528" y="55" width="255" height="175" rx="14" fill="#172033" stroke="#f59e0b" stroke-width="2.5"/>
-            <text x="655" y="80" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="700">STAGE 3: CORE NOVELTY</text>
-            <text x="655" y="104" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">Forward Spectrum Simulator</text>
-            <text x="655" y="126" text-anchor="middle" fill="#cbd5e1" font-size="11">RDKit CID/BRICS Bond Cleavage</text>
-            <text x="655" y="143" text-anchor="middle" fill="#cbd5e1" font-size="11">+ Neural Intensity Predictor</text>
-            <text x="655" y="164" text-anchor="middle" fill="#fbbf24" font-size="11">Compare vs. Real MS/MS Input</text>
-            <text x="655" y="182" text-anchor="middle" fill="#94a3b8" font-size="11">Cosine + Modified Cosine + Match</text>
-            <text x="655" y="205" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">Hybrid Rerank: (1-&alpha;)S_ret + &alpha;S_sim</text>
+            <!-- Node 3: Stage 3 -->
+            <rect x="528" y="55" width="255" height="175" rx="12" fill="#fef3e2" stroke="#b45309" stroke-width="2.2"/>
+            <text x="655" y="80" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">STAGE 3 · VALIDATION</text>
+            <text x="655" y="104" text-anchor="middle" fill="#14191f" font-size="14" font-weight="700">Forward Spectrum Simulator</text>
+            <text x="655" y="126" text-anchor="middle" fill="#4a5562" font-size="11">RDKit CID/BRICS Bond Cleavage</text>
+            <text x="655" y="143" text-anchor="middle" fill="#4a5562" font-size="11">+ Neural Intensity Predictor</text>
+            <text x="655" y="164" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Compare vs. Real MS/MS Input</text>
+            <text x="655" y="182" text-anchor="middle" fill="#4a5562" font-size="11">Cosine + Modified Cosine + Match</text>
+            <text x="655" y="205" text-anchor="middle" fill="#0d7a5f" font-size="11" font-weight="700">Hybrid Rerank: (1-&alpha;)S_ret + &alpha;S_sim</text>
 
             <!-- Feedback loop from input to Stage 3 -->
-            <path d="M 103 70 L 103 14 L 655 14 L 655 50" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrowAmber)"/>
-            <text x="380" y="10" text-anchor="middle" fill="#fbbf24" font-size="10.5">Experimental Spectrum Ground-Truth Check (Closes Validation Gap)</text>
+            <path d="M 103 70 L 103 18 L 655 18 L 655 50" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrowOchre)"/>
+            <text x="380" y="13" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="600">Experimental Spectrum Check (Closes Validation Gap)</text>
 
-            <line x1="783" y1="142" x2="830" y2="142" stroke="#34d399" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+            <line x1="783" y1="142" x2="830" y2="142" stroke="#0d7a5f" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
 
             <!-- Node 4: Output -->
-            <rect x="836" y="55" width="228" height="175" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
-            <text x="950" y="80" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">VALIDATED OUTPUT</text>
-            <text x="950" y="104" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">Drug Discovery Studio</text>
-            <text x="950" y="128" text-anchor="middle" fill="#94a3b8" font-size="11">&#10003; Reranked Top-K Structures</text>
-            <text x="950" y="147" text-anchor="middle" fill="#94a3b8" font-size="11">&#10003; Interactive Mirror Plots</text>
-            <text x="950" y="166" text-anchor="middle" fill="#94a3b8" font-size="11">&#10003; RDKit 2D SVGs + QED/Ro5</text>
-            <text x="950" y="185" text-anchor="middle" fill="#94a3b8" font-size="11">&#10003; Top-1/10, Tanimoto, MCES</text>
-            <text x="950" y="208" text-anchor="middle" fill="#34d399" font-size="10.5">Trustworthy Elucidation</text>
+            <rect x="836" y="55" width="228" height="175" rx="10" fill="#e6f4ef" stroke="#0d7a5f" stroke-width="2"/>
+            <text x="950" y="80" text-anchor="middle" fill="#0d7a5f" font-size="11" font-weight="700">CHECKED OUTPUT</text>
+            <text x="950" y="104" text-anchor="middle" fill="#14191f" font-size="14" font-weight="700">Elucidation Dashboard</text>
+            <text x="950" y="128" text-anchor="middle" fill="#334155" font-size="11">&#10003; Reranked Top-K Structures</text>
+            <text x="950" y="147" text-anchor="middle" fill="#334155" font-size="11">&#10003; Interactive Mirror Plots</text>
+            <text x="950" y="166" text-anchor="middle" fill="#334155" font-size="11">&#10003; RDKit 2D SVGs + QED/Ro5</text>
+            <text x="950" y="185" text-anchor="middle" fill="#334155" font-size="11">&#10003; Top-1/10, Tanimoto, MCES</text>
+            <text x="950" y="208" text-anchor="middle" fill="#0d7a5f" font-size="10.5" font-weight="700">Evidence-Backed Candidates</text>
           </svg>
         </div>
 
